@@ -1,0 +1,925 @@
+{
+  "chapter": 2,
+  "questions": [
+    {
+      "id": 1,
+      "question": "Đối với số nguyên không dấu, 8 bit, giá trị biểu diễn số 261 là:",
+      "answers": {
+        "A": "1001 0001",
+        "B": "1010 1011",
+        "C": "1000 0111",
+        "D": "Không biểu diễn được"
+      },
+      "correctAnswer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 2,
+      "question": "Đối với số nguyên không dấu, 8 bit, giá trị biểu diễn số 132 là:",
+      "answers": {
+        "A": "1001 0001",
+        "B": "1000 0100",
+        "C": "1000 0111",
+        "D": "Không biểu diễn được"
+      },
+      "correctAnswer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 3,
+      "question": "Đối với số nguyên có dấu, 8 bit, giá trị biểu diễn số 129 là:",
+      "answers": {
+        "A": "1001 0001",
+        "B": "1010 1011",
+        "C": "1000 0111",
+        "D": "Không biểu diễn được"
+      },
+      "correctAnswer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 4,
+      "question": "Đối với số nguyên có dấu, 8 bit, giá trị biểu diễn số 124 là:",
+      "answers": {
+        "A": "0111 1100",
+        "B": "0101 1011",
+        "C": "0100 0111",
+        "D": "Không biểu diễn được"
+      },
+      "correctAnswer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 5,
+      "question": "Dải biễu diễn số nguyên không dấu, n bit trong máy tính là:",
+      "answers": {
+        "A": "0 -> 2.n",
+        "B": "0 -> 2.n - 1",
+        "C": "0 -> 2^{n} - 1",
+        "D": "0 -> 2^{n}"
+      },
+      "correctAnswer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 6,
+      "question": "Dải biễu diễn số nguyên có dấu, n bit trong máy tính là:",
+      "answers": {
+        "A": "- 2(n - 1) -> 2 (n - 1)",
+        "B": "- 2.n - 1 -> 2.n +1",
+        "C": "- 2^{n - 1} - 1-> 2^{n - 1} - 1",
+        "D": "- 2^{n - 1} -> 2^{n -1} - 1"
+      },
+      "correctAnswer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 7,
+      "question": "Sơ đồ dưới đây là thuật toán thực hiện:",
+      "answers": {
+        "A": "Phép chia số nguyên không dấu",
+        "B": "Phép nhân số nguyên không dấu",
+        "C": "Phép nhân số nguyên có dấu",
+        "D": "Phép chia số nguyên có dâu"
+      },
+      "correctAnswer": "B",
+      "explanation": "",
+      "image": "data/c2-cau7.png",
+      "reviewNote": "Chữ tiếng Việt bên trong hình sơ đồ bị lỗi font ngay trong file PDF gốc."
+    },
+    {
+      "id": 8,
+      "question": "Sơ đồ dưới đây là thuật toán thực hiện:",
+      "answers": {
+        "A": "Phép nhân số nguyên không dấu",
+        "B": "Phép nhân số nguyên có dấu",
+        "C": "Phép chia số nguyên không dấu",
+        "D": "Phép chia số nguyên có dấu"
+      },
+      "correctAnswer": "B",
+      "explanation": "",
+      "image": "data/c2-cau8.png",
+      "reviewNote": "Chữ tiếng Việt bên trong hình sơ đồ bị lỗi font ngay trong file PDF gốc."
+    },
+    {
+      "id": 9,
+      "question": "Đối với số nguyên có dấu, 8 bit, dùng phương pháp “Dấu và độ lớn”, giá trị biểu diễn số - 60 là:",
+      "answers": {
+        "A": "0000 1101",
+        "B": "0000 1010",
+        "C": "1011 1100",
+        "D": "1100 1101"
+      },
+      "correctAnswer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 10,
+      "question": "Đối với số nguyên có dấu, 8 bit, dùng phương pháp “Dấu và độ lớn”, giá trị biểu diễn số - 256 là:",
+      "answers": {
+        "A": "1100 1110",
+        "B": "1010 1110",
+        "C": "1100 1100",
+        "D": "Không thể biểu diễn"
+      },
+      "correctAnswer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 11,
+      "question": "Đối với số nguyên có dấu, 8 bit, dùng phương pháp “Mã bù 2”, giá trị biểu diễn số 101 là:",
+      "answers": {
+        "A": "0110 0101",
+        "B": "0000 1100",
+        "C": "0000 1110",
+        "D": "0100 1010"
+      },
+      "correctAnswer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 12,
+      "question": "Đối với số nguyên có dấu, 8 bit, dùng phương pháp “Mã bù 2”, giá trị biểu diễn số - 29 là:",
+      "answers": {
+        "A": "1000 0000",
+        "B": "1110 0011",
+        "C": "1111 0000",
+        "D": "1000 1111"
+      },
+      "correctAnswer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 13,
+      "question": "Có biểu diễn “1110 0010” đối với số nguyên có dấu, 8 bit, dùng phương pháp “Dấu và độ lớn”, giá trị của nó là:",
+      "answers": {
+        "A": "136",
+        "B": "30",
+        "C": "- 30",
+        "D": "- 136"
+      },
+      "correctAnswer": "C",
+      "explanation": "",
+      "reviewNote": "Theo “Dấu và độ lớn”, 1110 0010 = -98 (không có trong 4 phương án). Đáp án C (-30) chỉ đúng nếu hiểu theo “Mã bù 2”. Giữ nguyên theo file đáp án."
+    },
+    {
+      "id": 14,
+      "question": "Có biểu diễn “1100 1000” đối với số nguyên có dấu, 8 bit, dùng phương pháp “Mã bù 2”, giá trị của nó là:",
+      "answers": {
+        "A": "Không tồn tại",
+        "B": "- 56",
+        "C": "56",
+        "D": "200"
+      },
+      "correctAnswer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 15,
+      "question": "Bảng dưới đây mô tả quá trình thực hiệnphép tính:",
+      "answers": {
+        "A": "3 × 9 = 27",
+        "B": "15 × 9 = 135",
+        "C": "(-7) × 3 = -21",
+        "D": "5 × 27 = 135"
+      },
+      "correctAnswer": "C",
+      "explanation": "",
+      "table": {
+        "headers": [
+          "A",
+          "Q",
+          "Q_{-1}",
+          "M",
+          ""
+        ],
+        "rows": [
+          [
+            "0000",
+            "0011",
+            "0",
+            "1001",
+            "Giá trị khởi tạo"
+          ],
+          [
+            "0111",
+            "0011",
+            "0",
+            "1001",
+            "A← A - M"
+          ],
+          [
+            "0011",
+            "1001",
+            "1",
+            "1001",
+            "SHR A, Q, Q_{-1}"
+          ],
+          [
+            "0001",
+            "1100",
+            "1",
+            "1001",
+            "SHR A, Q, Q_{-1}"
+          ],
+          [
+            "1010",
+            "1100",
+            "1",
+            "1001",
+            "A← A + M"
+          ],
+          [
+            "1101",
+            "0110",
+            "0",
+            "1001",
+            "SHR A, Q, Q_{-1}"
+          ],
+          [
+            "1110",
+            "1011",
+            "1",
+            "1001",
+            "SHR A, Q, Q_{-1}"
+          ]
+        ]
+      }
+    },
+    {
+      "id": 16,
+      "question": "Có biễu diễn “0000 0000 0010 0101” (dùng mã bù 2, có dấu), giá trị của chúng là:",
+      "answers": {
+        "A": "-37",
+        "B": "37",
+        "C": "- 21",
+        "D": "21"
+      },
+      "correctAnswer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 17,
+      "question": "Bảng dưới đây mô tả quá trình thực hiện phép tính:",
+      "answers": {
+        "A": "245 : 3 = 81, dư 2",
+        "B": "59 : 15 = 3, dư 14",
+        "C": "11 : 3 = 3, dư 2",
+        "D": "(-11) : 3 = (-3), dư (-2)"
+      },
+      "correctAnswer": "D",
+      "explanation": "",
+      "table": {
+        "headers": [
+          "A",
+          "Q",
+          "M = 0011"
+        ],
+        "rows": [
+          [
+            "1111",
+            "0101",
+            "Khởi tạo giá trị (số chia và bị chia khác dấu)"
+          ],
+          [
+            "1110",
+            "1010",
+            "Dịch trái 1 bit A, Q"
+          ],
+          [
+            "0001",
+            "",
+            "M khác dấu A → A := A + M"
+          ],
+          [
+            "1110",
+            "1010",
+            "A khác dấu sau khi cộng → Q_{0} = 0 và phục hồi A"
+          ],
+          [
+            "1101",
+            "0100",
+            "Dịch trái 1 bit A, Q"
+          ],
+          [
+            "0000",
+            "",
+            "M khác dấu A → A := A + M"
+          ],
+          [
+            "1101",
+            "0100",
+            "A khác dấu sau khi cộng → Q_{0} = 0 và phục hồi A"
+          ],
+          [
+            "1010",
+            "1000",
+            "Dịch trái 1 bit A, Q"
+          ],
+          [
+            "1101",
+            "",
+            "M khác dấu A → A := A + M"
+          ],
+          [
+            "1101",
+            "1001",
+            "A cùng dấu sau khi cộng → Q_{0} = 1"
+          ],
+          [
+            "1011",
+            "0010",
+            "Dịch trái 1 bit A, Q"
+          ],
+          [
+            "1110",
+            "",
+            "M khác dấu A → A := A + M"
+          ],
+          [
+            "1110",
+            "0011",
+            "A cùng dấu sau khi cộng → Q_{0}=1."
+          ]
+        ]
+      }
+    },
+    {
+      "id": 18,
+      "question": "Sơ đồ dưới đây là thuật toán thực hiện:",
+      "answers": {
+        "A": "Phép nhân số nguyên không dấu",
+        "B": "Phép nhân số nguyên có dấu",
+        "C": "Phép chia số nguyên không dấu",
+        "D": "Phép chia số nguyên có dấu"
+      },
+      "correctAnswer": "D",
+      "explanation": "",
+      "image": "data/c2-cau18.png",
+      "reviewNote": "Chữ tiếng Việt bên trong hình sơ đồ bị lỗi font ngay trong file PDF gốc."
+    },
+    {
+      "id": 19,
+      "question": "Bảng dưới đây mô tả quá trình thực hiện phép tính:",
+      "answers": {
+        "A": "4 × 19 = 76",
+        "B": "11 × 12 = 132",
+        "C": "-4 × 31 = -124",
+        "D": "6 × 22 = 132"
+      },
+      "correctAnswer": "B",
+      "explanation": "",
+      "table": {
+        "headers": [
+          "C",
+          "A",
+          "Q",
+          "M",
+          ""
+        ],
+        "rows": [
+          [
+            "0",
+            "0000",
+            "1011",
+            "1100",
+            "Giá trị khởi tạo"
+          ],
+          [
+            "0",
+            "1100",
+            "1011",
+            "1100",
+            "C, A← A+M"
+          ],
+          [
+            "0",
+            "0110",
+            "0101",
+            "1100",
+            "SHR C, A, Q"
+          ],
+          [
+            "1",
+            "0010",
+            "0101",
+            "1100",
+            "C, A← A+M"
+          ],
+          [
+            "0",
+            "1001",
+            "0010",
+            "1100",
+            "SHR C, A, Q"
+          ],
+          [
+            "0",
+            "0100",
+            "1001",
+            "1100",
+            "SHR C, A, Q"
+          ],
+          [
+            "1",
+            "0000",
+            "1001",
+            "1100",
+            "C, A← A+M"
+          ],
+          [
+            "0",
+            "1000",
+            "0100",
+            "1100",
+            "SHR C, A, Q"
+          ]
+        ]
+      }
+    },
+    {
+      "id": 20,
+      "question": "Đối với các số 8 bit, không dấu. Hãy cho biết kết quả khi thực hiện phép cộng: 0100 0111 + 0101 1111:",
+      "answers": {
+        "A": "146",
+        "B": "166",
+        "C": "176",
+        "D": "156"
+      },
+      "correctAnswer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 21,
+      "question": "Đối với các số không dấu, phép cộng trên máy tính cho kết quả sai khi:",
+      "answers": {
+        "A": "Cộng hai số dương, cho kết quả âm",
+        "B": "Cộng hai số âm, cho kết quả dương",
+        "C": "Có nhớ ra khỏi bit cao nhất",
+        "D": "Cả a và b"
+      },
+      "correctAnswer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 22,
+      "question": "Đối với các số có dấu, phép cộng trên máy tính cho kết quả sai khi:",
+      "answers": {
+        "A": "Cộng hai số dương, cho kết quả âm",
+        "B": "Cộng hai số âm, cho kết quả dương",
+        "C": "Có nhớ ra khỏi bit cao nhất",
+        "D": "Cả a và b"
+      },
+      "correctAnswer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 23,
+      "question": "Đối với số có dấu, phát biểu nào sau đây là sai:",
+      "answers": {
+        "A": "Cộng hai số cùng dấu, tổng luôn đúng",
+        "B": "Cộng hai số khác dấu, tổng luôn đúng",
+        "C": "Cộng hai số cùng dấu, nếu tổng có cùng dấu thì tổng đúng",
+        "D": "Cộng hai số cùng dấu, nếu tổng khác dấu thì tổng sai"
+      },
+      "correctAnswer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 24,
+      "question": "Đối với số không dấu, phát biểu nào sau đây là đúng:",
+      "answers": {
+        "A": "Khi thực hiện phép cộng, tổng luôn đúng",
+        "B": "Khi cộng hai số cùng dấu, cho tổng khác dấu",
+        "C": "Khi cộng có nhớ ra khỏi bit cao nhất, tổng không sai",
+        "D": "Khi cộng không nhớ ra khỏi bit cao nhất, tổng đúng"
+      },
+      "correctAnswer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 25,
+      "question": "Đối với số không dấu, 8 bit, xét phép cộng: 240 + 27. Phát biểu nào sau đây là đúng:",
+      "answers": {
+        "A": "Tổng là 267",
+        "B": "Tổng là 11",
+        "C": "Không cho kết quả, vì tràn số",
+        "D": "Cả a và b đều sai"
+      },
+      "correctAnswer": "B",
+      "explanation": "",
+      "reviewNote": "Đáp án lấy kết quả sau khi tràn số (267 - 256 = 11), trong khi phương án “Không cho kết quả, vì tràn số” cũng có thể được cho là đúng. Nên hỏi lại giảng viên."
+    },
+    {
+      "id": 26,
+      "question": "Đối với số có dấu, 8 bit, xét phép cộng: (-39) + (-42). Phát biểu nào sau đây là đúng:",
+      "answers": {
+        "A": "Không cho kết quả, vì tràn số",
+        "B": "Không cho kết quả, vì có nhớ ra khỏi bit cao nhất",
+        "C": "Tổng là -81",
+        "D": "Tổng là 81"
+      },
+      "correctAnswer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 27,
+      "question": "Đối với số có dấu, 8 bit, xét phép cộng: (-73) + (-86). Phát biểu nào sau đây là đúng:",
+      "answers": {
+        "A": "Không cho kết quả, vì tràn số",
+        "B": "Không cho kết quả, vì có nhớ ra khỏi bit cao nhất",
+        "C": "Tổng là 97",
+        "D": "Tổng là -159"
+      },
+      "correctAnswer": "C",
+      "explanation": "",
+      "reviewNote": "Đáp án lấy kết quả sau khi tràn số (-159 + 256 = 97), trong khi phương án “Không cho kết quả, vì tràn số” cũng có thể được cho là đúng. Nên hỏi lại giảng viên."
+    },
+    {
+      "id": 28,
+      "question": "Đối với số có dấu, 8 bit, xét phép cộng: 91 + 63. Phát biểu nào sau đây là đúng:",
+      "answers": {
+        "A": "Không cho kết quả, vì tràn số",
+        "B": "Kết quả sai, vì có nhớ ra khỏi bit cao nhất",
+        "C": "Tổng là 154",
+        "D": "Tổng là -102"
+      },
+      "correctAnswer": "D",
+      "explanation": "",
+      "reviewNote": "Đáp án lấy kết quả sau khi tràn số (154 - 256 = -102), trong khi phương án “Không cho kết quả, vì tràn số” cũng có thể được cho là đúng. Nên hỏi lại giảng viên."
+    },
+    {
+      "id": 29,
+      "question": "Một số thực X bất kỳ, có thể biểu diễn dưới dạng tổng quát như sau:",
+      "answers": {
+        "A": "X = (-1).S . M . R^{E}",
+        "B": "X = (-1)^{S} . M . R.E",
+        "C": "X = (-1)^{S} . M . R^{E}",
+        "D": "X = (-1)^{S . M} . R.E"
+      },
+      "correctAnswer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 30,
+      "question": "Cho hai số thực X1 và X2 biểu diễn dưới dạng tổng quát. Biểu diễn nào sau đây là đúng đối với phép nhân (X1 . X2):",
+      "answers": {
+        "A": "X1 . X2 = (-1)^{S1. S2} . (M1.M2) . R^{E1 . E2}",
+        "B": "X1 . X2 = (-1)^{S1⊕ S2} . (M1.M2) . R^{E1 . E2}",
+        "C": "X1 . X2 = (-1)^{S1+ S2} . (M1.M2) . R^{E1 + E2}",
+        "D": "X1 . X2 = (-1)^{S1⊕ S2} . (M1.M2) . R^{E1 + E2}"
+      },
+      "correctAnswer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 31,
+      "question": "Cho hai số thực X1 và X2 biểu diễn dưới dạng tổng quát. Biểu diễn nào sau đây là đúng đối với phép chia (X1 / X2):",
+      "answers": {
+        "A": "X1 . X2 = (-1)^{S1/ S2} . (M1/M2) . R^{E1 - E2}",
+        "B": "X1 . X2 = (-1)^{S1⊕ S2} . (M1/M2) . R^{E1 - E2}",
+        "C": "X1 . X2 = (-1)^{S1⊕ S2} . (M1/M2) . R^{E1 + E2}",
+        "D": "X1 . X2 = (-1)^{S1/ S2} . (M1/M2) . R^{E1 + E2}"
+      },
+      "correctAnswer": "B",
+      "explanation": "",
+      "reviewNote": "Câu hỏi về phép chia nhưng cả 4 phương án trong tài liệu đều ghi vế trái là “X1 . X2”."
+    },
+    {
+      "id": 32,
+      "question": "Đối với chuẩn IEEE 754/85 về biểu diễn số thực, phát biểu nào sau đây là sai:",
+      "answers": {
+        "A": "Có tất cả 3 dạng biểu diễn",
+        "B": "Các dạng biểu diễn đều dùng cơ số 2",
+        "C": "Các dạng biểu diễn đều dùng cơ số 10",
+        "D": "Có một dạng dùng 64 bit để biểu diễn"
+      },
+      "correctAnswer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 33,
+      "question": "Đối với chuẩn IEEE 754/85 về biểu diễn số thực, có các dạng sau:",
+      "answers": {
+        "A": "Single, Double, Real",
+        "B": "Single, Double-Extended, Comp",
+        "C": "Single, Double-Extended, Double",
+        "D": "Double-Extended, Comp, Double"
+      },
+      "correctAnswer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 34,
+      "question": "Trong chuẩn IEEE 754/85, dạng đơn (single) có độ dài:",
+      "answers": {
+        "A": "16 bit",
+        "B": "128 bit",
+        "C": "32 bit",
+        "D": "64 bit"
+      },
+      "correctAnswer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 35,
+      "question": "Trong chuẩn IEEE 754/85, dạng kép (double) có độ dài:",
+      "answers": {
+        "A": "64 bit",
+        "B": "80 bit",
+        "C": "32 bit",
+        "D": "128 bit"
+      },
+      "correctAnswer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 36,
+      "question": "Trong chuẩn IEEE 754/85, dạng kép mở rộng (double-extended) có độ dài:",
+      "answers": {
+        "A": "128 bit",
+        "B": "80 bit",
+        "C": "32 bit",
+        "D": "64 bit"
+      },
+      "correctAnswer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 37,
+      "question": "Đối với dạng đơn (trong chuẩn IEEE 754/85), các bit dành cho các trường (S + E + M) là:",
+      "answers": {
+        "A": "1 + 9 + 22",
+        "B": "1 + 8 + 23",
+        "C": "1 + 10 + 21",
+        "D": "1 + 11 + 20"
+      },
+      "correctAnswer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 38,
+      "question": "Đối với dạng kép (trong chuẩn IEEE 754/85), các bit dành cho các trường (S + E + M) là:",
+      "answers": {
+        "A": "1 + 10 + 52",
+        "B": "1 + 11 + 64",
+        "C": "1 + 11 + 52",
+        "D": "1 + 15 + 48"
+      },
+      "correctAnswer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 39,
+      "question": "Đối với dạng kép mở rộng (trong chuẩn IEEE 754/85), các bit dành cho các trường (S + E + M) là:",
+      "answers": {
+        "A": "1 + 15 + 64",
+        "B": "1 + 17 + 62",
+        "C": "1 + 10 + 64",
+        "D": "1 + 14 + 65"
+      },
+      "correctAnswer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 40,
+      "question": "Dạng biểu diễn IEEE 754/85 của số thực 73,625 là:",
+      "answers": {
+        "A": "42 39 40 00 H",
+        "B": "42 93 40 00 H",
+        "C": "24 93 40 00 H",
+        "D": "42 39 04 00 H"
+      },
+      "correctAnswer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 41,
+      "question": "Dạng biểu diễn IEEE 754/85 của số thực - 53,125 là:",
+      "answers": {
+        "A": "2C E0 A0 00 H",
+        "B": "C2 00 A0 00 H",
+        "C": "C2 54 80 00H",
+        "D": "C2 00 80 00 H"
+      },
+      "correctAnswer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 42,
+      "question": "Dạng biểu diễn IEEE 754/85 của số thực 101,25 là:",
+      "answers": {
+        "A": "42 CA 80 00 H",
+        "B": "42 CA 00 00 H",
+        "C": "24 AC 00 00 H",
+        "D": "24 00 80 00 H"
+      },
+      "correctAnswer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 43,
+      "question": "Dạng biểu diễn IEEE 754/85 của số thực - 119,5 là:",
+      "answers": {
+        "A": "2C 00 00 00 H",
+        "B": "2C EF 00 00 H",
+        "C": "C2 E0 00 00 H",
+        "D": "C2 EF 00 00 H"
+      },
+      "correctAnswer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 44,
+      "question": "Cho biểu diễn dưới dạng IEEE 754/85 như sau: C2 82 80 00 H. Giá trị thập phân của nó là:",
+      "answers": {
+        "A": "- 65,25",
+        "B": "- 56,25",
+        "C": "- 65,52",
+        "D": "- 56,52"
+      },
+      "correctAnswer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 45,
+      "question": "Cho biểu diễn dưới dạng IEEE 754/85 như sau: C2 BF 00 00 H. Giá trị thập phân của nó là:",
+      "answers": {
+        "A": "- 95,25",
+        "B": "- 95,5",
+        "C": "- 59,5",
+        "D": "- 59,25"
+      },
+      "correctAnswer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 46,
+      "question": "Cho biểu diễn dưới dạng IEEE 754/85 như sau: 42 15 00 00 H. Giá trị thập phân của nó là:",
+      "answers": {
+        "A": "37,52",
+        "B": "73,25",
+        "C": "37,25",
+        "D": "73,52"
+      },
+      "correctAnswer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 47,
+      "question": "Cho biểu diễn dưới dạng IEEE 754/85 như sau: 42 22 80 00 H. Giá trị thập phân của nó là:",
+      "answers": {
+        "A": "- 40,25",
+        "B": "40,25",
+        "C": "- 40,625",
+        "D": "40,625"
+      },
+      "correctAnswer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 48,
+      "question": "Với bộ mã Unicode để mã hoá ký tự, phát biểu nào sau đây là sai:",
+      "answers": {
+        "A": "Là bộ mã 16 bit",
+        "B": "Là bộ mã đa ngôn ngữ",
+        "C": "Chỉ mã hoá được 256 ký tự",
+        "D": "Có hỗ trợ các ký tự tiếng Việt"
+      },
+      "correctAnswer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 49,
+      "question": "Với bộ mã ASCII để mã hoá ký tự, phát biểu nào sau đây là sai:",
+      "answers": {
+        "A": "Do ANSI thiết kế",
+        "B": "Là bộ mã 8 bit",
+        "C": "Có chứa các ký tự điều khiển truyền tin",
+        "D": "Không hỗ trợ các ký tự điều khiển máy in"
+      },
+      "correctAnswer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 50,
+      "question": "Với bộ mã ASCII, phát biểu nào sau đây là sai:",
+      "answers": {
+        "A": "Chứa các ký tự điều khiển màn hình",
+        "B": "Mã của các ký tự “&”, “%”, “@”, “#” thuộc phần mã mở rộng",
+        "C": "Mã 30 H -> 39 H là mã của các chữ số",
+        "D": "Có chứa các ký tự kẻ khung"
+      },
+      "correctAnswer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 51,
+      "question": "Theo chuẩn IEEE 754/85, số thực X biểu diễn dạng đơn (single) là:",
+      "answers": {
+        "A": "X = (-1).S . 1,M . R^{E}",
+        "B": "X = (-1)^{S} . 1,M . R.(E - 127)",
+        "C": "X = (-1)^{S} . 1,M . R^{E - 127}",
+        "D": "X = (-1)^{S} . 1,M. E^{R - 127}"
+      },
+      "correctAnswer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 52,
+      "question": "Theo chuẩn IEEE 754/85, số thực X biểu diễn dạng kép (double) là:",
+      "answers": {
+        "A": "X = (-1).S . 1,M . R^{E}",
+        "B": "X = (-1)^{S} . 1,M . R.(E - 1023)",
+        "C": "X = (-1)^{S} . 1,M. E^{R - 1023}",
+        "D": "X = (-1)^{S} . 1,M . R^{E - 1023}"
+      },
+      "correctAnswer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 53,
+      "question": "Theo chuẩn IEEE 754/85, số thực X biểu diễn dạng kép mở rộng (double-extended) là:",
+      "answers": {
+        "A": "X = (-1)^{S} . 1,M . R^{E - 16383}",
+        "B": "X = (-1).S . 1,M . R^{E}",
+        "C": "X = (-1)^{S} . 1,M . R.(E - 16383)",
+        "D": "X = (-1)^{S} . 1,M. E^{R - 16383}"
+      },
+      "correctAnswer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 54,
+      "question": "Dạng biểu diễn IEEE 754/85 của số thực 31/64 là:",
+      "answers": {
+        "A": "E3 F8 00 00 H",
+        "B": "3E F8 00 00 H",
+        "C": "3E 8F 00 00 H",
+        "D": "E3 8F 00 00 H"
+      },
+      "correctAnswer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 55,
+      "question": "Dạng biểu diễn IEEE 754/85 của số thực - 79/32 là:",
+      "answers": {
+        "A": "C0 1E 00 00 H",
+        "B": "0C 1E 00 00 H",
+        "C": "C0 E1 00 00 H",
+        "D": "0C E1 00 00 H"
+      },
+      "correctAnswer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 56,
+      "question": "Cho số thực 81,25. Giá trị của nó ở hệ nhị phân là:",
+      "answers": {
+        "A": "100101,10",
+        "B": "1010001,01",
+        "C": "100011,101",
+        "D": "100010,011"
+      },
+      "correctAnswer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 57,
+      "question": "Cho số thực 99,3125. Giá trị của nó ở hệ nhị phân là:",
+      "answers": {
+        "A": "111011,1010",
+        "B": "111011,0011",
+        "C": "111010,0101",
+        "D": "1100011,0101"
+      },
+      "correctAnswer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 58,
+      "question": "Cho số thực 51/32. Giá trị của nó ở hệ nhị phân là:",
+      "answers": {
+        "A": "1,01011",
+        "B": "1, 01110",
+        "C": "1,10011",
+        "D": "1,00111"
+      },
+      "correctAnswer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 59,
+      "question": "Cho số thực 33/128. Giá trị của nó ở hệ nhị phân là:",
+      "answers": {
+        "A": "0,0100001",
+        "B": "0,1010101",
+        "C": "0,1001100",
+        "D": "0,0100011"
+      },
+      "correctAnswer": "A",
+      "explanation": ""
+    }
+  ]
+}
