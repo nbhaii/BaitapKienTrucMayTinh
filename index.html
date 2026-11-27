@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ôn thi trắc nghiệm – Kiến trúc máy tính</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ================= TRANG CHỦ ================= -->
+  <section id="home-view" class="view">
+    <header class="hero">
+      <div class="hero-inner">
+        <h1>Kiến trúc máy tính</h1>
+        <p>Ôn thi trắc nghiệm theo từng chương. Chọn một chương, làm bài và xem kết quả ngay sau mỗi câu.</p>
+      </div>
+    </header>
+    <main class="container">
+      <div id="load-error" class="notice hidden"></div>
+      <div id="chapter-grid" class="chapter-grid"></div>
+    </main>
+  </section>
+
+  <!-- ================= LÀM BÀI ================= -->
+  <section id="quiz-view" class="view hidden">
+    <header class="topbar">
+      <button id="btn-home" class="btn btn-ghost" type="button">← Trang chủ</button>
+      <div class="topbar-title">
+        <span id="quiz-chapter-label"></span>
+        <span id="quiz-mode-tag" class="tag hidden"></span>
+      </div>
+      <div class="topbar-progress">
+        <div class="progress-text">
+          <span id="progress-text">0/0 câu đã làm</span>
+          <b id="progress-pct">0%</b>
+        </div>
+        <div class="progress"><div id="progress-bar" class="progress-bar"></div></div>
+      </div>
+    </header>
+
+    <div class="quiz-layout">
+      <main class="quiz-main">
+        <article id="question-card" class="card question-card">
+          <div class="q-head">
+            <span id="q-number" class="q-number"></span>
+            <span id="q-id" class="q-id"></span>
+          </div>
+          <div id="q-flag" class="flag hidden"></div>
+          <pre id="q-context" class="q-context hidden"></pre>
+          <h2 id="q-text" class="q-text"></h2>
+          <img id="q-image" class="q-image hidden" alt="Hình minh họa của câu hỏi">
+          <div id="options" class="options"></div>
+          <div id="feedback" class="feedback hidden" role="status"></div>
+        </article>
+
+        <div class="nav-buttons">
+          <button id="btn-prev" class="btn" type="button">← Câu trước</button>
+          <span class="hint">Phím tắt: A–D hoặc 1–4 để chọn, ← → để chuyển câu</span>
+          <button id="btn-next" class="btn btn-primary" type="button">Câu tiếp theo →</button>
+        </div>
+      </main>
+
+      <aside class="quiz-side">
+        <section class="card">
+          <h3 class="side-title">Bảng điều hướng</h3>
+          <div id="palette" class="palette"></div>
+          <ul class="legend">
+            <li><i class="dot s-correct"></i>Đúng</li>
+            <li><i class="dot s-wrong"></i>Sai</li>
+            <li><i class="dot s-todo"></i>Chưa làm</li>
+            <li><i class="dot s-unknown"></i>Chưa rõ đáp án</li>
+          </ul>
+        </section>
+
+        <section class="card">
+          <h3 class="side-title">Kết quả tạm tính</h3>
+          <div class="mini-stats">
+            <div class="ms ms-correct"><b id="st-correct">0</b><span>Đúng</span></div>
+            <div class="ms ms-wrong"><b id="st-wrong">0</b><span>Sai</span></div>
+            <div class="ms ms-todo"><b id="st-todo">0</b><span>Chưa làm</span></div>
+          </div>
+        </section>
+
+        <section class="card">
+          <h3 class="side-title">Công cụ</h3>
+          <div class="tool-grid">
+            <button id="btn-shuffle-q" class="btn" type="button">Đảo câu hỏi</button>
+            <button id="btn-shuffle-o" class="btn" type="button">Đảo đáp án</button>
+            <button id="btn-retry" class="btn" type="button">Làm lại câu sai</button>
+            <button id="btn-review" class="btn" type="button">Xem lại đáp án</button>
+            <button id="btn-results" class="btn btn-primary" type="button">Hiển thị kết quả</button>
+            <button id="btn-reset" class="btn btn-danger" type="button">Reset</button>
+          </div>
+        </section>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ================= KẾT QUẢ ================= -->
+  <div id="result-modal" class="modal-backdrop hidden">
+    <div class="modal card" role="dialog" aria-modal="true" aria-labelledby="r-title">
+      <h2 id="r-title">Kết quả làm bài</h2>
+      <p id="r-sub" class="muted"></p>
+      <div class="result-grid">
+        <div class="rg"><b id="r-total">0</b><span>Tổng số câu</span></div>
+        <div class="rg rg-correct"><b id="r-correct">0</b><span>Câu đúng</span></div>
+        <div class="rg rg-wrong"><b id="r-wrong">0</b><span>Câu sai</span></div>
+        <div class="rg rg-todo"><b id="r-todo">0</b><span>Chưa làm</span></div>
+      </div>
+      <div class="rate">
+        <div class="rate-head"><span>Tỷ lệ chính xác</span><b id="r-rate">0%</b></div>
+        <div class="progress"><div id="r-bar" class="progress-bar"></div></div>
+      </div>
+      <p id="r-note" class="notice hidden"></p>
+      <div class="modal-actions">
+        <button id="r-review" class="btn" type="button">Xem lại đáp án</button>
+        <button id="r-retry" class="btn" type="button">Làm lại câu sai</button>
+        <button id="r-reset" class="btn btn-danger" type="button">Làm lại từ đầu</button>
+        <button id="r-close" class="btn btn-primary" type="button">Đóng</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= XEM LẠI ĐÁP ÁN ================= -->
+  <div id="review-overlay" class="overlay hidden">
+    <div class="overlay-bar">
+      <h2>Xem lại đáp án</h2>
+      <label class="filter">Hiển thị
+        <select id="review-filter">
+          <option value="all">Tất cả câu</option>
+          <option value="wrong">Câu sai</option>
+          <option value="correct">Câu đúng</option>
+          <option value="todo">Chưa làm</option>
+        </select>
+      </label>
+      <button id="review-close" class="btn btn-primary" type="button">Đóng</button>
+    </div>
+    <div id="review-list" class="review-list"></div>
+  </div>
+
+  <div id="toast" class="toast hidden" role="status"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+  
