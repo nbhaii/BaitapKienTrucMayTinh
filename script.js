@@ -1,3 +1,5 @@
+
+
 /* =========================================================
    script.js - Xử lý chức năng website ôn thi trắc nghiệm
    Dữ liệu: data/chuong1.json ... data/chuong6.json
@@ -121,7 +123,7 @@
     }
     view = "loading";
     app.innerHTML = '<p class="loading">Đang tải Chương ' + n + "...</p>";
-    fetch("data/chuong" + n + ".json", { cache: "no-store" })
+    fetch("chuong" + n + ".json", { cache: "no-store" })
       .then(function (res) {
         if (!res.ok) throw new Error("Không tìm thấy file data/chuong" + n + ".json");
         return res.json();
