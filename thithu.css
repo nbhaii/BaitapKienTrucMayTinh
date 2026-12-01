@@ -1,0 +1,256 @@
+/* =====================================================================
+   THI THỬ TỔNG HỢP – thithu.css
+   - Mọi class đều có tiền tố "tt-" nên KHÔNG đụng tới CSS của 6 chương.
+   - Muốn khớp màu với web hiện tại: chỉ cần sửa khối :root bên dưới.
+   ===================================================================== */
+
+:root {
+  /* >>> SỬA CÁC BIẾN NÀY CHO KHỚP MÀU WEB HIỆN TẠI <<< */
+  --tt-primary:      #2563eb;   /* màu chủ đạo (nút chính, câu đang xem) */
+  --tt-primary-dark: #1d4ed8;
+  --tt-primary-soft: #dbeafe;
+  --tt-bg:           #f3f5f9;   /* nền trang */
+  --tt-surface:      #ffffff;   /* nền thẻ */
+  --tt-text:         #1f2937;
+  --tt-muted:        #6b7280;
+  --tt-border:       #e2e6ee;
+
+  --tt-correct:      #16a34a;
+  --tt-correct-soft: #dcfce7;
+  --tt-wrong:        #dc2626;
+  --tt-wrong-soft:   #fee2e2;
+  --tt-warn:         #d97706;
+  --tt-warn-soft:    #fef3c7;
+
+  --tt-radius:       12px;
+  --tt-shadow:       0 2px 10px rgba(15, 23, 42, .07);
+  --tt-font:         inherit;   /* đổi thành font của web nếu cần */
+}
+
+/* ---------- Nền tảng ---------- */
+.tt-body {
+  margin: 0;
+  background: var(--tt-bg);
+  color: var(--tt-text);
+  font-family: var(--tt-font), system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  line-height: 1.55;
+}
+.tt-app, .tt-app * , .tt-modal, .tt-modal * { box-sizing: border-box; }
+.tt-app { max-width: 1120px; margin: 0 auto; padding: 0 16px 40px; }
+[hidden] { display: none !important; }
+
+/* ---------- Thanh trên cùng ---------- */
+.tt-topbar {
+  position: sticky; top: 0; z-index: 20;
+  display: flex; align-items: center; gap: 12px;
+  margin: 0 -16px 16px; padding: 10px 16px;
+  background: var(--tt-surface);
+  border-bottom: 1px solid var(--tt-border);
+  box-shadow: var(--tt-shadow);
+}
+.tt-title { flex: 1; margin: 0; font-size: 1.15rem; font-weight: 700; }
+.tt-back {
+  color: var(--tt-primary); text-decoration: none; font-weight: 600;
+  white-space: nowrap; padding: 6px 4px;
+}
+.tt-back:hover { text-decoration: underline; }
+
+.tt-timer {
+  display: flex; align-items: baseline; gap: 8px;
+  padding: 6px 14px; border-radius: 999px;
+  background: var(--tt-primary-soft); color: var(--tt-primary-dark);
+}
+.tt-timer-label { font-size: .78rem; }
+.tt-timer-value { font-size: 1.25rem; font-weight: 700; font-variant-numeric: tabular-nums; }
+.tt-timer.is-warning { background: var(--tt-warn-soft); color: var(--tt-warn); }
+.tt-timer.is-danger  { background: var(--tt-wrong-soft); color: var(--tt-wrong); animation: tt-pulse 1s ease-in-out infinite; }
+@keyframes tt-pulse { 50% { opacity: .55; } }
+
+/* ---------- Thẻ & nút ---------- */
+.tt-card {
+  background: var(--tt-surface);
+  border: 1px solid var(--tt-border);
+  border-radius: var(--tt-radius);
+  box-shadow: var(--tt-shadow);
+  padding: 20px;
+}
+.tt-center { max-width: 560px; margin: 32px auto; text-align: center; }
+.tt-center h2 { margin-top: 0; }
+
+.tt-btn {
+  display: inline-flex; align-items: center; justify-content: center;
+  min-height: 44px; padding: 0 20px;
+  border: 1px solid transparent; border-radius: 10px;
+  font: inherit; font-weight: 600; text-decoration: none; cursor: pointer;
+  transition: background .15s, border-color .15s, transform .05s;
+}
+.tt-btn:active { transform: translateY(1px); }
+.tt-btn:disabled { opacity: .45; cursor: not-allowed; }
+.tt-btn-primary { background: var(--tt-primary); color: #fff; }
+.tt-btn-primary:hover:not(:disabled) { background: var(--tt-primary-dark); }
+.tt-btn-danger  { background: var(--tt-wrong); color: #fff; }
+.tt-btn-danger:hover:not(:disabled) { background: #b91c1c; }
+.tt-btn-ghost   { background: var(--tt-surface); color: var(--tt-primary); border-color: var(--tt-primary); }
+.tt-btn-ghost:hover:not(:disabled) { background: var(--tt-primary-soft); }
+.tt-btn-lg { min-height: 52px; padding: 0 32px; font-size: 1.05rem; }
+.tt-btn-block { width: 100%; }
+
+.tt-btn:focus-visible, .tt-option:focus-visible, .tt-q-btn:focus-visible,
+.tt-filter-btn:focus-visible, .tt-back:focus-visible {
+  outline: 3px solid var(--tt-primary); outline-offset: 2px;
+}
+
+/* ---------- Màn hình bắt đầu ---------- */
+.tt-rules { text-align: left; margin: 16px auto 24px; padding-left: 20px; color: var(--tt-muted); max-width: 440px; }
+.tt-rules li { margin-bottom: 6px; }
+.tt-status { color: var(--tt-muted); }
+.tt-alert { padding: 12px 14px; border-radius: 10px; margin: 0 0 16px; text-align: left; }
+.tt-alert-error { background: var(--tt-wrong-soft); color: #991b1b; border: 1px solid #fca5a5; }
+
+/* ---------- Tiến độ ---------- */
+.tt-progress { margin-bottom: 14px; }
+.tt-progress-text { font-size: .95rem; margin-bottom: 6px; }
+.tt-progress-bar { height: 10px; background: var(--tt-border); border-radius: 999px; overflow: hidden; }
+.tt-progress-fill { height: 100%; width: 0; background: var(--tt-primary); border-radius: 999px; transition: width .25s ease; }
+
+/* ---------- Bố cục làm bài ---------- */
+.tt-layout { display: grid; grid-template-columns: minmax(0, 1fr) 320px; gap: 16px; align-items: start; }
+.tt-side { position: sticky; top: 76px; }
+.tt-side-title { margin: 0 0 12px; font-size: 1rem; }
+
+/* ---------- Câu hỏi ---------- */
+.tt-q-head { display: flex; align-items: center; gap: 10px; margin-bottom: 10px; flex-wrap: wrap; }
+.tt-q-number { font-weight: 700; color: var(--tt-primary); font-size: 1.05rem; }
+.tt-q-chapter { font-size: .8rem; padding: 2px 10px; border-radius: 999px; background: var(--tt-bg); color: var(--tt-muted); }
+.tt-q-text { font-size: 1.1rem; font-weight: 500; margin: 0 0 18px; white-space: pre-line; overflow-wrap: anywhere; }
+
+/* ---------- Đáp án ---------- */
+.tt-options { display: flex; flex-direction: column; gap: 10px; }
+.tt-option {
+  display: flex; align-items: flex-start; gap: 12px;
+  width: 100%; padding: 12px 14px; text-align: left;
+  background: var(--tt-surface); color: inherit; font: inherit;
+  border: 2px solid var(--tt-border); border-radius: 10px; cursor: pointer;
+  transition: border-color .15s, background .15s;
+}
+.tt-option:hover { border-color: var(--tt-primary); background: #f8faff; }
+.tt-option-key {
+  flex: 0 0 auto; width: 30px; height: 30px; border-radius: 50%;
+  display: grid; place-items: center; font-weight: 700; font-size: .9rem;
+  background: var(--tt-bg); color: var(--tt-muted);
+}
+.tt-option-text { flex: 1; padding-top: 3px; overflow-wrap: anywhere; white-space: pre-line; }
+
+.tt-option.is-selected { border-color: var(--tt-primary); background: var(--tt-primary-soft); }
+.tt-option.is-selected .tt-option-key { background: var(--tt-primary); color: #fff; }
+
+/* Chế độ xem lại: không bấm được */
+.tt-review-item .tt-option { cursor: default; }
+.tt-review-item .tt-option:hover { border-color: var(--tt-border); background: var(--tt-surface); }
+.tt-review-item .tt-option.is-correct { border-color: var(--tt-correct); background: var(--tt-correct-soft); }
+.tt-review-item .tt-option.is-correct .tt-option-key { background: var(--tt-correct); color: #fff; }
+.tt-review-item .tt-option.is-wrong { border-color: var(--tt-wrong); background: var(--tt-wrong-soft); }
+.tt-review-item .tt-option.is-wrong .tt-option-key { background: var(--tt-wrong); color: #fff; }
+
+/* ---------- Điều hướng ---------- */
+.tt-nav { display: flex; justify-content: space-between; gap: 12px; margin-top: 14px; }
+.tt-nav .tt-btn { flex: 1; }
+.tt-submit-mobile { display: none; margin-top: 12px; }
+
+/* ---------- Bảng số câu ---------- */
+.tt-palette { display: grid; grid-template-columns: repeat(6, 1fr); gap: 6px; }
+.tt-q-btn {
+  aspect-ratio: 1; min-height: 40px; padding: 0;
+  border: 1px solid var(--tt-border); border-radius: 8px;
+  background: var(--tt-surface); color: var(--tt-muted);
+  font: inherit; font-weight: 600; font-size: .9rem; cursor: pointer;
+}
+.tt-q-btn:hover { border-color: var(--tt-primary); }
+.tt-q-btn.is-answered { background: var(--tt-primary); border-color: var(--tt-primary); color: #fff; }
+.tt-q-btn.is-current  { outline: 3px solid var(--tt-warn); outline-offset: 1px; }
+
+.tt-legend { display: flex; flex-wrap: wrap; gap: 6px 14px; margin: 14px 0; font-size: .82rem; color: var(--tt-muted); }
+.tt-legend span { display: inline-flex; align-items: center; gap: 6px; }
+.tt-dot { width: 14px; height: 14px; border-radius: 4px; display: inline-block; }
+.tt-dot-answered { background: var(--tt-primary); }
+.tt-dot-empty    { background: var(--tt-surface); border: 1px solid var(--tt-border); }
+.tt-dot-current  { background: var(--tt-surface); outline: 2px solid var(--tt-warn); }
+
+/* ---------- Kết quả ---------- */
+.tt-summary { text-align: center; margin-bottom: 20px; }
+.tt-score { display: flex; justify-content: center; align-items: baseline; gap: 8px; margin-bottom: 16px; }
+.tt-score-label { color: var(--tt-muted); }
+.tt-score-value { font-size: 3.4rem; font-weight: 800; color: var(--tt-primary); line-height: 1; }
+.tt-score-max { font-size: 1.2rem; color: var(--tt-muted); }
+
+.tt-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin: 0 0 20px; }
+.tt-stat { padding: 12px 8px; border-radius: 10px; }
+.tt-stat dt { font-size: .85rem; margin: 0; }
+.tt-stat dd { margin: 2px 0 0; font-size: 1.7rem; font-weight: 700; }
+.tt-stat-correct { background: var(--tt-correct-soft); color: #166534; }
+.tt-stat-wrong   { background: var(--tt-wrong-soft);   color: #991b1b; }
+.tt-stat-skipped { background: var(--tt-warn-soft);    color: #92400e; }
+
+.tt-actions { display: flex; justify-content: center; gap: 12px; flex-wrap: wrap; }
+
+/* ---------- Xem lại ---------- */
+.tt-review-bar { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; margin-bottom: 12px; }
+.tt-review-title { margin: 0; font-size: 1.15rem; }
+.tt-filter { display: flex; gap: 6px; flex-wrap: wrap; }
+.tt-filter-btn {
+  min-height: 36px; padding: 0 14px; border-radius: 999px;
+  border: 1px solid var(--tt-border); background: var(--tt-surface);
+  font: inherit; font-size: .9rem; cursor: pointer; color: var(--tt-text);
+}
+.tt-filter-btn.is-active { background: var(--tt-primary); border-color: var(--tt-primary); color: #fff; }
+
+.tt-review-list { display: flex; flex-direction: column; gap: 14px; }
+.tt-review-item { border-left: 5px solid var(--tt-border); }
+.tt-review-item.is-correct { border-left-color: var(--tt-correct); }
+.tt-review-item.is-wrong   { border-left-color: var(--tt-wrong); }
+.tt-review-item.is-skipped { border-left-color: var(--tt-warn); }
+
+.tt-badge { font-size: .78rem; font-weight: 700; padding: 2px 10px; border-radius: 999px; }
+.tt-badge-correct { background: var(--tt-correct-soft); color: #166534; }
+.tt-badge-wrong   { background: var(--tt-wrong-soft);   color: #991b1b; }
+.tt-badge-skipped { background: var(--tt-warn-soft);    color: #92400e; }
+
+/* ---------- Hộp xác nhận ---------- */
+.tt-modal {
+  position: fixed; inset: 0; z-index: 100;
+  display: grid; place-items: center; padding: 16px;
+  background: rgba(15, 23, 42, .55);
+}
+.tt-modal-box { width: 100%; max-width: 420px; background: var(--tt-surface); border-radius: var(--tt-radius); padding: 22px; box-shadow: 0 10px 40px rgba(0,0,0,.25); }
+.tt-modal-box h3 { margin: 0 0 8px; }
+.tt-modal-box p { margin: 0 0 18px; color: var(--tt-muted); }
+.tt-modal-actions { display: flex; justify-content: flex-end; gap: 10px; }
+
+/* ---------- Điện thoại / máy tính bảng ---------- */
+@media (max-width: 900px) {
+  .tt-layout { grid-template-columns: 1fr; }
+  .tt-side { position: static; order: 2; }
+  .tt-main { order: 1; }
+  .tt-submit-desktop { display: none; }
+  .tt-submit-mobile { display: inline-flex; }
+}
+@media (max-width: 520px) {
+  .tt-app { padding: 0 12px 32px; }
+  .tt-topbar { margin: 0 -12px 12px; padding: 8px 12px; gap: 8px; }
+  .tt-title { font-size: 1rem; }
+  .tt-back { font-size: .9rem; }
+  .tt-timer { padding: 4px 10px; }
+  .tt-timer-label { display: none; }
+  .tt-timer-value { font-size: 1.1rem; }
+  .tt-card { padding: 14px; }
+  .tt-q-text { font-size: 1.02rem; }
+  .tt-palette { grid-template-columns: repeat(5, 1fr); }
+  .tt-score-value { font-size: 2.8rem; }
+  .tt-stat dd { font-size: 1.4rem; }
+  .tt-actions .tt-btn { flex: 1; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tt-timer.is-danger { animation: none; }
+  .tt-progress-fill, .tt-btn, .tt-option { transition: none; }
+}

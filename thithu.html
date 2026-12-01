@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Thi thử tổng hợp 60 câu</title>
+
+  <!-- Nếu web hiện tại có file CSS chung (vd: css/style.css) thì bỏ comment dòng dưới
+       để thừa hưởng font/màu hiện có. Phải đặt TRƯỚC thithu.css. -->
+  <!-- <link rel="stylesheet" href="css/style.css"> -->
+  <link rel="stylesheet" href="css/thithu.css">
+</head>
+<body class="tt-body">
+
+<div class="tt-app" id="tt-app">
+
+  <!-- ========== THANH TRÊN CÙNG ========== -->
+  <header class="tt-topbar">
+    <a class="tt-back" href="index.html" id="tt-home-link">&larr; Trang chủ</a>
+    <h1 class="tt-title">Thi thử tổng hợp</h1>
+    <div class="tt-timer" id="tt-timer" hidden aria-live="off">
+      <span class="tt-timer-label">Còn lại</span>
+      <span class="tt-timer-value" id="tt-timer-value">60:00</span>
+    </div>
+  </header>
+
+  <!-- ========== MÀN HÌNH 1: BẮT ĐẦU / LỖI / ĐANG TẢI ========== -->
+  <section class="tt-screen" id="tt-screen-start">
+    <div class="tt-card tt-center">
+      <h2>Đề thi thử tổng hợp 60 câu</h2>
+      <ul class="tt-rules">
+        <li>60 câu lấy ngẫu nhiên từ Chương 1 đến Chương 6, không trùng câu.</li>
+        <li>Thời gian làm bài: 60 phút.</li>
+        <li>Thang điểm 10: điểm = số câu đúng / 60 × 10.</li>
+        <li>Hết giờ, bài sẽ tự động được nộp.</li>
+      </ul>
+
+      <p class="tt-status" id="tt-loading" hidden>Đang tải dữ liệu câu hỏi…</p>
+      <div class="tt-alert tt-alert-error" id="tt-error" role="alert" hidden></div>
+
+      <button type="button" class="tt-btn tt-btn-primary tt-btn-lg" id="tt-btn-start">Bắt đầu làm bài</button>
+    </div>
+  </section>
+
+  <!-- ========== MÀN HÌNH 2: LÀM BÀI ========== -->
+  <section class="tt-screen" id="tt-screen-exam" hidden>
+
+    <div class="tt-progress">
+      <div class="tt-progress-text">
+        Đã làm <strong id="tt-answered-count">0</strong>/<span id="tt-total-count">60</span> câu
+      </div>
+      <div class="tt-progress-bar" role="progressbar" aria-valuemin="0" aria-valuemax="60" aria-valuenow="0" id="tt-progress-bar">
+        <div class="tt-progress-fill" id="tt-progress-fill"></div>
+      </div>
+    </div>
+
+    <div class="tt-layout">
+
+      <!-- Khung câu hỏi -->
+      <main class="tt-main">
+        <article class="tt-card tt-question">
+          <div class="tt-q-head">
+            <span class="tt-q-number" id="tt-q-number">Câu 1</span>
+            <span class="tt-q-chapter" id="tt-q-chapter" hidden></span>
+          </div>
+          <p class="tt-q-text" id="tt-q-text"></p>
+          <div class="tt-options" id="tt-options" role="radiogroup" aria-label="Đáp án">
+            <!-- JS sẽ render 4 đáp án theo mẫu:
+            <button type="button" class="tt-option" role="radio" aria-checked="false" data-key="A">
+              <span class="tt-option-key">A</span>
+              <span class="tt-option-text">...</span>
+            </button> -->
+          </div>
+        </article>
+
+        <div class="tt-nav">
+          <button type="button" class="tt-btn tt-btn-ghost" id="tt-btn-prev">&larr; Câu trước</button>
+          <button type="button" class="tt-btn tt-btn-ghost" id="tt-btn-next">Câu sau &rarr;</button>
+        </div>
+
+        <!-- Nút nộp bài hiển thị trên điện thoại -->
+        <button type="button" class="tt-btn tt-btn-danger tt-btn-block tt-submit-mobile" data-action="submit">NỘP BÀI</button>
+      </main>
+
+      <!-- Bảng số câu -->
+      <aside class="tt-side">
+        <div class="tt-card">
+          <h3 class="tt-side-title">Danh sách câu hỏi</h3>
+          <div class="tt-palette" id="tt-palette">
+            <!-- JS render 60 nút:
+            <button type="button" class="tt-q-btn is-answered is-current" data-index="0">1</button> -->
+          </div>
+          <div class="tt-legend">
+            <span><i class="tt-dot tt-dot-answered"></i>Đã làm</span>
+            <span><i class="tt-dot tt-dot-empty"></i>Chưa làm</span>
+            <span><i class="tt-dot tt-dot-current"></i>Đang xem</span>
+          </div>
+          <button type="button" class="tt-btn tt-btn-danger tt-btn-block tt-submit-desktop" data-action="submit">NỘP BÀI</button>
+        </div>
+      </aside>
+
+    </div>
+  </section>
+
+  <!-- ========== MÀN HÌNH 3: KẾT QUẢ + XEM LẠI ========== -->
+  <section class="tt-screen" id="tt-screen-result" hidden>
+
+    <div class="tt-card tt-summary">
+      <div class="tt-score">
+        <span class="tt-score-label">Điểm</span>
+        <span class="tt-score-value" id="tt-score">0</span>
+        <span class="tt-score-max">/ 10</span>
+      </div>
+      <dl class="tt-stats">
+        <div class="tt-stat tt-stat-correct"><dt>Câu đúng</dt><dd id="tt-stat-correct">0</dd></div>
+        <div class="tt-stat tt-stat-wrong"><dt>Câu sai</dt><dd id="tt-stat-wrong">0</dd></div>
+        <div class="tt-stat tt-stat-skipped"><dt>Chưa trả lời</dt><dd id="tt-stat-skipped">0</dd></div>
+      </dl>
+      <div class="tt-actions">
+        <button type="button" class="tt-btn tt-btn-primary" id="tt-btn-new">LÀM ĐỀ MỚI</button>
+        <a class="tt-btn tt-btn-ghost" href="index.html" id="tt-btn-home">VỀ TRANG CHỦ</a>
+      </div>
+    </div>
+
+    <div class="tt-review-bar">
+      <h2 class="tt-review-title">Xem lại bài làm</h2>
+      <div class="tt-filter" role="tablist" aria-label="Lọc câu hỏi">
+        <button type="button" class="tt-filter-btn is-active" data-filter="all">Tất cả</button>
+        <button type="button" class="tt-filter-btn" data-filter="wrong">Sai</button>
+        <button type="button" class="tt-filter-btn" data-filter="skipped">Chưa làm</button>
+        <button type="button" class="tt-filter-btn" data-filter="correct">Đúng</button>
+      </div>
+    </div>
+
+    <div class="tt-review-list" id="tt-review-list">
+      <!-- JS render từng câu theo mẫu:
+      <article class="tt-card tt-review-item is-wrong" data-status="wrong">
+        <div class="tt-q-head">
+          <span class="tt-q-number">Câu 5</span>
+          <span class="tt-badge tt-badge-wrong">Sai</span>
+        </div>
+        <p class="tt-q-text">...</p>
+        <div class="tt-options">
+          <div class="tt-option is-correct"><span class="tt-option-key">A</span><span class="tt-option-text">...</span></div>
+          <div class="tt-option is-wrong"><span class="tt-option-key">B</span><span class="tt-option-text">...</span></div>
+        </div>
+      </article> -->
+    </div>
+  </section>
+
+</div>
+
+<!-- ========== HỘP XÁC NHẬN NỘP BÀI ========== -->
+<div class="tt-modal" id="tt-modal" hidden>
+  <div class="tt-modal-box" role="dialog" aria-modal="true" aria-labelledby="tt-modal-title">
+    <h3 id="tt-modal-title">Nộp bài?</h3>
+    <p id="tt-modal-text">Bạn chưa trả lời 0 câu. Sau khi nộp sẽ không thể sửa đáp án.</p>
+    <div class="tt-modal-actions">
+      <button type="button" class="tt-btn tt-btn-ghost" id="tt-modal-cancel">Làm tiếp</button>
+      <button type="button" class="tt-btn tt-btn-danger" id="tt-modal-ok">Nộp bài</button>
+    </div>
+  </div>
+</div>
+
+<!-- JS sẽ viết ở bước sau: <script src="js/thithu.js"></script> -->
+</body>
+</html>
