@@ -1,9 +1,13 @@
 {
   "chapter": 6,
+  "title": "Hệ thống vào ra",
+  "totalQuestions": 44,
   "questions": [
     {
       "id": 1,
+      "label": "6.1",
       "question": "Không thể nối trực tiếp thiết bị ngoại vi (TBNV) với bus hệ thống, vì:",
+      "image": null,
       "answers": {
         "A": "BXL không thể điều khiển được tất cả các TBNV",
         "B": "Tốc độ trao đổi, khuôn dạng dữ liệu khác nhau",
@@ -11,11 +15,13 @@
         "D": "Tất cả các ý đều đúng"
       },
       "correctAnswer": "D",
-      "explanation": "Cả ba lý do trên đều đúng, vì vậy cần có modul vào/ra làm trung gian."
+      "needsReview": false
     },
     {
       "id": 2,
+      "label": "6.2",
       "question": "Chức năng của Modul vào/ra:",
+      "image": null,
       "answers": {
         "A": "Nối ghép với BXL và hệ thống nhớ",
         "B": "Nối ghép với một hoặc nhiều TBNV",
@@ -23,11 +29,13 @@
         "D": "Cả a và b đều sai"
       },
       "correctAnswer": "C",
-      "explanation": "Modul vào/ra nối ghép với BXL, hệ thống nhớ và với một hoặc nhiều TBNV."
+      "needsReview": false
     },
     {
       "id": 3,
+      "label": "6.3",
       "question": "Các thành phần cơ bản của TBNV:",
+      "image": null,
       "answers": {
         "A": "Bộ chuyển đổi tín hiệu, Logic điều khiển, Bộ đệm",
         "B": "Bộ chuyển đổi trạng thái, Logic đọc, Bộ đếm tiến",
@@ -35,11 +43,13 @@
         "D": "Bộ chuyển đổi địa chỉ, Logic nhận, Bộ đếm lùi"
       },
       "correctAnswer": "A",
-      "explanation": "TBNV gồm: bộ chuyển đổi tín hiệu, logic điều khiển và bộ đệm."
+      "needsReview": false
     },
     {
       "id": 4,
+      "label": "6.4",
       "question": "Đối với chức năng của Modul vào/ra, phát biểu nào sau đây là sai:",
+      "image": null,
       "answers": {
         "A": "Điều khiển và định thời gian",
         "B": "Một Modul chỉ nối ghép được với một TBNV",
@@ -47,11 +57,13 @@
         "D": "Bộ đệm dữ liệu, phát hiện lỗi"
       },
       "correctAnswer": "B",
-      "explanation": "Một modul vào/ra có thể nối ghép với một hoặc nhiều TBNV."
+      "needsReview": false
     },
     {
       "id": 5,
+      "label": "6.5",
       "question": "Có các phương pháp địa chỉ hoá cổng vào/ra:",
+      "image": null,
       "answers": {
         "A": "Vào/ra cách biệt",
         "B": "Vào/ra theo bản đồ bộ nhớ",
@@ -59,11 +71,13 @@
         "D": "Cả a và b đúng"
       },
       "correctAnswer": "D",
-      "explanation": "Hai phương pháp: vào/ra cách biệt và vào/ra theo bản đồ bộ nhớ."
+      "needsReview": false
     },
     {
       "id": 6,
+      "label": "6.6",
       "question": "Đối với phương pháp vào/ra cách biệt, phát biểu nào sau đây là sai:",
+      "image": null,
       "answers": {
         "A": "Không gian địa chỉ cổng không nằm trong không gian địa chỉ bộ nhớ",
         "B": "Dùng các lệnh truy nhập bộ nhớ để truy nhập cổng",
@@ -71,11 +85,13 @@
         "D": "Sử dụng các lệnh vào/ra trực tiếp"
       },
       "correctAnswer": "B",
-      "explanation": "Vào/ra cách biệt dùng các lệnh vào/ra riêng, không dùng lệnh truy nhập bộ nhớ."
+      "needsReview": false
     },
     {
       "id": 7,
+      "label": "6.7",
       "question": "Đối với phương pháp vào/ra cách biệt, phát biểu nào sau đây là đúng:",
+      "image": null,
       "answers": {
         "A": "Không gian địa chỉ cổng nằm trong không gian địa chỉ bộ nhớ",
         "B": "Dùng các lệnh truy nhập bộ nhớ để truy nhập cổng",
@@ -83,11 +99,13 @@
         "D": "Dùng chung tín hiệu truy nhập cho cả bộ nhớ và cổng vào/ra"
       },
       "correctAnswer": "C",
-      "explanation": "Vào/ra cách biệt sử dụng các lệnh vào/ra trực tiếp (IN, OUT)."
+      "needsReview": false
     },
     {
       "id": 8,
+      "label": "6.8",
       "question": "Đối với phương pháp vào/ra theo bản đồ bộ nhớ, phát biểu nào sau đây là sai:",
+      "image": null,
       "answers": {
         "A": "Không gian địa chỉ cổng nằm trong không gian địa chỉ bộ nhớ",
         "B": "Dùng các lệnh truy nhập bộ nhớ để truy nhập cổng",
@@ -95,11 +113,13 @@
         "D": "Dùng chung tín hiệu truy nhập cho cả cổng và bộ nhớ"
       },
       "correctAnswer": "C",
-      "explanation": "Vào/ra theo bản đồ bộ nhớ dùng chung tín hiệu truy nhập nên không cần tín hiệu phân biệt cổng hay bộ nhớ."
+      "needsReview": false
     },
     {
       "id": 9,
+      "label": "6.9",
       "question": "Đối với phương pháp vào/ra theo bản đồ bộ nhớ, phát biểu nào sau đây là đúng:",
+      "image": null,
       "answers": {
         "A": "Không gian địa chỉ cổng nằm ngoài không gian địa chỉ bộ nhớ",
         "B": "Phải phân biệt tín hiệu khi truy nhập bộ nhớ hay cổng vào/ra",
@@ -107,11 +127,13 @@
         "D": "Dùng các lệnh truy nhập bộ nhớ để truy nhập cổng"
       },
       "correctAnswer": "D",
-      "explanation": "Cổng được coi như ngăn nhớ nên dùng các lệnh truy nhập bộ nhớ để truy nhập cổng."
+      "needsReview": false
     },
     {
       "id": 10,
+      "label": "6.10",
       "question": "Có 3 phương pháp điều khiển vào/ra như sau:",
+      "image": null,
       "answers": {
         "A": "Vào/ra bằng chương trình, bằng ngắt, bằng DMA",
         "B": "Vào/ra bằng chương trình, bằng hệ thống, bằng DMA",
@@ -119,11 +141,13 @@
         "D": "Vào/ra bằng ngắt, bằng truy nhập CPU, bằng hệ điều hành"
       },
       "correctAnswer": "A",
-      "explanation": "Ba phương pháp: vào/ra bằng chương trình, bằng ngắt và bằng DMA."
+      "needsReview": false
     },
     {
       "id": 11,
+      "label": "6.11",
       "question": "Với phương pháp vào/ra bằng chương trình (CT), phát biểu nào sau đây là sai:",
+      "image": null,
       "answers": {
         "A": "Dùng lệnh vào/ra trong CT để trao đổi dữ liệu với cổng",
         "B": "TBNV là đối tượng chủ động trong trao đổi dữ liệu",
@@ -131,11 +155,13 @@
         "D": "TBNV là đối tượng bị động trong trao đổi dữ liệu"
       },
       "correctAnswer": "B",
-      "explanation": "Ở vào/ra bằng chương trình, CPU là đối tượng chủ động, TBNV bị động."
+      "needsReview": false
     },
     {
       "id": 12,
+      "label": "6.12",
       "question": "Với phương pháp vào/ra bằng chương trình (CT), phát biểu nào sau đây là đúng:",
+      "image": null,
       "answers": {
         "A": "Đây là phương pháp trao đổi dữ liệu đơn giản nhất",
         "B": "Đây là phương pháp trao đổi dữ liệu nhanh nhất",
@@ -143,11 +169,13 @@
         "D": "Cả b và c đều đúng"
       },
       "correctAnswer": "A",
-      "explanation": "Vào/ra bằng chương trình là phương pháp đơn giản nhất."
+      "needsReview": false
     },
     {
       "id": 13,
+      "label": "6.13",
       "question": "Với phương pháp vào/ra bằng ngắt, phát biểu nào sau đây là sai:",
+      "image": null,
       "answers": {
         "A": "TBNV là đối tượng chủ động trao đổi dữ liệu",
         "B": "CPU không phải chờ trạng thái sẵn sàng của TBNV",
@@ -155,11 +183,13 @@
         "D": "Modul vào/ra ngắt CPU khi nó ở trạng thái sẵn sàng"
       },
       "correctAnswer": "C",
-      "explanation": "Ở vào/ra bằng ngắt, CPU không chờ modul vào/ra; modul tự ngắt CPU khi sẵn sàng."
+      "needsReview": false
     },
     {
       "id": 14,
+      "label": "6.14",
       "question": "Với phương pháp vào/ra bằng ngắt, phát biểu nào sau đây là đúng:",
+      "image": null,
       "answers": {
         "A": "TBNV là đối tượng chủ động trong trao đổi dữ liệu",
         "B": "Là phương pháp hoàn toàn xử lý bằng phần cứng",
@@ -167,11 +197,13 @@
         "D": "Là phương pháp hoàn toàn xử lý bằng phần mềm"
       },
       "correctAnswer": "A",
-      "explanation": "TBNV (qua modul vào/ra) chủ động yêu cầu ngắt CPU khi sẵn sàng."
+      "needsReview": false
     },
     {
       "id": 15,
+      "label": "6.15",
       "question": "Số lượng phương pháp xác định modul ngắt là:",
+      "image": null,
       "answers": {
         "A": "4 phương pháp",
         "B": "3 phương pháp",
@@ -179,11 +211,13 @@
         "D": "1 phương pháp"
       },
       "correctAnswer": "A",
-      "explanation": "4 phương pháp: nhiều đường yêu cầu ngắt, kiểm tra vòng bằng phần mềm, kiểm tra vòng bằng phần cứng, chiếm bus."
+      "needsReview": false
     },
     {
       "id": 16,
+      "label": "6.16",
       "question": "Các phương pháp xác định modul ngắt gồm có:",
+      "image": null,
       "answers": {
         "A": "Kiểm tra vòng bằng phần mềm và phần cứng, chiếm bus, chiếm CPU",
         "B": "Nhiều đường yêu cầu ngắt, kiểm tra vòng bằng phần mềm, chiếm bus, chiếm bộ nhớ",
@@ -191,11 +225,13 @@
         "D": "Nhiều đường yêu cầu ngắt, kiểm tra vòng bằng phần mềm và phần cứng, chiếm bus"
       },
       "correctAnswer": "D",
-      "explanation": "Gồm: nhiều đường yêu cầu ngắt, kiểm tra vòng bằng phần mềm, kiểm tra vòng bằng phần cứng, chiếm bus."
+      "needsReview": false
     },
     {
       "id": 17,
+      "label": "6.17",
       "question": "Với phương pháp nhiều đường yêu cầu ngắt (trong việc xác định modul ngắt), phát biểu nào sau đây là đúng:",
+      "image": null,
       "answers": {
         "A": "CPU có một đường yêu cầu ngắt cho các modul vào/ra",
         "B": "CPU phải có các đường yêu cầu ngắt khác nhau cho mỗi modul vào/ra",
@@ -203,11 +239,13 @@
         "D": "CPU có nhiều đường yêu cầu ngắt cho mỗi modul vào/ra"
       },
       "correctAnswer": "B",
-      "explanation": "Mỗi modul vào/ra nối với một đường yêu cầu ngắt riêng của CPU (nên số thiết bị bị hạn chế)."
+      "needsReview": false
     },
     {
       "id": 18,
+      "label": "6.18",
       "question": "Với phương pháp kiểm tra vòng bằng phần mềm (trong việc xác định modul ngắt), phát biểu nào sau đây là đúng:",
+      "image": null,
       "answers": {
         "A": "BXL kiểm tra một lúc nhiều modul vào/ra",
         "B": "Tốc độ khá nhanh",
@@ -215,11 +253,13 @@
         "D": "BXL thực hiện phần mềm kiểm tra từng modul vào/ra"
       },
       "correctAnswer": "D",
-      "explanation": "BXL chạy chương trình phần mềm để kiểm tra lần lượt từng modul vào/ra (tốc độ chậm)."
+      "needsReview": false
     },
     {
       "id": 19,
+      "label": "6.19",
       "question": "Với phương pháp kiểm tra vòng bằng phần cứng (trong việc xác định modul ngắt), phát biểu nào sau đây là sai:",
+      "image": null,
       "answers": {
         "A": "BXL phát tín hiệu chấp nhận ngắt đến chuỗi các modul vào/ra",
         "B": "Modul vào/ra đặt vectơ ngắt lên bus dữ liệu",
@@ -227,11 +267,13 @@
         "D": "Tất cả đều sai"
       },
       "correctAnswer": "D",
-      "explanation": "Các phát biểu a, b, c đều đúng nên phát biểu 'tất cả đều sai' là sai."
+      "needsReview": false
     },
     {
       "id": 20,
+      "label": "6.20",
       "question": "Hình vẽ dưới là sơ đồ của phương pháp xác định modul ngắt nào:",
+      "image": "images/chuong6/c6_q20.png",
       "answers": {
         "A": "Kiểm tra vòng bằng phần mềm",
         "B": "Kiểm tra vòng bằng phần cứng",
@@ -239,11 +281,13 @@
         "D": "Chiếm bus"
       },
       "correctAnswer": "C",
-      "explanation": "Hình: mỗi modul vào/ra nối với một đường INTR riêng (INTR 0 -> INTR 3) vào thanh ghi ngắt của BXL."
+      "needsReview": false
     },
     {
       "id": 21,
+      "label": "6.21",
       "question": "Hình vẽ dưới là sơ đồ của phương pháp xác định modul ngắt nào:",
+      "image": "images/chuong6/c6_q21.png",
       "answers": {
         "A": "Kiểm tra vòng bằng phần mềm",
         "B": "Kiểm tra vòng bằng phần cứng",
@@ -251,11 +295,13 @@
         "D": "Chiếm bus"
       },
       "correctAnswer": "A",
-      "explanation": "Hình: các modul dùng chung một đường INTR; BXL phải kiểm tra lần lượt từng modul bằng phần mềm."
+      "needsReview": false
     },
     {
       "id": 22,
+      "label": "6.22",
       "question": "Hình vẽ dưới là sơ đồ của phương pháp xác định modul ngắt nào:",
+      "image": "images/chuong6/c6_q22.png",
       "answers": {
         "A": "Kiểm tra vòng bằng phần mềm",
         "B": "Kiểm tra vòng bằng phần cứng",
@@ -263,11 +309,13 @@
         "D": "Chiếm bus"
       },
       "correctAnswer": "B",
-      "explanation": "Hình: tín hiệu INTA đi qua chuỗi các modul, modul yêu cầu ngắt đặt vectơ ngắt lên bus dữ liệu (kiểm tra vòng bằng phần cứng)."
+      "needsReview": false
     },
     {
       "id": 23,
+      "label": "6.23",
       "question": "Với hình vẽ dưới đây, phát biểu nào sau đây là đúng:",
+      "image": "images/chuong6/c6_q23.png",
       "answers": {
         "A": "Ngắt X và ngắt Y cùng được đáp ứng một lúc",
         "B": "Đây là sơ đồ ngắt lồng nhau",
@@ -275,11 +323,13 @@
         "D": "Xử lý xong ngắt X rồi xử lý ngắt Y"
       },
       "correctAnswer": "D",
-      "explanation": "Hình: chương trình người dùng chạy tới chỗ ngắt, xử lý xong ngắt X rồi mới xử lý ngắt Y (ngắt tuần tự)."
+      "needsReview": false
     },
     {
       "id": 24,
+      "label": "6.24",
       "question": "Với hình vẽ dưới đây, phát biểu nào sau đây là sai:",
+      "image": "images/chuong6/c6_q24.png",
       "answers": {
         "A": "Đây là sơ đồ ngắt tuần tự",
         "B": "Ngắt X được phục vụ trước ngắt Y",
@@ -287,11 +337,13 @@
         "D": "Ngắt Y được phục vụ sau ngắt X"
       },
       "correctAnswer": "C",
-      "explanation": "Ở sơ đồ ngắt tuần tự, ngắt X được yêu cầu và phục vụ trước; không phải ngắt Y gửi yêu cầu trước."
+      "needsReview": false
     },
     {
       "id": 25,
+      "label": "6.25",
       "question": "Với hình vẽ dưới đây, phát biểu nào sau đây là đúng:",
+      "image": "images/chuong6/c6_q25.png",
       "answers": {
         "A": "Đây là sơ đồ ngắt tuần tự",
         "B": "Đây là sơ đồ ngắt lồng nhau",
@@ -299,11 +351,13 @@
         "D": "Ngắt X và ngắt Y có cùng mức ưu tiên"
       },
       "correctAnswer": "B",
-      "explanation": "Hình: trong khi đang xử lý ngắt X thì ngắt Y xen vào và được xử lý trước (ngắt lồng nhau)."
+      "needsReview": false
     },
     {
       "id": 26,
+      "label": "6.26",
       "question": "Với hình vẽ dưới đây, phát biểu nào sau đây là sai:",
+      "image": "images/chuong6/c6_q26.png",
       "answers": {
         "A": "Ngắt Y có mức ưu tiên cao hơn ngắt X",
         "B": "Đây là sơ đồ ngắt lồng nhau",
@@ -311,11 +365,13 @@
         "D": "Ngắt X được xử lý xong trước ngắt Y"
       },
       "correctAnswer": "D",
-      "explanation": "Ở ngắt lồng nhau, ngắt Y (ưu tiên cao hơn) được xử lý xong trước, rồi mới quay lại hoàn tất ngắt X."
+      "needsReview": false
     },
     {
       "id": 27,
+      "label": "6.27",
       "question": "Với phương pháp vào/ra bằng DMA, phát biểu nào sau đây là đúng:",
+      "image": null,
       "answers": {
         "A": "Là phương pháp do CPU điều khiển trao đổi dữ liệu",
         "B": "Là phương pháp không do CPU điều khiển trao đổi dữ liệu",
@@ -323,11 +379,13 @@
         "D": "Là phương pháp trao đổi dữ liệu giữa TBNV và CPU nhanh nhất"
       },
       "correctAnswer": "B",
-      "explanation": "DMA do bộ điều khiển DMAC điều khiển, không do CPU điều khiển trao đổi dữ liệu."
+      "needsReview": false
     },
     {
       "id": 28,
+      "label": "6.28",
       "question": "Với phương pháp vào/ra bằng DMA, phát biểu nào sau đây là đúng:",
+      "image": null,
       "answers": {
         "A": "TBNV dùng tín hiệu DACK để yêu cầu trao đổi dữ liệu",
         "B": "CPU dùng tín hiệu DREQ để trả lời đồng ý DMA",
@@ -335,11 +393,13 @@
         "D": "DMAC gửi tín hiệu HLDA để xin dùng các đường bus"
       },
       "correctAnswer": "C",
-      "explanation": "TBNV gửi DREQ để yêu cầu DMA; DMAC gửi HRQ xin dùng bus; CPU trả lời HLDA; DMAC trả lời TBNV bằng DACK."
+      "needsReview": false
     },
     {
       "id": 29,
+      "label": "6.29",
       "question": "Với phương pháp vào/ra bằng DMA, phát biểu nào sau đây là sai:",
+      "image": null,
       "answers": {
         "A": "Hoàn toàn do DMAC điều khiển trao đổi dữ liệu",
         "B": "Đây là quá trình trao đổi dữ liệu giữa TBNV và bộ nhớ",
@@ -347,11 +407,13 @@
         "D": "CPU và DMAC kết hợp điều khiển trao đổi dữ liệu"
       },
       "correctAnswer": "D",
-      "explanation": "Quá trình trao đổi dữ liệu hoàn toàn do DMAC điều khiển, CPU không kết hợp điều khiển."
+      "needsReview": false
     },
     {
       "id": 30,
+      "label": "6.30",
       "question": "Với phương pháp vào/ra bằng DMA, phát biểu nào sau đây là sai:",
+      "image": null,
       "answers": {
         "A": "Đây là phương pháp có tốc độ trao đổi dữ liệu chậm",
         "B": "Đây là phương pháp có tốc độ trao đổi dữ liệu nhanh",
@@ -359,23 +421,27 @@
         "D": "Nhu cầu trao đổi dữ liệu xuất phát từ TBNV"
       },
       "correctAnswer": "A",
-      "explanation": "DMA là phương pháp có tốc độ trao đổi dữ liệu nhanh."
+      "needsReview": false
     },
     {
       "id": 31,
+      "label": "6.31",
       "question": "Có các kiểu trao đổi dữ liệu DMA như sau:",
+      "image": null,
       "answers": {
         "A": "DMA cả mảng, DMA theo khối, DMA một lần",
         "B": "DMA ăn trộm chu kỳ, DMA một nửa, DMA trong suốt",
         "C": "DMA một nửa, DMA ăn trộm chu kỳ, DMA cả mảng",
-        "D": "DMA theo khối, DMA ăn trộm chu kỳ, DMA trong suốt"
+        "D": "DMA theo khối, DMA ăn trôm chu kỳ, DMA trong suốt"
       },
       "correctAnswer": "D",
-      "explanation": "Ba kiểu DMA: theo khối, ăn trộm chu kỳ và trong suốt."
+      "needsReview": false
     },
     {
       "id": 32,
+      "label": "6.32",
       "question": "Đối với ngắt cứng, phát biểu nào sau đây là đúng:",
+      "image": null,
       "answers": {
         "A": "Có hai loại ngắt cứng",
         "B": "Mọi ngắt cứng đều chắn được",
@@ -383,11 +449,13 @@
         "D": "Ngắt cứng MI là ngắt không chắn được"
       },
       "correctAnswer": "A",
-      "explanation": "Có hai loại ngắt cứng: ngắt chắn được (INTR) và ngắt không chắn được (NMI)."
+      "needsReview": false
     },
     {
       "id": 33,
+      "label": "6.33",
       "question": "Đối với ngắt cứng, phát biểu nào sau đây là sai:",
+      "image": null,
       "answers": {
         "A": "Có hai loại ngắt cứng",
         "B": "Mọi ngắt cứng đều chắn được",
@@ -395,11 +463,13 @@
         "D": "Ngắt cứng MI là ngắt chắn được"
       },
       "correctAnswer": "B",
-      "explanation": "Ngắt cứng gồm cả loại chắn được (INTR) và không chắn được (NMI) nên không phải mọi ngắt cứng đều chắn được."
+      "needsReview": false
     },
     {
       "id": 34,
+      "label": "6.34",
       "question": "Đối với ngắt mềm, phát biểu nào sau đây là đúng:",
+      "image": null,
       "answers": {
         "A": "Do BXL sinh ra",
         "B": "Do TBNV gửi đến",
@@ -407,11 +477,13 @@
         "D": "Không phải là lệnh trong chương trình"
       },
       "correctAnswer": "C",
-      "explanation": "Ngắt mềm do lệnh ngắt (ví dụ INT n) nằm trong chương trình sinh ra."
+      "needsReview": false
     },
     {
       "id": 35,
+      "label": "6.35",
       "question": "Đối với ngắt mềm, phát biểu nào sau đây là sai:",
+      "image": null,
       "answers": {
         "A": "Không do bộ nhớ sinh ra",
         "B": "Không do TBNV gửi đến",
@@ -419,11 +491,13 @@
         "D": "Là một lệnh trong chương trình"
       },
       "correctAnswer": "C",
-      "explanation": "Ngắt mềm là một lệnh nằm trong chương trình."
+      "needsReview": false
     },
     {
       "id": 36,
+      "label": "6.36",
       "question": "Đối với ngắt ngoại lệ, phát biểu nào sau đây là đúng:",
+      "image": null,
       "answers": {
         "A": "Là ngắt do lỗi chương trình sinh ra",
         "B": "Là ngắt từ bên ngoài gửi đến",
@@ -431,11 +505,13 @@
         "D": "Là ngắt không bình thường"
       },
       "correctAnswer": "A",
-      "explanation": "Ngắt ngoại lệ do lỗi xảy ra khi chương trình thực hiện (chia cho 0, tràn số, lệnh sai...)."
+      "needsReview": false
     },
     {
       "id": 37,
+      "label": "6.37",
       "question": "Đối với ngắt ngoại lệ, phát biểu nào sau đây là sai:",
+      "image": null,
       "answers": {
         "A": "Lệnh chia cho 0 sinh ra ngắt ngoại lệ",
         "B": "Lệnh sai cú pháp sinh ra ngắt ngoại lệ",
@@ -443,11 +519,13 @@
         "D": "Lỗi bộ nhớ sinh ra ngắt ngoại lệ"
       },
       "correctAnswer": "D",
-      "explanation": "Theo đáp án của tài liệu gốc."
+      "needsReview": false
     },
     {
       "id": 38,
+      "label": "6.38",
       "question": "Các bước của quá trình DMA diễn ra theo thứ tự sau đây:",
+      "image": null,
       "answers": {
         "A": "DREQ -> HLDA -> DACK -> HRQ -> trao đổi dữ liệu-> kết thúc",
         "B": "DREQ -> HRQ -> HLDA -> DACK -> trao đổi dữ liệu-> kết thúc",
@@ -455,11 +533,13 @@
         "D": "HRQ -> DACK -> DREQ -> HLDA -> trao đổi dữ liệu-> kết thúc"
       },
       "correctAnswer": "B",
-      "explanation": "TBNV gửi DREQ -> DMAC gửi HRQ xin bus -> CPU trả lời HLDA -> DMAC gửi DACK cho TBNV -> trao đổi dữ liệu -> kết thúc."
+      "needsReview": false
     },
     {
       "id": 39,
+      "label": "6.39",
       "question": "Đối với kiểu DMA theo khối, phát biểu nào sau đây là đúng:",
+      "image": null,
       "answers": {
         "A": "Lúc nào bus rỗi thì truyền dữ liệu",
         "B": "BXL bị ép buộc treo tạm thời từng chu kỳ bus",
@@ -467,11 +547,13 @@
         "D": "Truyền xong hết dữ liệu mới trả lại bus cho BXL"
       },
       "correctAnswer": "D",
-      "explanation": "DMA theo khối: DMAC chiếm bus, truyền xong toàn bộ khối dữ liệu mới trả bus cho BXL."
+      "needsReview": false
     },
     {
       "id": 40,
+      "label": "6.40",
       "question": "Đối với kiểu DMA theo khối, phát biểu nào sau đây là sai:",
+      "image": null,
       "answers": {
         "A": "BXL nhường hoàn toàn bus cho DMAC",
         "B": "BXL không bị ép buộc treo tạm thời từng chu kỳ bus",
@@ -479,11 +561,13 @@
         "D": "Truyền xong hết dữ liệu mới trả lại bus cho BXL"
       },
       "correctAnswer": "C",
-      "explanation": "DMA theo khối truyền liên tục cả khối dữ liệu, không truyền ngắt quãng từng nhóm 2 byte."
+      "needsReview": false
     },
     {
       "id": 41,
+      "label": "6.41",
       "question": "Đối với kiểu DMA ăn trộm chu kỳ, phát biểu nào sau đây là đúng:",
+      "image": null,
       "answers": {
         "A": "BXL và DMAC xen kẽ nhau sử dụng bus",
         "B": "BXL sử dụng bus hoàn toàn",
@@ -491,11 +575,13 @@
         "D": "Khi bộ nhớ rỗi thì DMAC dùng bus"
       },
       "correctAnswer": "A",
-      "explanation": "DMA ăn trộm chu kỳ: BXL và DMAC xen kẽ nhau sử dụng bus."
+      "needsReview": false
     },
     {
       "id": 42,
+      "label": "6.42",
       "question": "Đối với kiểu DMA ăn trộm chu kỳ, phát biểu nào sau đây là sai:",
+      "image": null,
       "answers": {
         "A": "DMAC chỉ sử dụng một số chu kỳ nào đó của bus",
         "B": "BXL không sử dụng bus hoàn toàn",
@@ -503,11 +589,13 @@
         "D": "Dữ liệu không được truyền một cách liên tục"
       },
       "correctAnswer": "C",
-      "explanation": "DMAC chỉ dùng một số chu kỳ của bus chứ không sử dụng bus hoàn toàn."
+      "needsReview": false
     },
     {
       "id": 43,
+      "label": "6.43",
       "question": "Đối với kiểu DMA trong suốt, phát biểu nào sau đây là đúng:",
+      "image": null,
       "answers": {
         "A": "Khi DMAC không dùng bus thì BXL tranh thủ dùng bus",
         "B": "Khi BXL không dùng bus thì tranh thủ tiến hành DMA",
@@ -515,11 +603,13 @@
         "D": "BXL bị DMAC ép buộc nhường bus"
       },
       "correctAnswer": "B",
-      "explanation": "DMA trong suốt: DMAC chỉ tranh thủ tiến hành DMA khi BXL không dùng bus."
+      "needsReview": false
     },
     {
       "id": 44,
+      "label": "6.44",
       "question": "Đối với kiểu DMA trong suốt, phát biểu nào sau đây là sai:",
+      "image": null,
       "answers": {
         "A": "Khi DMAC không dùng bus thì BXL tranh thủ dùng bus",
         "B": "DMA được tiến hành khi BXL không dùng bus",
@@ -527,7 +617,7 @@
         "D": "BXL và DMAC không cùng một lúc dùng bus"
       },
       "correctAnswer": "A",
-      "explanation": "Ở DMA trong suốt, BXL luôn được ưu tiên dùng bus; DMAC mới là bên tranh thủ lúc BXL không dùng."
+      "needsReview": false
     }
   ]
 }
