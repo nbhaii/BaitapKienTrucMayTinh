@@ -7,6 +7,7 @@
       "id": 1,
       "label": "1.1",
       "question": "Trình tự xử lý thông tin của máy tính điện tử là:",
+      "image": null,
       "answers": {
         "A": "CPU -> Đĩa cứng -> Màn hình",
         "B": "Nhận thông tin -> Xử lý thông tin -> Xuất thông tin",
@@ -20,6 +21,7 @@
       "id": 2,
       "label": "1.2",
       "question": "Các chức năng cơ bản của máy tính:",
+      "image": null,
       "answers": {
         "A": "Lưu trữ dữ liệu, Chạy chương trình, Nối ghép với TBNV, Truy nhập bộ nhớ.",
         "B": "Trao đổi dữ liệu, Điều khiển, Thực hiện lệnh, Xử lý dữ liệu.",
@@ -33,6 +35,7 @@
       "id": 3,
       "label": "1.3",
       "question": "Các thành phần cơ bản của máy tính:",
+      "image": null,
       "answers": {
         "A": "RAM, CPU, ổ đĩa cứng, Bus liên kết",
         "B": "Hệ thống nhớ, Bus liên kết, ROM, Bàn phím",
@@ -46,9 +49,10 @@
       "id": 4,
       "label": "1.4",
       "question": "Bộ xử lý gồm các thành phần (không kể bus bên trong):",
+      "image": null,
       "answers": {
         "A": "Khối điều khiển, Các thanh ghi, Cổng vào/ra",
-        "B": "Khối điều khiển, ALU, Các thanh ghi",
+        "B": "Khối điền khiển, ALU, Các thanh ghi",
         "C": "Các thanh ghi, DAC, Khối điều khiển",
         "D": "ALU, Các thanh ghi, Cổng vào/ra."
       },
@@ -59,6 +63,7 @@
       "id": 5,
       "label": "1.5",
       "question": "Hệ thống nhớ của máy tính bao gồm:",
+      "image": null,
       "answers": {
         "A": "Cache, Bộ nhớ ngoài",
         "B": "Bộ nhớ ngoài, ROM",
@@ -72,6 +77,7 @@
       "id": 6,
       "label": "1.6",
       "question": "Hệ thống vào/ra của máy tính không bao gồm đồng thời các thiết bị sau:",
+      "image": null,
       "answers": {
         "A": "Đĩa từ, Loa, Đĩa CD-ROM",
         "B": "Màn hình, RAM, Máy in",
@@ -85,6 +91,7 @@
       "id": 7,
       "label": "1.7",
       "question": "Trong máy tính, có các loại bus liên kết hệ thống như sau:",
+      "image": null,
       "answers": {
         "A": "Chỉ dẫn, Chức năng, Điều khiển",
         "B": "Điều khiển, Dữ liệu, Địa chỉ",
@@ -98,20 +105,21 @@
       "id": 8,
       "label": "1.8",
       "question": "Các hoạt động của máy tính gồm:",
+      "image": null,
       "answers": {
         "A": "Ngắt, Giải mã lệnh, Vào/ra",
         "B": "Xử lý số liệu, Ngắt, Thực hiện chương trình",
         "C": "Thực hiện chương trình, ngắt, vào/ra",
         "D": "Tính toán kết quả, Lưu trữ dữ liệu, vào/ra"
       },
-      "correctAnswer": "D",
-      "needsReview": true,
-      "reviewNote": "Đáp án trong file đáp án là D, nhưng phương án C ('Thực hiện chương trình, ngắt, vào/ra') mới khớp với giáo trình. Cần kiểm tra lại."
+      "correctAnswer": "C",
+      "needsReview": false
     },
     {
       "id": 9,
       "label": "1.9",
       "question": "Bộ đếm chương trình của máy tính không phải là:",
+      "image": null,
       "answers": {
         "A": "Thanh ghi chứa địa chỉ lệnh",
         "B": "Thanh ghi chứa lệnh sắp thực hiện",
@@ -125,6 +133,7 @@
       "id": 10,
       "label": "1.10",
       "question": "Có các loại ngắt sau trong máy tính:",
+      "image": null,
       "answers": {
         "A": "Ngắt cứng, ngắt mềm, ngắt trung gian",
         "B": "Ngắt ngoại lệ, ngắt cứng, ngắt INTR",
@@ -138,6 +147,7 @@
       "id": 11,
       "label": "1.11",
       "question": "Trong máy tính, ngắt NMI là:",
+      "image": null,
       "answers": {
         "A": "Ngắt ngoại lệ không chắn được",
         "B": "Ngắt mềm không chắn được",
@@ -151,6 +161,7 @@
       "id": 12,
       "label": "1.12",
       "question": "Khi Bộ xử lý đang thực hiện chương trình, nếu có ngắt (không bị cấm) gửi đến, thì nó:",
+      "image": null,
       "answers": {
         "A": "Thực hiện xong chương trình rồi thực hiện ngắt",
         "B": "Từ chối ngắt, không phục vụ",
@@ -164,6 +175,7 @@
       "id": 13,
       "label": "1.13",
       "question": "Máy tính Von Newmann là máy tính:",
+      "image": null,
       "answers": {
         "A": "Chỉ có 01 bộ xử lý, thực hiện các lệnh tuần tự",
         "B": "Có thể thực hiện nhiều lệnh cùng một lúc (song song)",
@@ -177,6 +189,7 @@
       "id": 14,
       "label": "1.14",
       "question": "Máy tính ENIAC là máy tính:",
+      "image": null,
       "answers": {
         "A": "Do Bộ giáo dục Mỹ đặt hàng",
         "B": "Là máy tính ra đời vào những năm 1970",
@@ -190,6 +203,7 @@
       "id": 15,
       "label": "1.15",
       "question": "Đối với các tín hiệu điều khiển, phát biểu nào sau đây là sai:",
+      "image": null,
       "answers": {
         "A": "MEMR là tín hiệu đọc lệnh (dữ liệu) từ bộ nhớ",
         "B": "MEMW là tín hiệu đọc lệnh từ bộ nhớ",
@@ -203,6 +217,7 @@
       "id": 16,
       "label": "1.16",
       "question": "Phát biểu nào sau đây là đúng:",
+      "image": null,
       "answers": {
         "A": "INTR là tín hiệu cứng chắn được",
         "B": "INTR là tín hiệu ngắt mềm",
@@ -216,6 +231,7 @@
       "id": 17,
       "label": "1.17",
       "question": "Phát biểu nào sau đây là sai:",
+      "image": null,
       "answers": {
         "A": "INTA là tín hiệu CPU trả lời đồng ý chấp nhận ngắt",
         "B": "INTA là tín hiệu gửi từ bộ xử lý ra ngoài",
@@ -229,6 +245,7 @@
       "id": 18,
       "label": "1.18",
       "question": "Phát biểu nào sau đây là đúng:",
+      "image": null,
       "answers": {
         "A": "HOLD là tín hiệu CPU trả lời ra bên ngoài",
         "B": "HOLD không phải là tín hiệu điều khiển",
@@ -242,6 +259,7 @@
       "id": 19,
       "label": "1.19",
       "question": "Phát biểu nào sau đây là đúng:",
+      "image": null,
       "answers": {
         "A": "HLDA là tín hiệu CPU chấp nhận nhường bus",
         "B": "HLDA là tín hiệu CPU không chấp nhận nhường bus",
@@ -255,6 +273,7 @@
       "id": 20,
       "label": "1.20",
       "question": "Cho đến nay, máy tính đã phát triển qua:",
+      "image": null,
       "answers": {
         "A": "5 thế hệ",
         "B": "4 thế hệ",
@@ -268,6 +287,7 @@
       "id": 21,
       "label": "1.21",
       "question": "Trong các giai đoạn phát triển của máy tính, phát biểu nào sau đây là đúng:",
+      "image": null,
       "answers": {
         "A": "Thế hệ thứ nhất dùng transistor",
         "B": "Thế hệ thứ ba dùng transistor",
@@ -281,6 +301,7 @@
       "id": 22,
       "label": "1.22",
       "question": "Trong các giai đoạn phát triển của máy tính, phát biểu nào sau đây là sai:",
+      "image": null,
       "answers": {
         "A": "Thế hệ thứ hai dùng transistor",
         "B": "Thế hệ thứ ba dùng transistor",
@@ -294,6 +315,7 @@
       "id": 23,
       "label": "1.23",
       "question": "Theo luật Moore, số lượng transistor sẽ tăng gấp đôi sau mỗi:",
+      "image": null,
       "answers": {
         "A": "22 tháng",
         "B": "20 tháng",
@@ -307,6 +329,7 @@
       "id": 24,
       "label": "1.24",
       "question": "Tín hiệu điều khiển MEMR là tín hiệu:",
+      "image": null,
       "answers": {
         "A": "Đọc lệnh/dữ liệu từ ngăn nhớ",
         "B": "Ghi lệnh/dữ liệu ra ngăn nhớ",
@@ -320,6 +343,7 @@
       "id": 25,
       "label": "1.25",
       "question": "Tín hiệu điều khiển MEMW là tín hiệu:",
+      "image": null,
       "answers": {
         "A": "Đọc lệnh/dữ liệu từ ngăn nhớ",
         "B": "Ghi lệnh/dữ liệu ra ngăn nhớ",
@@ -327,13 +351,13 @@
         "D": "Ghi dữ liệu ra ngăn nhớ"
       },
       "correctAnswer": "D",
-      "needsReview": true,
-      "reviewNote": "Phương án B ('Ghi lệnh/dữ liệu ra ngăn nhớ') và D ('Ghi dữ liệu ra ngăn nhớ') đều có thể hiểu là đúng. Đáp án theo file là D, nên kiểm tra lại."
+      "needsReview": false
     },
     {
       "id": 26,
       "label": "1.26",
       "question": "Tín hiệu điều khiển IOR là tín hiệu:",
+      "image": null,
       "answers": {
         "A": "Đọc lệnh/dữ liệu từ ngăn nhớ",
         "B": "Ghi lệnh/dữ liệu ra ngăn nhớ",
@@ -347,6 +371,7 @@
       "id": 27,
       "label": "1.27",
       "question": "Tín hiệu điều khiển IOW là tín hiệu:",
+      "image": null,
       "answers": {
         "A": "Đọc lệnh/dữ liệu từ TBNV",
         "B": "Ghi lệnh/dữ liệu ra TBNV",
@@ -360,6 +385,7 @@
       "id": 28,
       "label": "1.28",
       "question": "Tín hiệu điều khiển INTR là tín hiệu:",
+      "image": null,
       "answers": {
         "A": "Từ bên ngoài gửi đến CPU xin ngắt",
         "B": "Từ CPU gửi ra ngoài xin ngắt",
@@ -373,6 +399,7 @@
       "id": 29,
       "label": "1.29",
       "question": "Tín hiệu điều khiển INTA là tín hiệu:",
+      "image": null,
       "answers": {
         "A": "CPU trả lời không chấp nhận ngắt",
         "B": "CPU trả lời chấp nhận ngắt",
@@ -386,6 +413,7 @@
       "id": 30,
       "label": "1.30",
       "question": "Tín hiệu điều khiển HOLD là tín hiệu:",
+      "image": null,
       "answers": {
         "A": "CPU trả lời chấp nhận ngắt",
         "B": "CPU gửi ra ngoài xin dùng bus",
@@ -399,6 +427,7 @@
       "id": 31,
       "label": "1.31",
       "question": "Tín hiệu điều khiển HLDA là tín hiệu:",
+      "image": null,
       "answers": {
         "A": "CPU trả lời không chấp nhận ngắt",
         "B": "CPU trả lời chấp nhận ngắt",
@@ -412,6 +441,7 @@
       "id": 32,
       "label": "1.32",
       "question": "Với tín hiệu điều khiển MEMR, phát biểu nào sau đây là sai:",
+      "image": null,
       "answers": {
         "A": "Là tín hiệu do CPU phát ra",
         "B": "Là tín hiệu điều khiển truy nhập bộ nhớ",
@@ -425,6 +455,7 @@
       "id": 33,
       "label": "1.33",
       "question": "Với tín hiệu điều khiển MEMW, phát biểu nào sau đây là sai:",
+      "image": null,
       "answers": {
         "A": "Là tín hiệu được phát ra bởi CPU",
         "B": "Là tín hiệu do bên ngoài gửi đến CPU",
@@ -438,6 +469,7 @@
       "id": 34,
       "label": "1.34",
       "question": "Với tín hiệu điều khiển IOR, phát biểu nào sau đây là sai:",
+      "image": null,
       "answers": {
         "A": "Là tín hiệu điều khiển truy nhập cổng vào/ra",
         "B": "Là tín hiệu điều khiển do CPU phát ra",
@@ -451,6 +483,7 @@
       "id": 35,
       "label": "1.35",
       "question": "Với tín hiệu điều khiển IOW, phát biểu nào sau đây là sai:",
+      "image": null,
       "answers": {
         "A": "Là tín hiệu từ bên ngoài xin ngắt cổng vào/ra",
         "B": "Là tín hiệu điều khiển do CPU phát ra",
@@ -464,6 +497,7 @@
       "id": 36,
       "label": "1.36",
       "question": "Với tín hiệu điều khiển INTR, phát biểu nào sau đây là sai:",
+      "image": null,
       "answers": {
         "A": "Là tín hiệu điều khiển từ bên ngoài gửi đến CPU",
         "B": "Là tín hiệu điều khiển do CPU phát ra",
@@ -477,6 +511,7 @@
       "id": 37,
       "label": "1.37",
       "question": "Với tín hiệu điều khiển INTA, phát biểu nào sau đây là sai:",
+      "image": null,
       "answers": {
         "A": "Là tín hiệu chấp nhận ngắt",
         "B": "Là tín hiệu điều khiển do CPU phát ra",
@@ -490,6 +525,7 @@
       "id": 38,
       "label": "1.38",
       "question": "Với tín hiệu điều khiển NMI, phát biểu nào sau đây là sai:",
+      "image": null,
       "answers": {
         "A": "Là tín hiệu từ bên ngoài gửi đến CPU",
         "B": "Là tín hiệu ngắt chắn được",
@@ -503,6 +539,7 @@
       "id": 39,
       "label": "1.39",
       "question": "Với tín hiệu điều khiển HOLD, phát biểu nào sau đây là sai:",
+      "image": null,
       "answers": {
         "A": "Là tín hiệu do CPU phát ra",
         "B": "Là tín hiệu từ bên ngoài gửi đến CPU",
@@ -516,6 +553,7 @@
       "id": 40,
       "label": "1.40",
       "question": "Với tín hiệu điều khiển HLDA, phát biểu nào sau đây là sai:",
+      "image": null,
       "answers": {
         "A": "Là tín hiệu trả lời của CPU",
         "B": "Là tín hiệu đồng ý nhường bus",
@@ -529,6 +567,7 @@
       "id": 41,
       "label": "1.41",
       "question": "Theo cách phân loại truyền thống, có các loại máy tính sau đây:",
+      "image": null,
       "answers": {
         "A": "Bộ vi điều khiển, máy tính cá nhân, máy tính lớn, siêu máy tính, máy vi tính",
         "B": "Máy tính xách tay, máy tính lớn, máy tính để bàn, máy vi tính, siêu máy tính",
@@ -542,6 +581,7 @@
       "id": 42,
       "label": "1.42",
       "question": "Theo cách phân loại hiện đại, có các loại máy tính sau đây:",
+      "image": null,
       "answers": {
         "A": "Máy tính để bàn, máy tính lớn, máy tính nhúng",
         "B": "Máy tính để bàn, máy chủ, máy tính nhúng",
