@@ -1,9 +1,13 @@
 {
   "chapter": 5,
+  "title": "Hệ thống nhớ",
+  "totalQuestions": 71,
   "questions": [
     {
       "id": 1,
+      "label": "5.1",
       "question": "Đối với bộ nhớ ROM, phát biểu nào sau đây là sai:",
+      "image": null,
       "answers": {
         "A": "Có tất cả 5 loại ROM",
         "B": "Là loại bộ nhớ khả biến",
@@ -11,11 +15,13 @@
         "D": "Là nơi chứa các vi chương trình"
       },
       "correctAnswer": "B",
-      "explanation": "ROM là bộ nhớ không khả biến (mất điện vẫn giữ thông tin)."
+      "needsReview": false
     },
     {
       "id": 2,
+      "label": "5.2",
       "question": "Đối với bộ nhớ ROM, phát biểu nào sau đây là đúng:",
+      "image": null,
       "answers": {
         "A": "Có thể dùng điện để xoá PROM",
         "B": "PROM là loại ROM có thể xoá và ghi lại nhiều lần",
@@ -23,11 +29,13 @@
         "D": "Có thể dùng điện để xoá EPROM"
       },
       "correctAnswer": "C",
-      "explanation": "EPROM có thể xoá (bằng tia cực tím) và ghi lại nhiều lần."
+      "needsReview": false
     },
     {
       "id": 3,
+      "label": "5.3",
       "question": "Đối với bộ nhớ RAM, phát biểu nào sau đây là sai:",
+      "image": null,
       "answers": {
         "A": "Là loại bộ nhớ không khả biến",
         "B": "Là nơi lưu giữ thông tin tạm thời",
@@ -35,11 +43,13 @@
         "D": "Là bộ nhớ đọc/ghi tuỳ ý"
       },
       "correctAnswer": "A",
-      "explanation": "RAM là bộ nhớ khả biến (mất điện thì mất thông tin)."
+      "needsReview": false
     },
     {
       "id": 4,
+      "label": "5.4",
       "question": "Đối với bộ nhớ RAM, phát biểu nào sau đây là đúng:",
+      "image": null,
       "answers": {
         "A": "Là loại bộ nhớ không khả biến",
         "B": "RAM là viết tắt của: Read Access Memory",
@@ -47,11 +57,13 @@
         "D": "Là nơi lưu giữ thông tin mà máy tính đang xử lý"
       },
       "correctAnswer": "D",
-      "explanation": "RAM lưu giữ chương trình và dữ liệu mà máy tính đang xử lý."
+      "needsReview": false
     },
     {
       "id": 5,
+      "label": "5.5",
       "question": "Đối với bộ nhớ ROM, phát biểu nào sau đây là đúng:",
+      "image": null,
       "answers": {
         "A": "Được chế tạo từ mạch lật",
         "B": "Được chế tạo từ transistor",
@@ -59,11 +71,13 @@
         "D": "Cả b và c"
       },
       "correctAnswer": "D",
-      "explanation": "ROM được chế tạo từ diode hoặc transistor."
+      "needsReview": false
     },
     {
       "id": 6,
+      "label": "5.6",
       "question": "Đối với bộ nhớ RAM, phát biểu nào sau đây là sai:",
+      "image": null,
       "answers": {
         "A": "DRAM được chế tạo từ mạch lật",
         "B": "DRAM được chế tạo từ tụ điện",
@@ -71,11 +85,13 @@
         "D": "SRAM không cần phải làm tươi"
       },
       "correctAnswer": "A",
-      "explanation": "DRAM chế tạo từ tụ điện (cần làm tươi); SRAM chế tạo từ mạch lật."
+      "needsReview": false
     },
     {
       "id": 7,
+      "label": "5.7",
       "question": "Cho chip nhớ SRAM có dung lượng 64K x 4 bit, phát biểu nào sau đây là đúng:",
+      "image": null,
       "answers": {
         "A": "Các đường địa chỉ là: A0 -> A15",
         "B": "Các đường địa chỉ là: D0 -> D15",
@@ -83,11 +99,13 @@
         "D": "Các đường dữ liệu là: D1 -> D8"
       },
       "correctAnswer": "A",
-      "explanation": "64K = 2^16 ngăn nhớ nên cần 16 đường địa chỉ A0 -> A15 (và 4 đường dữ liệu)."
+      "needsReview": false
     },
     {
       "id": 8,
+      "label": "5.8",
       "question": "Cho chip nhớ SRAM có dung lượng 16K x 8 bit, phát biểu nào sau đây là sai:",
+      "image": null,
       "answers": {
         "A": "Có 14 đường địa chỉ",
         "B": "Có 8 đường dữ liệu",
@@ -95,11 +113,13 @@
         "D": "Các đường địa chỉ là: A0 -> A14"
       },
       "correctAnswer": "D",
-      "explanation": "16K = 2^14 nên các đường địa chỉ là A0 -> A13."
+      "needsReview": false
     },
     {
       "id": 9,
-      "question": "Cho chip nhớ SRAM có các tín hiệu: A0 -> A13, D0 -> D15 , RD, WE. Phát biểu nào sau đây là sai:",
+      "label": "5.9",
+      "question": "Cho chip nhớ SRAM có các tín hiệu: A0 -> A13, D0 -> D15, RD, WE. Phát biểu nào sau đây là sai:",
+      "image": null,
       "answers": {
         "A": "Dung lượng của chip là: 16K x 16 bit",
         "B": "WE là tín hiệu điều khiển ghi dữ liệu",
@@ -107,11 +127,13 @@
         "D": "RD là tín hiệu điều khiển đọc dữ liệu"
       },
       "correctAnswer": "C",
-      "explanation": "RD là tín hiệu điều khiển đọc dữ liệu, WE mới là điều khiển ghi."
+      "needsReview": false
     },
     {
       "id": 10,
-      "question": "Cho chip nhớ DRAM có các tín hiệu: A0 -> A7, D0 -> D7 , RD, WE. Phát biểu nào sau đây là đúng:",
+      "label": "5.10",
+      "question": "Cho chip nhớ DRAM có các tín hiệu: A0 -> A7, D0 -> D7, RD, WE. Phát biểu nào sau đây là đúng:",
+      "image": null,
       "answers": {
         "A": "Dung lượng của chip là: 64K x 8 bit",
         "B": "Dung lượng của chip là: 8K x 8 bit",
@@ -119,11 +141,13 @@
         "D": "WE là tín hiệu điều khiển đọc dữ liệu"
       },
       "correctAnswer": "A",
-      "explanation": "DRAM dồn kênh địa chỉ hàng/cột: 8 đường địa chỉ cho 2^(2x8) = 64K ngăn nhớ, mỗi ngăn 8 bit."
+      "needsReview": false
     },
     {
       "id": 11,
+      "label": "5.11",
       "question": "Xét về chức năng, hệ thống nhớ máy tính có thể có ở:",
+      "image": null,
       "answers": {
         "A": "Bên trong bộ xử lý, RAM, đĩa từ",
         "B": "Các thanh ghi, bộ nhớ trong, CD-ROM",
@@ -131,11 +155,13 @@
         "D": "Các thanh ghi, bộ nhớ trong, bộ nhớ ngoài"
       },
       "correctAnswer": "D",
-      "explanation": "Hệ thống nhớ gồm: thanh ghi, bộ nhớ trong và bộ nhớ ngoài."
+      "needsReview": false
     },
     {
       "id": 12,
+      "label": "5.12",
       "question": "Đối với hệ thống nhớ máy tính, có thể có các đơn vị truyền như sau:",
+      "image": null,
       "answers": {
         "A": "Theo từ nhớ",
         "B": "Theo khối nhớ",
@@ -143,11 +169,13 @@
         "D": "Cả a và b đều sai"
       },
       "correctAnswer": "C",
-      "explanation": "Đơn vị truyền có thể là từ nhớ hoặc khối nhớ."
+      "needsReview": false
     },
     {
       "id": 13,
+      "label": "5.13",
       "question": "Xét về các phương pháp truy nhập trong hệ thống nhớ, phát biểu nào sau đây là sai:",
+      "image": null,
       "answers": {
         "A": "Truy nhập tuần tự đối với bộ nhớ cache",
         "B": "Truy nhập liên kết đối với bộ nhớ cache",
@@ -155,11 +183,13 @@
         "D": "Truy nhập trực tiếp đối với đĩa từ"
       },
       "correctAnswer": "A",
-      "explanation": "Cache dùng truy nhập liên kết, không phải truy nhập tuần tự."
+      "needsReview": false
     },
     {
       "id": 14,
+      "label": "5.14",
       "question": "Đối với hệ thống nhớ, có các kiểu vật lý như sau:",
+      "image": null,
       "answers": {
         "A": "Bộ nhớ từ, RAM, bộ nhớ cache",
         "B": "Bộ nhớ bán dẫn, bộ nhớ từ, bộ nhớ cache",
@@ -167,11 +197,13 @@
         "D": "Bộ nhớ quang, bộ nhớ cache, bộ nhớ từ"
       },
       "correctAnswer": "C",
-      "explanation": "Ba kiểu vật lý: bán dẫn, từ và quang."
+      "needsReview": false
     },
     {
       "id": 15,
+      "label": "5.15",
       "question": "Đối với hệ thống nhớ máy tính, phát biểu nào sau đây không phải là đặc trưng vật lý:",
+      "image": null,
       "answers": {
         "A": "Bộ nhớ khả biến",
         "B": "Bộ nhớ không khả biến",
@@ -179,11 +211,13 @@
         "D": "Bộ nhớ chỉ đọc"
       },
       "correctAnswer": "D",
-      "explanation": "Theo đáp án của tài liệu gốc."
+      "needsReview": false
     },
     {
       "id": 16,
+      "label": "5.16",
       "question": "Xét sơ đồ phân cấp hệ thống nhớ, phát biểu nào sau đây là sai:",
+      "image": null,
       "answers": {
         "A": "Mức thanh ghi là mức trao đổi nhanh nhất",
         "B": "Mức thanh ghi là mức trao đổi chậm nhất",
@@ -191,11 +225,13 @@
         "D": "Mức cache là mức gần thanh ghi nhất"
       },
       "correctAnswer": "B",
-      "explanation": "Thanh ghi là mức trao đổi nhanh nhất chứ không phải chậm nhất."
+      "needsReview": false
     },
     {
       "id": 17,
+      "label": "5.17",
       "question": "Xét sơ đồ phân cấp hệ thống nhớ, phát biểu nào sau đây là đúng:",
+      "image": null,
       "answers": {
         "A": "Từ bộ nhớ cache đến bộ nhớ ngoài, tốc độ nhanh dần",
         "B": "Từ thanh ghi đến bộ xử lý, tốc độ tăng dần",
@@ -203,11 +239,13 @@
         "D": "Từ bộ nhớ trong đến bộ nhớ cache, tần suất truy nhập giảm dần"
       },
       "correctAnswer": "C",
-      "explanation": "Càng gần CPU (về phía thanh ghi) dung lượng càng nhỏ, tốc độ càng nhanh."
+      "needsReview": false
     },
     {
       "id": 18,
+      "label": "5.18",
       "question": "Cho chip nhớ như hình vẽ, đây là ký hiệu của:",
+      "image": "images/chuong5/c5_q18.png",
       "answers": {
         "A": "SRAM 4K x 8 bit",
         "B": "DRAM 4 K x 8 bit",
@@ -215,11 +253,13 @@
         "D": "DRAM 2 K x 8 bit"
       },
       "correctAnswer": "A",
-      "explanation": "Hình: chip có A0 -> A11 (12 đường địa chỉ), D0 -> D7, CS, RD, WR nên là SRAM 2^12 x 8 = 4K x 8 bit."
+      "needsReview": false
     },
     {
       "id": 19,
+      "label": "5.19",
       "question": "Cho chip nhớ như hình vẽ, đây là ký hiệu của:",
+      "image": "images/chuong5/c5_q19.png",
       "answers": {
         "A": "SRAM 8K x 16 bit",
         "B": "DRAM 8K x 16 bit",
@@ -227,11 +267,13 @@
         "D": "DRAM 64M x 16 bit"
       },
       "correctAnswer": "D",
-      "explanation": "Hình: chip có RAS, CAS (DRAM), A0 -> A12 (13 đường), D0 -> D15 nên dung lượng 2^26 x 16 = 64M x 16 bit."
+      "needsReview": false
     },
     {
       "id": 20,
+      "label": "5.20",
       "question": "Đối với bộ nhớ chính (BNC) máy tính, phát biểu nào sau đây là sai:",
+      "image": null,
       "answers": {
         "A": "Chứa các chương trình và dữ liệu dưới dạng thư viện",
         "B": "Về nguyên tắc, người lập trình có thể can thiệp vào toàn bộ BNC",
@@ -239,11 +281,13 @@
         "D": "Được đánh địa chỉ trực tiếp bởi bộ xử lý"
       },
       "correctAnswer": "A",
-      "explanation": "Theo đáp án của tài liệu gốc."
+      "needsReview": false
     },
     {
       "id": 21,
+      "label": "5.21",
       "question": "Đối với bộ nhớ chính (BNC) máy tính, phát biểu nào sau đây là đúng:",
+      "image": null,
       "answers": {
         "A": "Việc đánh địa chỉ cho BNC tuỳ thuộc vào từng hệ điều hành",
         "B": "BNC do bộ xử lý đánh địa chỉ trực tiếp",
@@ -251,11 +295,13 @@
         "D": "Các ngăn nhớ không tổ chức theo byte"
       },
       "correctAnswer": "B",
-      "explanation": "Bộ nhớ chính được bộ xử lý đánh địa chỉ trực tiếp."
+      "needsReview": false
     },
     {
       "id": 22,
+      "label": "5.22",
       "question": "Đối với bộ nhớ cache, phát biểu nào sau đây là đúng:",
+      "image": null,
       "answers": {
         "A": "Cache có thể được đặt trên cùng chip với CPU",
         "B": "Bộ nhớ chính có tốc độ nhanh hơn cache",
@@ -263,11 +309,13 @@
         "D": "Cache không được đặt trên cùng chip với CPU"
       },
       "correctAnswer": "A",
-      "explanation": "Cache (ví dụ L1, L2) có thể nằm ngay trên chip CPU."
+      "needsReview": false
     },
     {
       "id": 23,
+      "label": "5.23",
       "question": "Đối với bộ nhớ cache, phát biểu nào sau đây là đúng:",
+      "image": null,
       "answers": {
         "A": "Bộ nhớ ngoài nhận cả khối dữ liệu từ cache",
         "B": "Truyền dữ liệu giữa CPU và cache theo đơn vị khối nhớ",
@@ -275,11 +323,13 @@
         "D": "Khi cần, CPU nhận dữ liệu trực tiếp từ bộ nhớ chính"
       },
       "correctAnswer": "C",
-      "explanation": "CPU trao đổi với cache theo từ nhớ; cache trao đổi với bộ nhớ chính theo khối nhớ."
+      "needsReview": false
     },
     {
       "id": 24,
+      "label": "5.24",
       "question": "Khi CPU truy nhập cache, có hai khả năng sau:",
+      "image": null,
       "answers": {
         "A": "Trượt cache, trúng cache",
         "B": "Sai cache, đúng cache",
@@ -287,11 +337,13 @@
         "D": "Trong cache, ngoài cache"
       },
       "correctAnswer": "A",
-      "explanation": "Hai khả năng: trúng cache (cache hit) và trượt cache (cache miss)."
+      "needsReview": false
     },
     {
       "id": 25,
+      "label": "5.25",
       "question": "Cache hoạt động nhờ vào nguyên lý:",
+      "image": null,
       "answers": {
         "A": "Nguyên lý hoạt động của máy tính",
         "B": "Nguyên lý điều khiển ghi dữ liệu",
@@ -299,11 +351,13 @@
         "D": "Nguyên lý định vị tham số bộ nhớ"
       },
       "correctAnswer": "D",
-      "explanation": "Cache dựa trên nguyên lý định vị tham chiếu bộ nhớ (về thời gian và không gian)."
+      "needsReview": false
     },
     {
       "id": 26,
+      "label": "5.26",
       "question": "Trong sự trao đổi giữa cache và bộ nhớ chính, phát biểu nào sau đây là sai:",
+      "image": null,
       "answers": {
         "A": "Bộ nhớ chính chia thành các block nhớ",
         "B": "Cache chia thành các line nhớ",
@@ -311,11 +365,13 @@
         "D": "Kích thước line bằng kích thước block"
       },
       "correctAnswer": "C",
-      "explanation": "Bộ nhớ chính chia thành các block, còn cache chia thành các line."
+      "needsReview": false
     },
     {
       "id": 27,
+      "label": "5.27",
       "question": "Xét bộ nhớ cache, mỗi line được gắn thêm Tag là để:",
+      "image": null,
       "answers": {
         "A": "Xác định block nào của bộ nhớ chính đang ở trong line",
         "B": "Xác định cache có dung lượng bao nhiêu",
@@ -323,11 +379,13 @@
         "D": "Xác định cache có bao nhiêu line"
       },
       "correctAnswer": "A",
-      "explanation": "Tag cho biết block nào của bộ nhớ chính đang được chứa trong line."
+      "needsReview": false
     },
     {
       "id": 28,
+      "label": "5.28",
       "question": "Xét bộ nhớ cache, có các kỹ thuật ánh xạ địa chỉ sau đây:",
+      "image": null,
       "answers": {
         "A": "Trực tiếp, liên kết hoàn toàn, liên kết tập hợp",
         "B": "Liên kết hoàn toàn, liên kết phụ thuộc, gián tiếp",
@@ -335,11 +393,13 @@
         "D": "Trực tiếp, liên kết phần tử, liên kết gián đoạn"
       },
       "correctAnswer": "A",
-      "explanation": "Ba kỹ thuật ánh xạ: trực tiếp, liên kết hoàn toàn, liên kết tập hợp."
+      "needsReview": false
     },
     {
       "id": 29,
+      "label": "5.29",
       "question": "Trong kỹ thuật ánh xạ liên kết hoàn toàn, các trường địa chỉ là:",
+      "image": null,
       "answers": {
         "A": "Tag + Word + Line",
         "B": "Tag + Word",
@@ -347,11 +407,13 @@
         "D": "Tag + Line"
       },
       "correctAnswer": "B",
-      "explanation": "Liên kết hoàn toàn: địa chỉ gồm Tag + Word (không có trường Line)."
+      "needsReview": false
     },
     {
       "id": 30,
+      "label": "5.30",
       "question": "Trong kỹ thuật ánh xạ trực tiếp, các trường địa chỉ là:",
+      "image": null,
       "answers": {
         "A": "Tag + Word + Line",
         "B": "Tag + Word",
@@ -359,11 +421,13 @@
         "D": "Tag + Line"
       },
       "correctAnswer": "C",
-      "explanation": "Ánh xạ trực tiếp: địa chỉ gồm Tag + Line + Word."
+      "needsReview": false
     },
     {
       "id": 31,
+      "label": "5.31",
       "question": "Trong kỹ thuật ánh xạ liên kết tập hợp, các trường địa chỉ là:",
+      "image": null,
       "answers": {
         "A": "Tag + Word + Set",
         "B": "Tag + Word",
@@ -371,23 +435,28 @@
         "D": "Tag + Set"
       },
       "correctAnswer": "C",
-      "explanation": "Liên kết tập hợp: địa chỉ gồm Tag + Set + Word."
+      "needsReview": false
     },
     {
       "id": 32,
+      "label": "5.32",
       "question": "Cho máy tính có dung lượng bộ nhớ chính: 128MB, cache: 64KB, line: 8 byte, độ dài ngăn nhớ: 1 byte. Trong trường hợp kỹ thuật ánh xạ trực tiếp, dạng địa chỉ do bộ xử lý phát ra để truy nhập cache là:",
+      "image": null,
       "answers": {
         "A": "12 + 10 + 5",
         "B": "13 + 10 + 4",
         "C": "14 + 11 + 2",
-        "D": "11 + 13 + 3"
+        "D": "14 + 10 + 3"
       },
       "correctAnswer": "D",
-      "explanation": "128MB = 2^27 byte -> địa chỉ 27 bit. Word = 3 bit (line 8 byte). Số line = 64KB/8B = 2^13 -> Line = 13 bit. Tag = 27 - 13 - 3 = 11. Dạng: Tag + Line + Word = 11 + 13 + 3."
+      "needsReview": true,
+      "reviewNote": "Đáp án gốc là D (14 + 10 + 3) nhưng tính theo đề (MM 128MB, cache 64KB, line 8 byte, ô nhớ 1 byte, ánh xạ trực tiếp) ra Tag 11 + Line 13 + Word 3, không có trong các phương án. Giữ nguyên đáp án gốc, cần kiểm tra lại."
     },
     {
       "id": 33,
+      "label": "5.33",
       "question": "Cho máy tính có dung lượng bộ nhớ chính: 256MB, cache: 128KB, line: 16 byte, độ dài ngăn nhớ: 2 byte. Trong trường hợp kỹ thuật ánh xạ trực tiếp, dạng địa chỉ do bộ xử lý phát ra để truy nhập cache là:",
+      "image": null,
       "answers": {
         "A": "11 + 13 + 3",
         "B": "11 + 14 + 2",
@@ -395,11 +464,13 @@
         "D": "12 + 12 + 3"
       },
       "correctAnswer": "A",
-      "explanation": "Ngăn nhớ 2 byte: 256MB = 2^27 ngăn nhớ -> địa chỉ 27 bit. Line 16 byte = 8 ngăn nhớ -> Word = 3. Số line = 128KB/16B = 2^13 -> Line = 13. Tag = 27 - 13 - 3 = 11."
+      "needsReview": false
     },
     {
       "id": 34,
+      "label": "5.34",
       "question": "Cho máy tính có dung lượng bộ nhớ chính: 512MB, cache: 128KB, line: 64 byte, độ dài ngăn nhớ: 4 byte. Trong trường hợp kỹ thuật ánh xạ trực tiếp, dạng địa chỉ do bộ xử lý phát ra để truy nhập cache là:",
+      "image": null,
       "answers": {
         "A": "11 + 11 + 5",
         "B": "12 + 11 + 4",
@@ -407,11 +478,13 @@
         "D": "11 + 12 + 4"
       },
       "correctAnswer": "B",
-      "explanation": "Ngăn nhớ 4 byte: 512MB = 2^27 ngăn nhớ -> địa chỉ 27 bit. Line 64 byte = 16 ngăn nhớ -> Word = 4. Số line = 128KB/64B = 2^11 -> Line = 11. Tag = 27 - 11 - 4 = 12."
+      "needsReview": false
     },
     {
       "id": 35,
+      "label": "5.35",
       "question": "Cho máy tính có dung lượng bộ nhớ chính: 256MB, cache: 64KB, line: 16 byte, độ dài ngăn nhớ: 4 byte. Trong trường hợp kỹ thuật ánh xạ liên kết hoàn toàn, dạng địa chỉ do bộ xử lý phát ra để truy nhập cache là:",
+      "image": null,
       "answers": {
         "A": "13 + 11 + 2",
         "B": "12 + 12 + 2",
@@ -419,11 +492,13 @@
         "D": "24 + 2"
       },
       "correctAnswer": "D",
-      "explanation": "256MB / 4 byte = 2^26 ngăn nhớ -> địa chỉ 26 bit. Line 16 byte = 4 ngăn nhớ -> Word = 2. Tag = 26 - 2 = 24. Dạng: Tag + Word = 24 + 2."
+      "needsReview": false
     },
     {
       "id": 36,
+      "label": "5.36",
       "question": "Cho máy tính có dung lượng bộ nhớ chính: 256MB, cache: 128KB, line: 32 byte, độ dài ngăn nhớ: 4 byte. Trong trường hợp kỹ thuật ánh xạ liên kết hoàn toàn, dạng địa chỉ do bộ xử lý phát ra để truy nhập cache là:",
+      "image": null,
       "answers": {
         "A": "13 + 11 + 2",
         "B": "14 + 10 + 2",
@@ -431,11 +506,13 @@
         "D": "24 + 2"
       },
       "correctAnswer": "C",
-      "explanation": "256MB / 4 byte = 2^26 ngăn nhớ -> địa chỉ 26 bit. Line 32 byte = 8 ngăn nhớ -> Word = 3. Tag = 26 - 3 = 23. Dạng: 23 + 3."
+      "needsReview": false
     },
     {
       "id": 37,
+      "label": "5.37",
       "question": "Cho máy tính có dung lượng bộ nhớ chính: 128MB, cache: 64KB, line: 16 byte, độ dài ngăn nhớ: 1 byte, set: 4 line. Trong trường hợp kỹ thuật ánh xạ liên kết tập hợp, dạng địa chỉ do bộ xử lý phát ra để truy nhập cache là:",
+      "image": null,
       "answers": {
         "A": "13 + 10 + 4",
         "B": "13 + 9 + 5",
@@ -443,23 +520,28 @@
         "D": "14 + 10 + 4"
       },
       "correctAnswer": "A",
-      "explanation": "128MB = 2^27 -> địa chỉ 27 bit. Word = 4. Số line = 64KB/16B = 2^12, mỗi set 4 line -> 2^10 set -> Set = 10. Tag = 27 - 10 - 4 = 13."
+      "needsReview": false
     },
     {
       "id": 38,
+      "label": "5.38",
       "question": "Cho máy tính có dung lượng bộ nhớ chính: 512MB, cache: 128KB, line: 32 byte, độ dài ngăn nhớ: 2 byte, set: 4 line. Trong trường hợp kỹ thuật ánh xạ liên kết tập hợp, dạng địa chỉ do bộ xử lý phát ra để truy nhập cache là:",
+      "image": null,
       "answers": {
         "A": "12 + 12 + 4",
         "B": "13 + 11 + 4",
         "C": "14 + 10 + 4",
         "D": "13 + 9 + 6"
       },
-      "correctAnswer": "C",
-      "explanation": "512MB / 2 byte = 2^28 ngăn nhớ -> địa chỉ 28 bit. Line 32 byte = 16 ngăn nhớ -> Word = 4. Số line = 128KB/32B = 2^12, mỗi set 4 line -> 2^10 set -> Set = 10. Tag = 28 - 10 - 4 = 14."
+      "correctAnswer": "A",
+      "needsReview": true,
+      "reviewNote": "Đáp án gốc là A (12 + 12 + 4) nhưng tính theo đề (MM 512MB, cache 128KB, line 32 byte, ô nhớ 2 byte, set 4 line) ra Tag 14 + Set 10 + Word 4 (phương án C). Giữ nguyên đáp án gốc, cần kiểm tra lại."
     },
     {
       "id": 39,
+      "label": "5.39",
       "question": "Cho máy tính có dung lượng bộ nhớ chính: 256MB, cache: 128KB, line: 128 byte, độ dài ngăn nhớ: 4 byte, set: 8 line. Trong trường hợp kỹ thuật ánh xạ liên kết tập hợp, dạng địa chỉ do bộ xử lý phát ra để truy nhập cache là:",
+      "image": null,
       "answers": {
         "A": "13 + 8 + 5",
         "B": "13 + 7 + 6",
@@ -467,11 +549,13 @@
         "D": "14 + 8 + 6"
       },
       "correctAnswer": "C",
-      "explanation": "256MB / 4 byte = 2^26 ngăn nhớ -> địa chỉ 26 bit. Line 128 byte = 32 ngăn nhớ -> Word = 5. Số line = 128KB/128B = 2^10, mỗi set 8 line -> 2^7 set -> Set = 7. Tag = 26 - 7 - 5 = 14."
+      "needsReview": false
     },
     {
       "id": 40,
+      "label": "5.40",
       "question": "Xét kỹ thuật ánh xạ trực tiếp khi truy nhập cache, thứ tự tìm block trong cache được thực hiện dựa theo các trường trong địa chỉ do CPU phát ra như sau:",
+      "image": null,
       "answers": {
         "A": "Line -> Tag -> Word",
         "B": "Line -> Word -> Tag",
@@ -479,11 +563,13 @@
         "D": "Tag -> Word -> Line"
       },
       "correctAnswer": "A",
-      "explanation": "Dùng trường Line để chọn line, so sánh Tag, rồi dùng Word để chọn từ nhớ trong line."
+      "needsReview": false
     },
     {
       "id": 41,
+      "label": "5.41",
       "question": "Đối với bộ nhớ cache, xét kỹ thuật ánh xạ liên kết tập hợp, thứ tự tìm block trong cache được thực hiện dựa theo các giá trị trong địa chỉ do CPU phát ra như sau:",
+      "image": null,
       "answers": {
         "A": "Word -> Set -> Tag",
         "B": "Set -> Word -> Tag",
@@ -491,23 +577,27 @@
         "D": "Word -> Tag -> Set"
       },
       "correctAnswer": "C",
-      "explanation": "Dùng Set để chọn tập, so sánh Tag với các line trong tập, rồi dùng Word để chọn từ nhớ."
+      "needsReview": false
     },
     {
       "id": 42,
+      "label": "5.42",
       "question": "Xét các thuật toán thay thế dữ liệu trong cache, phát biểu nào sau đây là đúng:",
+      "image": null,
       "answers": {
         "A": "Không có thuật toán",
-        "B": "Ánh xạ trực tiếp không có thuật toán thay thế",
+        "B": "ánh xạ trực tiếp không có thuật toán thay thế",
         "C": "Hai ánh xạ liên kết (hoàn toàn và tập hợp) có 4 thuật toán",
         "D": "Cả b và c đều đúng"
       },
       "correctAnswer": "D",
-      "explanation": "Ánh xạ trực tiếp mỗi block chỉ vào một line nên không cần thuật toán thay thế; hai ánh xạ liên kết có 4 thuật toán."
+      "needsReview": false
     },
     {
       "id": 43,
+      "label": "5.43",
       "question": "Đối với bộ nhớ cache, các thuật toán thay thế dữ liệu là:",
+      "image": null,
       "answers": {
         "A": "Ngẫu nhiên, FIFO, LRU, LFU",
         "B": "Ngẫu nhiên, LIFO, LRU, LFU",
@@ -515,11 +605,13 @@
         "D": "Ngẫu nhiên, LIFO, LTU, LVU"
       },
       "correctAnswer": "A",
-      "explanation": "Bốn thuật toán: Random (ngẫu nhiên), FIFO, LRU, LFU."
+      "needsReview": false
     },
     {
       "id": 44,
+      "label": "5.44",
       "question": "Đối với các phương pháp ghi dữ liệu vào cache, phát biểu nào sau đây là sai:",
+      "image": null,
       "answers": {
         "A": "Write through: ghi đồng thời vào cả cache và bộ nhớ chính",
         "B": "Write back: chỉ ghi vào cache, khi block tương ứng bị thay thế thì mới ghi vào bộ nhớ chính",
@@ -527,11 +619,13 @@
         "D": "Cả a và b đều đúng"
       },
       "correctAnswer": "C",
-      "explanation": "Phát biểu a và b đều đúng nên phát biểu 'cả a và b đều sai' là sai."
+      "needsReview": false
     },
     {
       "id": 45,
+      "label": "5.45",
       "question": "Đối với các phương pháp ghi dữ liệu vào cache, phát biểu nào sau đây là đúng:",
+      "image": null,
       "answers": {
         "A": "Write back: ghi đồng thời vào cả cache và bộ nhớ chính",
         "B": "Write through: chỉ ghi vào cache, khi block tương ứng bị thay thế thì mới ghi vào bộ nhớ chính",
@@ -539,11 +633,13 @@
         "D": "Cả a và b đều đúng"
       },
       "correctAnswer": "C",
-      "explanation": "Hai phát biểu a và b bị đảo ngược tên phương pháp nên cả hai đều sai."
+      "needsReview": false
     },
     {
       "id": 46,
+      "label": "5.46",
       "question": "Đối với các thuật toán (TT) thay thế dữ liệu trong cache, phát biểu nào sau đây là đúng:",
+      "image": null,
       "answers": {
         "A": "FIFO là TT thay đi block mới nhất trong các block hiện nay",
         "B": "LRU là TT thay đi block có tần suất truy nhập ít nhất",
@@ -551,11 +647,13 @@
         "D": "Tất cả đều sai"
       },
       "correctAnswer": "D",
-      "explanation": "FIFO thay block cũ nhất; LRU thay block truy nhập gần đây ít nhất; LFU thay block có tần suất truy nhập ít nhất."
+      "needsReview": false
     },
     {
       "id": 47,
+      "label": "5.47",
       "question": "Đối với các thuật toán (TT) thay thế dữ liệu trong cache, phát biểu nào sau đây là sai:",
+      "image": null,
       "answers": {
         "A": "FIFO là TT thay đi block cũ nhất trong các block hiện nay",
         "B": "FIFO là TT thay đi block có tần suất truy nhập ít nhất",
@@ -563,11 +661,13 @@
         "D": "Random là TT thay đi block ngẫu nhiên"
       },
       "correctAnswer": "B",
-      "explanation": "Thay block có tần suất truy nhập ít nhất là thuật toán LFU, không phải FIFO."
+      "needsReview": false
     },
     {
       "id": 48,
+      "label": "5.48",
       "question": "Đối với các thuật toán (TT) thay thế dữ liệu trong cache, phát biểu nào sau đây là đúng:",
+      "image": null,
       "answers": {
         "A": "LIFO là TT thay đi block cũ nhất trong các block hiện nay",
         "B": "LTU là TT thay đi block có tần suất truy nhập ít nhất",
@@ -575,11 +675,13 @@
         "D": "Tất cả đều sai"
       },
       "correctAnswer": "D",
-      "explanation": "LIFO, LTU, LVU không phải là các thuật toán thay thế được dùng trong cache."
+      "needsReview": false
     },
     {
       "id": 49,
+      "label": "5.49",
       "question": "Đối với các thuật toán (TT) thay thế dữ liệu trong cache, phát biểu nào sau đây là sai:",
+      "image": null,
       "answers": {
         "A": "TT Random cho tỉ lệ cache hit thấp nhất",
         "B": "TT LRU cho tỉ lệ cache hit cao nhất",
@@ -587,11 +689,13 @@
         "D": "TT LFU cho tỉ lệ cache hit tương đối cao"
       },
       "correctAnswer": "C",
-      "explanation": "LRU cho tỉ lệ cache hit cao nhất, không phải FIFO."
+      "needsReview": false
     },
     {
       "id": 50,
+      "label": "5.50",
       "question": "Hình vẽ dưới đây là sơ đồ kết nối của 2 IC SRAM:",
+      "image": "images/chuong5/c5_q50.png",
       "answers": {
         "A": "4K x 4 bit để có modul nhớ 8K x 4 bit",
         "B": "8K x 4 bit để có modul nhớ 16K x 4 bit",
@@ -599,11 +703,13 @@
         "D": "4K x 4 bit để có modul nhớ 4K x 8 bit"
       },
       "correctAnswer": "C",
-      "explanation": "Hình: hai chip dùng chung A0 -> A12 (8K), mỗi chip cho 4 bit dữ liệu (D0 -> D3 và D4 -> D7) nên ghép mở rộng độ dài từ: 8K x 8 bit."
+      "needsReview": false
     },
     {
       "id": 51,
+      "label": "5.51",
       "question": "Hình vẽ dưới đây là sơ đồ kết nối của 2 IC SRAM:",
+      "image": "images/chuong5/c5_q51.png",
       "answers": {
         "A": "32K x 8 bit để có modul nhớ 32K x 16 bit",
         "B": "16K x 8 bit để có modul nhớ 32K x 8 bit",
@@ -611,11 +717,13 @@
         "D": "16K x 16 bit để có modul nhớ 32K x 16 bit"
       },
       "correctAnswer": "A",
-      "explanation": "Hình: dùng chung A0 -> A14 (32K), dữ liệu D0 -> D7 và D8 -> D15 nên ghép thành 32K x 16 bit."
+      "needsReview": false
     },
     {
       "id": 52,
+      "label": "5.52",
       "question": "Hình vẽ dưới đây là sơ đồ kết nối của 4 IC SRAM:",
+      "image": "images/chuong5/c5_q52.png",
       "answers": {
         "A": "32K x 8 bit để có modul nhớ 32K x 16 bit",
         "B": "16K x 4 bit để có modul nhớ 32K x 8 bit",
@@ -623,11 +731,13 @@
         "D": "32K x 4 bit để có modul nhớ 32K x 16 bit"
       },
       "correctAnswer": "C",
-      "explanation": "Hình: dùng chung A0 -> A13 (16K), 4 chip mỗi chip 4 bit dữ liệu (D0 -> D15) nên ghép thành 16K x 16 bit."
+      "needsReview": false
     },
     {
       "id": 53,
+      "label": "5.53",
       "question": "Hình vẽ dưới đây là sơ đồ kết nối của 4 IC SRAM:",
+      "image": "images/chuong5/c5_q53.png",
       "answers": {
         "A": "4K x 4 bit để có modul nhớ 4K x 8 bit",
         "B": "4K x 2 bit để có modul nhớ 4K x 8 bit",
@@ -635,11 +745,14 @@
         "D": "8K x 2 bit để có modul nhớ 16K x 2 bit"
       },
       "correctAnswer": "B",
-      "explanation": "Hình: dùng chung A0 -> A11 (4K), 4 chip mỗi chip 2 bit dữ liệu (D0 -> D7) nên ghép thành 4K x 8 bit."
+      "needsReview": true,
+      "reviewNote": "Hình trong file gốc bị cụt ở cuối trang (thiếu phần dưới của sơ đồ). Ảnh chỉ gồm phần có trong PDF. Đáp án theo bảng đáp án gốc."
     },
     {
       "id": 54,
+      "label": "5.54",
       "question": "Hình vẽ dưới là sơ đồ kết nối của 2 IC SRAM:",
+      "image": "images/chuong5/c5_q54.png",
       "answers": {
         "A": "2K x 4 bit để có modul nhớ 4K x 4 bit",
         "B": "2K x 4 bit để có modul nhớ 4K x 8 bit",
@@ -647,11 +760,13 @@
         "D": "4K x 4 bit để có modul nhớ 8K x 4 bit"
       },
       "correctAnswer": "A",
-      "explanation": "Hình: A0 -> A10 (2K) nối chung, A11 qua bộ giải mã chọn một trong hai chip, dữ liệu D0 -> D3 nên ghép mở rộng số ngăn nhớ: 4K x 4 bit."
+      "needsReview": false
     },
     {
       "id": 55,
+      "label": "5.55",
       "question": "Hình vẽ dưới là sơ đồ kết nối của 2 IC SRAM:",
+      "image": "images/chuong5/c5_q55.png",
       "answers": {
         "A": "32K x 8 bit để có modul nhớ 32K x 16 bit",
         "B": "16K x 8 bit để có modul nhớ 32K x 8 bit",
@@ -659,11 +774,14 @@
         "D": "32K x 8 bit để có modul nhớ 64K x 8 bit"
       },
       "correctAnswer": "D",
-      "explanation": "Hình: A0 -> A14 (32K) nối chung, A15 qua bộ giải mã chọn chip, dữ liệu D0 -> D7 nên ghép thành 64K x 8 bit."
+      "needsReview": true,
+      "reviewNote": "Hình trong file gốc bị cụt ở cuối trang (thiếu phần dưới của sơ đồ, chip thứ hai). Ảnh chỉ gồm phần có trong PDF. Đáp án theo bảng đáp án gốc."
     },
     {
       "id": 56,
+      "label": "5.56",
       "question": "Hình vẽ dưới là sơ đồ kết nối của 4 IC SRAM:",
+      "image": "images/chuong5/c5_q56.png",
       "answers": {
         "A": "2K x 8 bit để có modul nhớ 8K x 8 bit",
         "B": "2K x 4 bit để có modul nhớ 8K x 8 bit",
@@ -671,11 +789,13 @@
         "D": "1K x 4 bit để có modul nhớ 4K x 8 bit"
       },
       "correctAnswer": "C",
-      "explanation": "Hình: A0 -> A9 (1K) nối chung, A10, A11 qua bộ giải mã 2 -> 4 chọn chip, dữ liệu D0 -> D3 nên ghép thành 4K x 4 bit."
+      "needsReview": false
     },
     {
       "id": 57,
+      "label": "5.57",
       "question": "Hình vẽ dưới là sơ đồ kết nối của 4 IC SRAM:",
+      "image": "images/chuong5/c5_q57.png",
       "answers": {
         "A": "4K x 8 bit để có modul nhớ 16K x 8 bit",
         "B": "8K x 8 bit để có modul nhớ 32K x 8 bit",
@@ -683,11 +803,13 @@
         "D": "8K x 16 bit để có modul nhớ 16K x 16 bit"
       },
       "correctAnswer": "B",
-      "explanation": "Hình: A0 -> A12 (8K) nối chung, A13, A14 qua bộ giải mã 2 -> 4 chọn chip, dữ liệu D0 -> D7 nên ghép thành 32K x 8 bit."
+      "needsReview": false
     },
     {
       "id": 58,
+      "label": "5.58",
       "question": "Hình vẽ dưới đây là sơ đồ kết nối 4 IC SRAM:",
+      "image": "images/chuong5/c5_q58.png",
       "answers": {
         "A": "8K x 4 bit để có modul nhớ 16K x 8 bit",
         "B": "8K x 4 bit để có modul nhớ 16K x 4 bit",
@@ -695,11 +817,13 @@
         "D": "8K x 8 bit để có modul nhớ 16K x 16 bit"
       },
       "correctAnswer": "A",
-      "explanation": "Hình: A0 -> A12 (8K) nối chung, A13 qua bộ giải mã chọn một trong hai cặp chip, mỗi cặp cho D0 -> D3 và D4 -> D7 nên ghép thành 16K x 8 bit."
+      "needsReview": false
     },
     {
       "id": 59,
+      "label": "5.59",
       "question": "Hình vẽ dưới đây là sơ đồ kết nối 4 IC SRAM:",
+      "image": "images/chuong5/c5_q59.png",
       "answers": {
         "A": "4K x 4 bit để có modul nhớ 16K x 8 bit",
         "B": "8K x 8 bit để có modul nhớ 8K x 16 bit",
@@ -707,11 +831,13 @@
         "D": "4K x 4 bit để có modul nhớ 8K x 8 bit"
       },
       "correctAnswer": "D",
-      "explanation": "Hình: A0 -> A11 (4K) nối chung, A12 qua bộ giải mã chọn một trong hai cặp chip, mỗi cặp cho D0 -> D3 và D4 -> D7 nên ghép thành 8K x 8 bit."
+      "needsReview": false
     },
     {
       "id": 60,
+      "label": "5.60",
       "question": "Với chip nhớ SRAM có n đường địa chỉ, m đường dữ liệu thì dung lượng của chip là:",
+      "image": null,
       "answers": {
         "A": "2^m x n bit",
         "B": "2^n x m bit",
@@ -719,11 +845,13 @@
         "D": "2^n x m byte"
       },
       "correctAnswer": "B",
-      "explanation": "n đường địa chỉ chọn 2^n ngăn nhớ, mỗi ngăn m bit: dung lượng 2^n x m bit."
+      "needsReview": false
     },
     {
       "id": 61,
+      "label": "5.61",
       "question": "Với chip nhớ SRAM có n đường địa chỉ, m đường dữ liệu thì dung lượng của chip là:",
+      "image": null,
       "answers": {
         "A": "2^m x n bit",
         "B": "2^(2n) x m bit",
@@ -731,11 +859,13 @@
         "D": "2^n x m bit"
       },
       "correctAnswer": "D",
-      "explanation": "SRAM: 2^n x m bit."
+      "needsReview": false
     },
     {
       "id": 62,
+      "label": "5.62",
       "question": "Với chip nhớ DRAM có n đường địa chỉ, m đường dữ liệu thì dung lượng của chip là:",
+      "image": null,
       "answers": {
         "A": "2^(2m) x n bit",
         "B": "2^(2n) x m bit",
@@ -743,11 +873,13 @@
         "D": "2^(2n) x m byte"
       },
       "correctAnswer": "B",
-      "explanation": "DRAM dồn kênh địa chỉ hàng/cột nên n đường địa chỉ cho 2^(2n) ngăn nhớ: 2^(2n) x m bit."
+      "needsReview": false
     },
     {
       "id": 63,
+      "label": "5.63",
       "question": "Với chip nhớ DRAM có n đường địa chỉ, m đường dữ liệu thì dung lượng của chip là:",
+      "image": null,
       "answers": {
         "A": "2^m x n bit",
         "B": "2^(2n) x m bit",
@@ -755,11 +887,13 @@
         "D": "2^n x m bit"
       },
       "correctAnswer": "B",
-      "explanation": "DRAM: 2^(2n) x m bit."
+      "needsReview": false
     },
     {
       "id": 64,
+      "label": "5.64",
       "question": "Đối với bộ nhớ cache, xét nguyên lý định vị về thời gian, phát biểu nào sau đây là đúng:",
+      "image": null,
       "answers": {
         "A": "Thông tin vừa truy nhập thì xác suất bé là sau đó nó sẽ được truy nhập lại",
         "B": "Thông tin vừa truy nhập thì xác suất lớn là sau đó nó sẽ được truy nhập lại",
@@ -767,11 +901,13 @@
         "D": "Thông tin vừa truy nhập thì chắc chắn là sau đó nó được truy nhập lại"
       },
       "correctAnswer": "B",
-      "explanation": "Định vị về thời gian: thông tin vừa truy nhập có xác suất lớn sẽ được truy nhập lại sớm."
+      "needsReview": false
     },
     {
       "id": 65,
+      "label": "5.65",
       "question": "Đối với bộ nhớ cache, xét nguyên lý định vị về không gian, phát biểu nào sau đây là đúng:",
+      "image": null,
       "answers": {
         "A": "Mục thông tin vừa truy nhập thì xác suất lớn là sau đó các mục lân cận được truy nhập",
         "B": "Mục thông tin vừa truy nhập thì xác suất bé là sau đó các mục lân cận được truy nhập",
@@ -779,11 +915,13 @@
         "D": "Thông tin vừa truy nhập thì chắc chắn là sau đó các mục lân cận không được truy nhập"
       },
       "correctAnswer": "A",
-      "explanation": "Định vị về không gian: sau khi truy nhập một mục, xác suất lớn các mục lân cận sẽ được truy nhập."
+      "needsReview": false
     },
     {
       "id": 66,
+      "label": "5.66",
       "question": "Khi truy nhập cache, xét ánh xạ trực tiếp, phát biểu nào sau đây là đúng:",
+      "image": null,
       "answers": {
         "A": "Mỗi block có thể ánh xạ vào một line bất kỳ",
         "B": "Mỗi block có thể ánh xạ vào một line bất kỳ trong một tập line xác định",
@@ -791,11 +929,13 @@
         "D": "Mỗi block chỉ được ánh xạ vào một trong bốn line xác định"
       },
       "correctAnswer": "C",
-      "explanation": "Ánh xạ trực tiếp: mỗi block chỉ ánh xạ vào một line duy nhất."
+      "needsReview": false
     },
     {
       "id": 67,
+      "label": "5.67",
       "question": "Khi truy nhập cache, xét ánh xạ trực tiếp, phát biểu nào sau đây là sai:",
+      "image": null,
       "answers": {
         "A": "Mỗi block không thể ánh xạ vào một line bất kỳ",
         "B": "Mỗi block không thể ánh xạ vào một line bất kỳ trong tám line xác định",
@@ -803,11 +943,13 @@
         "D": "Mỗi block chỉ được ánh xạ vào một trong hai line xác định"
       },
       "correctAnswer": "D",
-      "explanation": "Mỗi block chỉ được ánh xạ vào một line duy nhất, không phải một trong hai line."
+      "needsReview": false
     },
     {
       "id": 68,
+      "label": "5.68",
       "question": "Khi truy nhập cache, xét ánh xạ liên kết hoàn toàn, phát biểu nào sau đây là đúng:",
+      "image": null,
       "answers": {
         "A": "Mỗi block có thể ánh xạ vào một line bất kỳ",
         "B": "Mỗi block có thể ánh xạ vào một line bất kỳ trong bốn line xác định",
@@ -815,11 +957,13 @@
         "D": "Mỗi block chỉ được ánh xạ vào một trong mười sáu line xác định"
       },
       "correctAnswer": "A",
-      "explanation": "Liên kết hoàn toàn: mỗi block có thể ánh xạ vào một line bất kỳ."
+      "needsReview": false
     },
     {
       "id": 69,
+      "label": "5.69",
       "question": "Khi truy nhập cache, xét ánh xạ liên kết hoàn toàn, phát biểu nào sau đây là sai:",
+      "image": null,
       "answers": {
         "A": "Mỗi block có thể ánh xạ vào một line bất kỳ",
         "B": "Mỗi block có thể ánh xạ vào một line bất kỳ trong tám line xác định",
@@ -827,11 +971,13 @@
         "D": "Mỗi block không chỉ được ánh xạ vào một trong bốn line xác định"
       },
       "correctAnswer": "B",
-      "explanation": "Liên kết hoàn toàn cho phép vào line bất kỳ của cả cache, không giới hạn trong tám line xác định."
+      "needsReview": false
     },
     {
       "id": 70,
+      "label": "5.70",
       "question": "Khi truy nhập cache, xét ánh xạ liên kết tập hợp, phát biểu nào sau đây là đúng:",
+      "image": null,
       "answers": {
         "A": "Mỗi block có thể ánh xạ vào một line bất kỳ",
         "B": "Mỗi block có thể ánh xạ vào một line bất kỳ trong một tập line xác định",
@@ -839,11 +985,13 @@
         "D": "Mỗi block chỉ được ánh xạ vào một line duy nhất"
       },
       "correctAnswer": "B",
-      "explanation": "Liên kết tập hợp: mỗi block ánh xạ vào một tập xác định và có thể vào line bất kỳ trong tập đó."
+      "needsReview": false
     },
     {
       "id": 71,
+      "label": "5.71",
       "question": "Khi truy nhập cache, xét ánh xạ liên kết tập hợp, phát biểu nào sau đây là sai:",
+      "image": null,
       "answers": {
         "A": "Mỗi block có thể ánh xạ vào một line bất kỳ trong một tập line xác định",
         "B": "Mỗi block không chỉ được ánh xạ vào một line duy nhất",
@@ -851,7 +999,7 @@
         "D": "Mỗi block chỉ được ánh xạ duy nhất vào một tập line xác định"
       },
       "correctAnswer": "C",
-      "explanation": "Block có thể vào bất kỳ line nào trong tập xác định, không chỉ một line duy nhất."
+      "needsReview": false
     }
   ]
 }
