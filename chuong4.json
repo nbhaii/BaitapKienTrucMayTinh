@@ -1,9 +1,13 @@
 {
   "chapter": 4,
+  "title": "Kiến trúc tập lệnh",
+  "totalQuestions": 52,
   "questions": [
     {
       "id": 1,
+      "label": "4.1",
       "question": "Có tất cả:",
+      "image": null,
       "answers": {
         "A": "9 mode địa chỉ",
         "B": "8 mode địa chỉ",
@@ -11,11 +15,13 @@
         "D": "6 mode địa chỉ"
       },
       "correctAnswer": "C",
-      "explanation": "Có 7 mode địa chỉ: tức thì, trực tiếp, gián tiếp, thanh ghi, gián tiếp qua thanh ghi, dịch chuyển, ngăn xếp."
+      "needsReview": false
     },
     {
       "id": 2,
+      "label": "4.2",
       "question": "Mode địa chỉ tức thì là mode không có đặc điểm sau:",
+      "image": null,
       "answers": {
         "A": "Toán hạng là một phần của lệnh",
         "B": "Toán hạng nằm ngay trong trường địa chỉ",
@@ -23,11 +29,13 @@
         "D": "Toán hạng chỉ có thể là toán hạng nguồn"
       },
       "correctAnswer": "C",
-      "explanation": "Toán hạng tức thì là hằng số nằm trong lệnh nên chỉ có thể là toán hạng nguồn."
+      "needsReview": false
     },
     {
       "id": 3,
+      "label": "4.3",
       "question": "Cho lệnh assembly: ADD BX, 10. Toán hạng nguồn thuộc:",
+      "image": null,
       "answers": {
         "A": "Mode địa chỉ trực tiếp",
         "B": "Mode địa chỉ gián tiếp",
@@ -35,11 +43,13 @@
         "D": "Mode địa chỉ tức thì"
       },
       "correctAnswer": "D",
-      "explanation": "10 là hằng số nằm ngay trong lệnh nên là mode địa chỉ tức thì."
+      "needsReview": false
     },
     {
       "id": 4,
+      "label": "4.4",
       "question": "Cho lệnh assembly: SUB 100, CX. Toán hạng nguồn thuộc:",
+      "image": null,
       "answers": {
         "A": "Mode địa chỉ trực tiếp",
         "B": "Không tồn tại lệnh",
@@ -47,11 +57,13 @@
         "D": "Mode địa chỉ tức thì"
       },
       "correctAnswer": "B",
-      "explanation": "Toán hạng đích là hằng số 100 (tức thì) nên lệnh không tồn tại."
+      "needsReview": false
     },
     {
       "id": 5,
+      "label": "4.5",
       "question": "Mode địa chỉ trực tiếp là mode mà toán hạng là:",
+      "image": null,
       "answers": {
         "A": "Một ngăn nhớ có địa chỉ được chỉ ra trong lệnh",
         "B": "Một ngăn nhớ có địa chỉ ở ngăn nhớ khác",
@@ -59,11 +71,13 @@
         "D": "Một ngăn nhớ có địa chỉ nằm trong một thanh ghi"
       },
       "correctAnswer": "A",
-      "explanation": "Mode trực tiếp: địa chỉ ngăn nhớ chứa toán hạng được ghi trực tiếp trong lệnh."
+      "needsReview": false
     },
     {
       "id": 6,
+      "label": "4.6",
       "question": "Cho lệnh assembly: MOV DX, [20]. Toán hạng nguồn thuộc:",
+      "image": null,
       "answers": {
         "A": "Mode địa chỉ trực tiếp",
         "B": "Không tồn tại lệnh",
@@ -71,11 +85,13 @@
         "D": "Mode địa chỉ tức thì"
       },
       "correctAnswer": "A",
-      "explanation": "[20] là ngăn nhớ có địa chỉ 20 ghi trực tiếp trong lệnh."
+      "needsReview": false
     },
     {
       "id": 7,
+      "label": "4.7",
       "question": "Cho lệnh assembly: SUB BX, [30]. Toán hạng nguồn thuộc:",
+      "image": null,
       "answers": {
         "A": "Không tồn tại lệnh",
         "B": "Mode địa chỉ gián tiếp",
@@ -83,11 +99,13 @@
         "D": "Mode địa chỉ trực tiếp"
       },
       "correctAnswer": "D",
-      "explanation": "[30] là địa chỉ ngăn nhớ ghi trực tiếp trong lệnh."
+      "needsReview": false
     },
     {
       "id": 8,
+      "label": "4.8",
       "question": "Mode địa chỉ gián tiếp là mode mà toán hạng là:",
+      "image": null,
       "answers": {
         "A": "Một ngăn nhớ có địa chỉ được chỉ ra trong lệnh",
         "B": "Một ngăn nhớ có địa chỉ nằm trong ngăn nhớ khác",
@@ -95,11 +113,13 @@
         "D": "Một ngăn nhớ có địa chỉ nằm trong một thanh ghi"
       },
       "correctAnswer": "B",
-      "explanation": "Mode gián tiếp: ngăn nhớ được chỉ ra trong lệnh chứa địa chỉ của toán hạng."
+      "needsReview": false
     },
     {
       "id": 9,
+      "label": "4.9",
       "question": "Mode địa chỉ thanh ghi là mode mà toán hạng là:",
+      "image": null,
       "answers": {
         "A": "Nội dung của ngăn nhớ có địa chỉ được chỉ ra trong lệnh",
         "B": "Nội dung của ngăn nhớ có địa chỉ nằm trong ngăn nhớ khác",
@@ -107,11 +127,13 @@
         "D": "Nội dung của ngăn nhớ có địa chỉ nằm trong một thanh ghi"
       },
       "correctAnswer": "C",
-      "explanation": "Toán hạng là nội dung của thanh ghi được chỉ ra trong lệnh."
+      "needsReview": false
     },
     {
       "id": 10,
+      "label": "4.10",
       "question": "Cho lệnh assembly: ADD AX, CX. Mode địa chỉ của toán nguồn là:",
+      "image": null,
       "answers": {
         "A": "Tức thì",
         "B": "Trực tiếp",
@@ -119,11 +141,13 @@
         "D": "Thanh ghi"
       },
       "correctAnswer": "D",
-      "explanation": "CX là thanh ghi nên toán hạng nguồn dùng mode thanh ghi."
+      "needsReview": false
     },
     {
       "id": 11,
+      "label": "4.11",
       "question": "Cho lệnh assembly: SUB CX, [90]. Phát biểu nào sau đây là sai:",
+      "image": null,
       "answers": {
         "A": "Toán hạng đích là mode địa chỉ thanh ghi",
         "B": "Toán hạng nguồn là mode địa chỉ trực tiếp",
@@ -131,11 +155,13 @@
         "D": "Toán hạng nguồn là mode gián tiếp qua thanh ghi"
       },
       "correctAnswer": "D",
-      "explanation": "[90] là địa chỉ ghi trực tiếp trong lệnh nên là mode trực tiếp, không phải gián tiếp qua thanh ghi."
+      "needsReview": false
     },
     {
       "id": 12,
+      "label": "4.12",
       "question": "Đối với mode địa chỉ gián tiếp qua thanh ghi, phát biểu nào sau đây là sai:",
+      "image": null,
       "answers": {
         "A": "Toán hạng là một thanh ghi có địa chỉ nằm trong một ngăn nhớ",
         "B": "Toán hạng là một ngăn nhớ có địa chỉ nằm trong một thanh ghi",
@@ -143,11 +169,13 @@
         "D": "Thanh ghi tham gia gọi là thanh ghi con trỏ"
       },
       "correctAnswer": "A",
-      "explanation": "Toán hạng là ngăn nhớ có địa chỉ nằm trong thanh ghi, không phải thanh ghi có địa chỉ nằm trong ngăn nhớ."
+      "needsReview": false
     },
     {
       "id": 13,
+      "label": "4.13",
       "question": "Cho lệnh assembly: MOV DX, [BP]. Mode địa chỉ của toán hạng nguồn là:",
+      "image": null,
       "answers": {
         "A": "Thanh ghi",
         "B": "Gián tiếp",
@@ -155,11 +183,13 @@
         "D": "Trực tiếp"
       },
       "correctAnswer": "C",
-      "explanation": "Địa chỉ ngăn nhớ chứa toán hạng nằm trong thanh ghi con trỏ BP."
+      "needsReview": false
     },
     {
       "id": 14,
+      "label": "4.14",
       "question": "Đối với mode địa chỉ dịch chuyển, phát biểu nào sau đây là sai:",
+      "image": null,
       "answers": {
         "A": "Là sự kết hợp: mode gián tiếp qua thanh ghi và mode tức thì",
         "B": "Có sự tham gia của mode địa chỉ trực tiếp",
@@ -167,11 +197,13 @@
         "D": "Có sự tham gia của mode địa chỉ gián tiếp qua thanh ghi"
       },
       "correctAnswer": "A",
-      "explanation": "Mode dịch chuyển kết hợp mode gián tiếp qua thanh ghi và mode trực tiếp, không phải mode tức thì."
+      "needsReview": false
     },
     {
       "id": 15,
+      "label": "4.15",
       "question": "Cho lệnh assembly: SUB AX, [CX] + 50. Mode địa chỉ của toán hạng nguồn là:",
+      "image": null,
       "answers": {
         "A": "Dịch chuyển",
         "B": "Không tồn tại",
@@ -179,35 +211,41 @@
         "D": "Gián tiếp qua thanh ghi"
       },
       "correctAnswer": "B",
-      "explanation": "Theo đáp án của tài liệu gốc: dạng toán hạng [CX] + 50 không tồn tại."
+      "needsReview": false
     },
     {
       "id": 16,
+      "label": "4.16",
       "question": "Mode địa chỉ ngăn xếp là mode:",
+      "image": null,
       "answers": {
         "A": "Toán hạng được ngầm hiểu",
         "B": "Toán hạng là ngăn nhớ đỉnh ngăn xếp",
-        "C": "Cả a và b đều sai",
+        "C": "Cả và b đều sai",
         "D": "Cả a và b đều đúng"
       },
       "correctAnswer": "D",
-      "explanation": "Toán hạng được ngầm hiểu và là ngăn nhớ ở đỉnh ngăn xếp."
+      "needsReview": false
     },
     {
       "id": 17,
+      "label": "4.17",
       "question": "Cho lệnh assembly: POP BX. Phát biểu nào sau đây là đúng:",
+      "image": null,
       "answers": {
         "A": "Đây là mode địa chỉ thanh ghi",
         "B": "Đây là mode địa chỉ gián tiếp qua thanh ghi",
-        "C": "Đây là mode địa chỉ ngăn xếp",
+        "C": "Đây là mode địa ngăn xếp",
         "D": "Cả a và b đều đúng"
       },
       "correctAnswer": "C",
-      "explanation": "POP lấy dữ liệu từ đỉnh ngăn xếp (ngầm hiểu) nên dùng mode địa chỉ ngăn xếp."
+      "needsReview": false
     },
     {
       "id": 18,
+      "label": "4.18",
       "question": "Mode địa chỉ tức thì là mode:",
+      "image": null,
       "answers": {
         "A": "Toán hạng là hằng số nằm ngay trong lệnh",
         "B": "Toán hạng là hằng số nằm trong một ngăn nhớ",
@@ -215,11 +253,13 @@
         "D": "Cả b và c đều đúng"
       },
       "correctAnswer": "A",
-      "explanation": "Mode tức thì: toán hạng là hằng số nằm ngay trong lệnh."
+      "needsReview": false
     },
     {
       "id": 19,
+      "label": "4.19",
       "question": "Đối với mode địa chỉ trực tiếp, phát biểu nào sau đây là sai:",
+      "image": null,
       "answers": {
         "A": "Toán hạng là nội dung của ngăn nhớ có địa chỉ được chỉ ra trong lệnh",
         "B": "Toán hạng là nội dung của ngăn nhớ",
@@ -227,11 +267,13 @@
         "D": "Để tìm được toán hạng, phải biết địa chỉ thanh ghi"
       },
       "correctAnswer": "D",
-      "explanation": "Mode trực tiếp cần biết địa chỉ ngăn nhớ, không cần địa chỉ thanh ghi."
+      "needsReview": false
     },
     {
       "id": 20,
+      "label": "4.20",
       "question": "Đối với mode địa chỉ gián tiếp, phát biểu nào sau đây là sai:",
+      "image": null,
       "answers": {
         "A": "Toán hạng là nội dung của ngăn nhớ",
         "B": "Toán hạng là nội dung của thanh ghi",
@@ -239,11 +281,13 @@
         "D": "Tốc độ xử lý chậm"
       },
       "correctAnswer": "B",
-      "explanation": "Ở mode gián tiếp toán hạng là nội dung của ngăn nhớ, không phải của thanh ghi."
+      "needsReview": false
     },
     {
       "id": 21,
+      "label": "4.21",
       "question": "Đối với mode địa chỉ thanh ghi, phát biểu nào sau đây là sai:",
+      "image": null,
       "answers": {
         "A": "Toán hạng là nội dung ngăn nhớ có địa chỉ nằm trong thanh ghi",
         "B": "Toán hạng là nội dung của thanh ghi",
@@ -251,11 +295,13 @@
         "D": "Cả b và c đều đúng"
       },
       "correctAnswer": "A",
-      "explanation": "Đó là đặc điểm của mode gián tiếp qua thanh ghi. Mode thanh ghi lấy trực tiếp nội dung thanh ghi."
+      "needsReview": false
     },
     {
       "id": 22,
+      "label": "4.22",
       "question": "Đối với mode địa chỉ gián tiếp qua thanh ghi, phát biểu nào sau đây là đúng:",
+      "image": null,
       "answers": {
         "A": "Toán hạng là một thanh ghi có địa chỉ nằm trong một ngăn nhớ",
         "B": "Toán hạng là một ngăn nhớ có địa chỉ nằm trong một thanh ghi",
@@ -263,11 +309,13 @@
         "D": "Thanh ghi tham gia gọi là bộ đếm chương trình"
       },
       "correctAnswer": "B",
-      "explanation": "Thanh ghi chứa địa chỉ của ngăn nhớ chứa toán hạng."
+      "needsReview": false
     },
     {
       "id": 23,
+      "label": "4.23",
       "question": "Đối với mode địa chỉ dịch chuyển, phát biểu nào sau đây là đúng:",
+      "image": null,
       "answers": {
         "A": "Là sự kết hợp: mode gián tiếp qua thanh ghi và mode trực tiếp",
         "B": "Có sự tham gia của mode địa chỉ tức thì",
@@ -275,23 +323,27 @@
         "D": "Có sự tham gia của mode địa chỉ thanh ghi"
       },
       "correctAnswer": "A",
-      "explanation": "Mode dịch chuyển là sự kết hợp của mode gián tiếp qua thanh ghi và mode trực tiếp."
+      "needsReview": false
     },
     {
       "id": 24,
+      "label": "4.24",
       "question": "Đối với mode địa chỉ ngăn xếp, phát biểu nào sau đây là sai:",
+      "image": null,
       "answers": {
         "A": "Toán hạng được ngầm hiểu",
         "B": "Toán hạng là ngăn nhớ đỉnh ngăn xếp",
-        "C": "Cả a và b đều sai",
+        "C": "Cả và b đều sai",
         "D": "Cả a và b đều đúng"
       },
       "correctAnswer": "C",
-      "explanation": "Cả a và b đều đúng nên phát biểu 'cả a và b đều sai' là sai."
+      "needsReview": false
     },
     {
       "id": 25,
+      "label": "4.25",
       "question": "Đối với lệnh mã máy, phát biểu nào sau đây là sai:",
+      "image": null,
       "answers": {
         "A": "Có 2 thành phần: mã lệnh và các toán hạng",
         "B": "Mã lệnh cho biết thao tác cần thực hiện",
@@ -299,11 +351,13 @@
         "D": "Toán hạng cho biết nơi chứa dữ liệu cần tác động"
       },
       "correctAnswer": "C",
-      "explanation": "Thao tác cần thực hiện do mã lệnh cho biết, không phải toán hạng."
+      "needsReview": false
     },
     {
       "id": 26,
+      "label": "4.26",
       "question": "Trong một lệnh mã máy, phát biểu nào sau đây là đúng:",
+      "image": null,
       "answers": {
         "A": "Có thể có nhiều mã lệnh",
         "B": "Không tồn tại lệnh không có toán hạng",
@@ -311,11 +365,13 @@
         "D": "Có thể có nhiều toán hạng"
       },
       "correctAnswer": "D",
-      "explanation": "Một lệnh có một mã lệnh và có thể có nhiều toán hạng."
+      "needsReview": false
     },
     {
       "id": 27,
+      "label": "4.27",
       "question": "Đối với lệnh mã máy, số lượng toán hạng có thể là:",
+      "image": null,
       "answers": {
         "A": "1, 2, 3 toán hạng",
         "B": "0, 1, 2, toán hạng",
@@ -323,11 +379,13 @@
         "D": "Cả a và b đều đúng"
       },
       "correctAnswer": "D",
-      "explanation": "Theo đáp án của tài liệu gốc: cả a và b đều đúng."
+      "needsReview": false
     },
     {
       "id": 28,
+      "label": "4.28",
       "question": "Đối với lệnh mã máy, toán hạng không thể là:",
+      "image": null,
       "answers": {
         "A": "Một hằng số",
         "B": "Nội dung của thanh ghi",
@@ -335,11 +393,13 @@
         "D": "Nội dung của thanh ghi có địa chỉ nằm trong một ngăn nhớ"
       },
       "correctAnswer": "D",
-      "explanation": "Không có mode địa chỉ nào mà toán hạng là thanh ghi có địa chỉ nằm trong ngăn nhớ."
+      "needsReview": false
     },
     {
       "id": 29,
+      "label": "4.29",
       "question": "Hình vẽ sau là sơ đồ hoạt động của mode địa chỉ:",
+      "image": "images/chuong4/c4_q29.png",
       "answers": {
         "A": "Trực tiếp",
         "B": "Tức thì",
@@ -347,11 +407,13 @@
         "D": "Không tồn tại"
       },
       "correctAnswer": "A",
-      "explanation": "Hình: trường địa chỉ của lệnh trỏ thẳng tới ngăn nhớ chứa toán hạng (mode trực tiếp)."
+      "needsReview": false
     },
     {
       "id": 30,
+      "label": "4.30",
       "question": "Hình vẽ sau là sơ đồ hoạt động của mode địa chỉ:",
+      "image": "images/chuong4/c4_q30.png",
       "answers": {
         "A": "Không tồn tại",
         "B": "Gián tiếp",
@@ -359,11 +421,13 @@
         "D": "Trực tiếp"
       },
       "correctAnswer": "B",
-      "explanation": "Hình: trường địa chỉ trỏ tới ngăn nhớ chứa địa chỉ của toán hạng, địa chỉ đó trỏ tới ngăn nhớ chứa toán hạng (mode gián tiếp)."
+      "needsReview": false
     },
     {
       "id": 31,
+      "label": "4.31",
       "question": "Hình vẽ sau là sơ đồ hoạt động của mode địa chỉ:",
+      "image": "images/chuong4/c4_q31.png",
       "answers": {
         "A": "Gián tiếp",
         "B": "Thanh ghi",
@@ -371,11 +435,13 @@
         "D": "Gián tiếp qua thanh ghi"
       },
       "correctAnswer": "B",
-      "explanation": "Hình: tên thanh ghi trong lệnh chỉ thẳng tới thanh ghi chứa toán hạng (mode thanh ghi)."
+      "needsReview": false
     },
     {
       "id": 32,
+      "label": "4.32",
       "question": "Hình vẽ sau là sơ đồ hoạt động của mode địa chỉ:",
+      "image": "images/chuong4/c4_q32.png",
       "answers": {
         "A": "Tức thì",
         "B": "Dịch chuyển",
@@ -383,11 +449,13 @@
         "D": "Không tồn tại"
       },
       "correctAnswer": "C",
-      "explanation": "Hình: thanh ghi chứa địa chỉ ngăn nhớ, ngăn nhớ đó chứa toán hạng (mode gián tiếp qua thanh ghi)."
+      "needsReview": false
     },
     {
       "id": 33,
+      "label": "4.33",
       "question": "Hình vẽ sau là sơ đồ hoạt động của mode địa chỉ:",
+      "image": "images/chuong4/c4_q33.png",
       "answers": {
         "A": "Không tồn tại",
         "B": "Trực tiếp",
@@ -395,11 +463,13 @@
         "D": "Dịch chuyển"
       },
       "correctAnswer": "D",
-      "explanation": "Hình: địa chỉ toán hạng = nội dung thanh ghi R + địa chỉ A trong lệnh (mode dịch chuyển)."
+      "needsReview": false
     },
     {
       "id": 34,
+      "label": "4.34",
       "question": "Hình vẽ sau là sơ đồ hoạt động của mode địa chỉ:",
+      "image": "images/chuong4/c4_q34.png",
       "answers": {
         "A": "Không tồn tại",
         "B": "Gián tiếp qua thanh ghi",
@@ -407,11 +477,13 @@
         "D": "Gián tiếp"
       },
       "correctAnswer": "A",
-      "explanation": "Theo đáp án của tài liệu gốc: sơ đồ này không tồn tại."
+      "needsReview": false
     },
     {
       "id": 35,
+      "label": "4.35",
       "question": "Hình vẽ sau là sơ đồ hoạt động của mode địa chỉ:",
+      "image": "images/chuong4/c4_q35.png",
       "answers": {
         "A": "Gián tiếp qua ngăn nhớ",
         "B": "Không tồn tại",
@@ -419,11 +491,13 @@
         "D": "Trực tiếp"
       },
       "correctAnswer": "B",
-      "explanation": "Theo đáp án của tài liệu gốc: sơ đồ này không tồn tại."
+      "needsReview": false
     },
     {
       "id": 36,
+      "label": "4.36",
       "question": "Hình vẽ sau là sơ đồ hoạt động của mode địa chỉ:",
+      "image": "images/chuong4/c4_q36.png",
       "answers": {
         "A": "Dịch chuyển",
         "B": "Gián tiếp qua thanh ghi",
@@ -431,11 +505,13 @@
         "D": "Không tồn tại"
       },
       "correctAnswer": "D",
-      "explanation": "Theo đáp án của tài liệu gốc: sơ đồ này không tồn tại."
+      "needsReview": false
     },
     {
       "id": 37,
+      "label": "4.37",
       "question": "Cho lệnh assembly: ADD CX, 20. Phát biểu nào sau đây là đúng:",
+      "image": null,
       "answers": {
         "A": "Toán hạng nguồn thuộc mode địa chỉ tức thì",
         "B": "Toán hạng nguồn thuộc mode địa chỉ trực tiếp",
@@ -443,11 +519,13 @@
         "D": "Toán hạng đích không thuộc mode địa chỉ thanh ghi"
       },
       "correctAnswer": "A",
-      "explanation": "20 là hằng số nằm trong lệnh (tức thì); CX là thanh ghi nên đích thuộc mode thanh ghi."
+      "needsReview": false
     },
     {
       "id": 38,
+      "label": "4.38",
       "question": "Cho lệnh assembly: SUB CX, 70. Phát biểu nào sau đây là sai:",
+      "image": null,
       "answers": {
         "A": "Toán hạng nguồn thuộc mode địa chỉ tức thì",
         "B": "Toán hạng nguồn không thuộc mode địa chỉ trực tiếp",
@@ -455,11 +533,13 @@
         "D": "Toán hạng đích không thuộc mode địa chỉ gián tiếp"
       },
       "correctAnswer": "C",
-      "explanation": "Toán hạng đích CX là thanh ghi nên thuộc mode địa chỉ thanh ghi."
+      "needsReview": false
     },
     {
       "id": 39,
+      "label": "4.39",
       "question": "Cho lệnh assembly: ADD DX, [40]. Phát biểu nào sau đây là đúng:",
+      "image": null,
       "answers": {
         "A": "Toán hạng nguồn thuộc mode địa chỉ tức thì",
         "B": "Toán hạng nguồn không thuộc mode địa chỉ trực tiếp",
@@ -467,11 +547,13 @@
         "D": "Toán hạng đích thuộc mode địa chỉ thanh ghi"
       },
       "correctAnswer": "D",
-      "explanation": "DX là thanh ghi nên đích thuộc mode thanh ghi; [40] là mode trực tiếp."
+      "needsReview": false
     },
     {
       "id": 40,
+      "label": "4.40",
       "question": "Cho lệnh assembly: MOV BX, [80]. Phát biểu nào sau đây là sai:",
+      "image": null,
       "answers": {
         "A": "Toán hạng nguồn thuộc mode địa chỉ thanh ghi",
         "B": "Toán hạng nguồn thuộc mode địa chỉ trực tiếp",
@@ -479,11 +561,13 @@
         "D": "Toán hạng đích không thuộc mode địa chỉ trực tiếp"
       },
       "correctAnswer": "A",
-      "explanation": "Toán hạng nguồn [80] thuộc mode trực tiếp, không phải mode thanh ghi."
+      "needsReview": false
     },
     {
       "id": 41,
+      "label": "4.41",
       "question": "Cho lệnh assembly: SUB AX, [BX]. Phát biểu nào sau đây là sai:",
+      "image": null,
       "answers": {
         "A": "Toán hạng nguồn thuộc mode địa chỉ thanh ghi",
         "B": "Toán hạng nguồn thuộc mode địa chỉ gián tiếp qua thanh ghi",
@@ -491,11 +575,13 @@
         "D": "Toán hạng đích không thuộc mode địa chỉ gián tiếp"
       },
       "correctAnswer": "A",
-      "explanation": "[BX] là mode gián tiếp qua thanh ghi, không phải mode thanh ghi."
+      "needsReview": false
     },
     {
       "id": 42,
+      "label": "4.42",
       "question": "Cho lệnh assembly: ADD AX, [BP]. Phát biểu nào sau đây là đúng:",
+      "image": null,
       "answers": {
         "A": "Toán hạng nguồn thuộc mode địa chỉ thanh ghi",
         "B": "Toán hạng nguồn thuộc mode địa chỉ gián tiếp qua thanh ghi",
@@ -503,11 +589,13 @@
         "D": "Toán hạng đích thuộc mode địa chỉ gián tiếp qua thanh ghi"
       },
       "correctAnswer": "B",
-      "explanation": "[BP] là mode gián tiếp qua thanh ghi; đích AX là mode thanh ghi."
+      "needsReview": false
     },
     {
       "id": 43,
+      "label": "4.43",
       "question": "Cho lệnh assembly: MOV AX, [BX]+50. Phát biểu nào sau đây là sai:",
+      "image": null,
       "answers": {
         "A": "Toán hạng nguồn thuộc mode địa chỉ dịch chuyển",
         "B": "Toán hạng đích không thuộc mode địa chỉ dịch chuyển",
@@ -515,11 +603,13 @@
         "D": "Toán hạng đích không thuộc mode địa chỉ gián tiếp"
       },
       "correctAnswer": "C",
-      "explanation": "[BX]+50 là mode dịch chuyển, không phải mode tức thì."
+      "needsReview": false
     },
     {
       "id": 44,
+      "label": "4.44",
       "question": "Cho lệnh assembly: ADD DX, [SI]+30. Phát biểu nào sau đây là đúng:",
+      "image": null,
       "answers": {
         "A": "Toán hạng nguồn thuộc mode địa chỉ dịch chuyển",
         "B": "Toán hạng đích thuộc mode địa chỉ trực tiếp",
@@ -527,11 +617,13 @@
         "D": "Toán hạng đích thuộc mode địa chỉ gián tiếp"
       },
       "correctAnswer": "A",
-      "explanation": "[SI]+30 = nội dung thanh ghi SI + hằng số 30, là mode dịch chuyển."
+      "needsReview": false
     },
     {
       "id": 45,
+      "label": "4.45",
       "question": "Cho lệnh assembly: POP DX. Phát biểu nào sau đây là đúng:",
+      "image": null,
       "answers": {
         "A": "Không có toán hạng nguồn",
         "B": "Toán hạng đích thuộc mode địa chỉ trực tiếp",
@@ -539,11 +631,13 @@
         "D": "Toán hạng nguồn được ngầm hiểu"
       },
       "correctAnswer": "D",
-      "explanation": "POP DX lấy dữ liệu từ đỉnh ngăn xếp (nguồn được ngầm hiểu) đưa vào DX."
+      "needsReview": false
     },
     {
       "id": 46,
+      "label": "4.46",
       "question": "Cho lệnh assembly: PUSH AX. Phát biểu nào sau đây là sai:",
+      "image": null,
       "answers": {
         "A": "Không có toán hạng nguồn",
         "B": "Toán hạng đích được ngầm hiểu",
@@ -551,11 +645,13 @@
         "D": "Toán hạng đích thuộc mode địa chỉ stack"
       },
       "correctAnswer": "A",
-      "explanation": "PUSH AX có toán hạng nguồn là AX (mode thanh ghi), đích là đỉnh ngăn xếp được ngầm hiểu."
+      "needsReview": false
     },
     {
       "id": 47,
+      "label": "4.47",
       "question": "Tất cả có các mode địa chỉ sau đây:",
+      "image": null,
       "answers": {
         "A": "Tức thì, gián tiếp, thanh ghi, ngăn xếp, gián tiếp qua ngăn xếp, ngăn nhớ, con trỏ",
         "B": "Gián tiếp, gián tiếp qua thanh ghi, trực tiếp, dịch chuyển, ngăn xếp, con trỏ, thanh ghi",
@@ -563,11 +659,13 @@
         "D": "Tức thì, gián tiếp qua con trỏ, thanh ghi, ngăn xếp, dịch chuyển, con trỏ, ngăn nhớ"
       },
       "correctAnswer": "C",
-      "explanation": "7 mode địa chỉ: tức thì, trực tiếp, gián tiếp, thanh ghi, gián tiếp qua thanh ghi, dịch chuyển, ngăn xếp."
+      "needsReview": false
     },
     {
       "id": 48,
+      "label": "4.48",
       "question": "Xét lệnh LOAD. Lệnh này thuộc:",
+      "image": null,
       "answers": {
         "A": "Nhóm lệnh số học",
         "B": "Nhóm lệnh chuyển dữ liệu",
@@ -575,11 +673,13 @@
         "D": "Nhóm lệnh vào/ra"
       },
       "correctAnswer": "B",
-      "explanation": "LOAD nạp dữ liệu vào thanh ghi nên thuộc nhóm lệnh chuyển dữ liệu."
+      "needsReview": false
     },
     {
       "id": 49,
+      "label": "4.49",
       "question": "Xét lệnh INTERRUPT. Lệnh này thuộc:",
+      "image": null,
       "answers": {
         "A": "Nhóm lệnh số học",
         "B": "Nhóm lệnh chuyển dữ liệu",
@@ -587,11 +687,13 @@
         "D": "Nhóm lệnh vào/ra"
       },
       "correctAnswer": "C",
-      "explanation": "Lệnh ngắt làm thay đổi luồng thực hiện chương trình nên thuộc nhóm lệnh chuyển điều khiển."
+      "needsReview": false
     },
     {
       "id": 50,
+      "label": "4.50",
       "question": "Xét lệnh ABSOLUTE. Lệnh này thuộc:",
+      "image": null,
       "answers": {
         "A": "Nhóm lệnh số học",
         "B": "Nhóm lệnh vào/ra",
@@ -599,11 +701,13 @@
         "D": "Nhóm lệnh logic"
       },
       "correctAnswer": "A",
-      "explanation": "ABSOLUTE (lấy giá trị tuyệt đối) là phép toán số học."
+      "needsReview": false
     },
     {
       "id": 51,
+      "label": "4.51",
       "question": "Xét lệnh ROTATE. Lệnh này thuộc:",
+      "image": null,
       "answers": {
         "A": "Nhóm lệnh chuyển điều khiển",
         "B": "Nhóm lệnh điều khiển hệ thống",
@@ -611,11 +715,13 @@
         "D": "Nhóm lệnh logic"
       },
       "correctAnswer": "D",
-      "explanation": "Lệnh quay bit (ROTATE) thuộc nhóm lệnh logic."
+      "needsReview": false
     },
     {
       "id": 52,
+      "label": "4.52",
       "question": "Xét lệnh JUMP. Lệnh này thuộc:",
+      "image": null,
       "answers": {
         "A": "Nhóm lệnh chuyển điều khiển",
         "B": "Nhóm lệnh quan hệ",
@@ -623,7 +729,7 @@
         "D": "Nhóm lệnh số học"
       },
       "correctAnswer": "A",
-      "explanation": "JUMP chuyển điều khiển sang địa chỉ khác nên thuộc nhóm lệnh chuyển điều khiển."
+      "needsReview": false
     }
   ]
 }
