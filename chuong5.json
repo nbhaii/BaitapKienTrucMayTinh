@@ -245,7 +245,7 @@
       "id": 18,
       "label": "5.18",
       "question": "Cho chip nhớ như hình vẽ, đây là ký hiệu của:",
-      "image": "images/chuong5/c5_q18.png",
+      "image": "c5_q18.png",
       "answers": {
         "A": "SRAM 4K x 8 bit",
         "B": "DRAM 4 K x 8 bit",
