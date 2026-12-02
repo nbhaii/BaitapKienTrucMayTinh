@@ -273,7 +273,7 @@
       "id": 20,
       "label": "6.20",
       "question": "Hình vẽ dưới là sơ đồ của phương pháp xác định modul ngắt nào:",
-      "image": "images/chuong6/c6_q20.png",
+      "image": "c6_q20.png",
       "answers": {
         "A": "Kiểm tra vòng bằng phần mềm",
         "B": "Kiểm tra vòng bằng phần cứng",
@@ -287,7 +287,7 @@
       "id": 21,
       "label": "6.21",
       "question": "Hình vẽ dưới là sơ đồ của phương pháp xác định modul ngắt nào:",
-      "image": "images/chuong6/c6_q21.png",
+      "image": "c6_q21.png",
       "answers": {
         "A": "Kiểm tra vòng bằng phần mềm",
         "B": "Kiểm tra vòng bằng phần cứng",
@@ -301,7 +301,7 @@
       "id": 22,
       "label": "6.22",
       "question": "Hình vẽ dưới là sơ đồ của phương pháp xác định modul ngắt nào:",
-      "image": "images/chuong6/c6_q22.png",
+      "image": "c6_q22.png",
       "answers": {
         "A": "Kiểm tra vòng bằng phần mềm",
         "B": "Kiểm tra vòng bằng phần cứng",
@@ -315,7 +315,7 @@
       "id": 23,
       "label": "6.23",
       "question": "Với hình vẽ dưới đây, phát biểu nào sau đây là đúng:",
-      "image": "images/chuong6/c6_q23.png",
+      "image": "c6_q23.png",
       "answers": {
         "A": "Ngắt X và ngắt Y cùng được đáp ứng một lúc",
         "B": "Đây là sơ đồ ngắt lồng nhau",
@@ -329,7 +329,7 @@
       "id": 24,
       "label": "6.24",
       "question": "Với hình vẽ dưới đây, phát biểu nào sau đây là sai:",
-      "image": "images/chuong6/c6_q24.png",
+      "image": "c6_q24.png",
       "answers": {
         "A": "Đây là sơ đồ ngắt tuần tự",
         "B": "Ngắt X được phục vụ trước ngắt Y",
@@ -343,7 +343,7 @@
       "id": 25,
       "label": "6.25",
       "question": "Với hình vẽ dưới đây, phát biểu nào sau đây là đúng:",
-      "image": "images/chuong6/c6_q25.png",
+      "image": "c6_q25.png",
       "answers": {
         "A": "Đây là sơ đồ ngắt tuần tự",
         "B": "Đây là sơ đồ ngắt lồng nhau",
@@ -357,7 +357,7 @@
       "id": 26,
       "label": "6.26",
       "question": "Với hình vẽ dưới đây, phát biểu nào sau đây là sai:",
-      "image": "images/chuong6/c6_q26.png",
+      "image": "c6_q26.png",
       "answers": {
         "A": "Ngắt Y có mức ưu tiên cao hơn ngắt X",
         "B": "Đây là sơ đồ ngắt lồng nhau",
