@@ -1,0 +1,234 @@
+/* ===== KHO LÝ THUYẾT - theory.css =====
+   Tất cả class có tiền tố "kt-" để không đụng CSS của 6 chương cũ.
+   Chỉnh màu ở :root bên dưới cho khớp giao diện hiện tại. */
+
+:root {
+  --kt-primary: #2563eb;
+  --kt-primary-dark: #1d4ed8;
+  --kt-primary-soft: #eff4ff;
+  --kt-bg: #f5f7fb;
+  --kt-card: #ffffff;
+  --kt-text: #1f2937;
+  --kt-muted: #6b7280;
+  --kt-border: #e5e7eb;
+  --kt-ok: #16a34a;
+  --kt-ok-soft: #e8f7ee;
+  --kt-warn: #b45309;
+  --kt-warn-soft: #fff4e0;
+  --kt-bad: #dc2626;
+  --kt-bad-soft: #fdecec;
+  --kt-radius: 14px;
+  --kt-shadow: 0 1px 3px rgba(16, 24, 40, .08), 0 1px 2px rgba(16, 24, 40, .04);
+}
+
+* { box-sizing: border-box; }
+
+body.kt-body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  background: var(--kt-bg);
+  color: var(--kt-text);
+  line-height: 1.6;
+}
+
+/* ---------- Header ---------- */
+.kt-header {
+  position: sticky; top: 0; z-index: 10;
+  background: var(--kt-card);
+  border-bottom: 1px solid var(--kt-border);
+}
+.kt-header-inner {
+  max-width: 980px; margin: 0 auto; padding: 12px 16px;
+  display: flex; flex-wrap: wrap; align-items: center; gap: 12px;
+}
+.kt-brand { font-weight: 800; font-size: 1.1rem; color: var(--kt-primary-dark); text-decoration: none; margin-right: auto; }
+.kt-search {
+  flex: 1 1 260px; max-width: 420px; position: relative;
+}
+.kt-search input {
+  width: 100%; padding: 10px 14px 10px 38px;
+  border: 1px solid var(--kt-border); border-radius: 999px;
+  font-size: .95rem; background: var(--kt-bg);
+}
+.kt-search input:focus { outline: 2px solid var(--kt-primary); background: #fff; }
+.kt-search::before {
+  content: "🔍"; position: absolute; left: 13px; top: 50%; transform: translateY(-50%); font-size: .9rem;
+}
+
+/* ---------- Layout ---------- */
+.kt-main { max-width: 980px; margin: 0 auto; padding: 20px 16px 60px; }
+.kt-view { display: none; }
+.kt-view:target { display: block; }
+/* Khi chưa chọn view nào -> hiện trang chủ */
+.kt-body:not(:has(.kt-view:target)) #kt-home { display: block; }
+
+.kt-title { font-size: 1.6rem; margin: 6px 0 4px; }
+.kt-sub { color: var(--kt-muted); margin: 0 0 18px; }
+
+/* ---------- Buttons ---------- */
+.kt-btn {
+  display: inline-flex; align-items: center; gap: 6px;
+  padding: 9px 16px; border-radius: 10px; border: 1px solid var(--kt-border);
+  background: var(--kt-card); color: var(--kt-text);
+  font-size: .92rem; font-weight: 600; text-decoration: none; cursor: pointer;
+}
+.kt-btn:hover { background: var(--kt-bg); }
+.kt-btn-primary { background: var(--kt-primary); border-color: var(--kt-primary); color: #fff; }
+.kt-btn-primary:hover { background: var(--kt-primary-dark); }
+.kt-btn-ghost { border-color: transparent; background: transparent; color: var(--kt-primary-dark); padding-left: 0; }
+.kt-btn-ghost:hover { background: transparent; text-decoration: underline; }
+
+/* ---------- Progress ---------- */
+.kt-progress-wrap { margin: 12px 0 22px; }
+.kt-progress-label { display: flex; justify-content: space-between; font-size: .85rem; color: var(--kt-muted); margin-bottom: 6px; }
+.kt-progress { height: 8px; background: var(--kt-border); border-radius: 999px; overflow: hidden; }
+.kt-progress > span { display: block; height: 100%; width: 0%; background: var(--kt-ok); border-radius: 999px; }
+
+/* ---------- Chapter grid ---------- */
+.kt-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 14px; }
+.kt-card {
+  background: var(--kt-card); border: 1px solid var(--kt-border);
+  border-radius: var(--kt-radius); padding: 16px; box-shadow: var(--kt-shadow);
+  text-decoration: none; color: inherit; display: block;
+  transition: transform .12s, border-color .12s;
+}
+a.kt-card:hover { transform: translateY(-2px); border-color: var(--kt-primary); }
+.kt-chap-no {
+  display: inline-block; font-size: .75rem; font-weight: 700; letter-spacing: .04em;
+  color: var(--kt-primary-dark); background: var(--kt-primary-soft);
+  padding: 2px 10px; border-radius: 999px; margin-bottom: 8px;
+}
+.kt-card h3 { margin: 0 0 4px; font-size: 1.05rem; }
+.kt-card p { margin: 0 0 10px; font-size: .88rem; color: var(--kt-muted); }
+.kt-meta { font-size: .8rem; color: var(--kt-muted); }
+
+/* ---------- Lesson list ---------- */
+.kt-lesson-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.kt-lesson {
+  display: flex; align-items: center; gap: 12px;
+  background: var(--kt-card); border: 1px solid var(--kt-border);
+  border-radius: 12px; padding: 12px 14px; text-decoration: none; color: inherit;
+}
+.kt-lesson:hover { border-color: var(--kt-primary); }
+.kt-lesson-no {
+  flex: none; width: 34px; height: 34px; border-radius: 50%;
+  display: grid; place-items: center; font-weight: 700; font-size: .9rem;
+  background: var(--kt-primary-soft); color: var(--kt-primary-dark);
+}
+.kt-lesson-body { flex: 1; min-width: 0; }
+.kt-lesson-body strong { display: block; }
+.kt-lesson-body small { color: var(--kt-muted); }
+.kt-lesson.is-done .kt-lesson-no { background: var(--kt-ok-soft); color: var(--kt-ok); }
+.kt-lesson.is-done .kt-lesson-no::after { content: "✓"; }
+.kt-lesson.is-done .kt-lesson-no span { display: none; }
+
+/* ---------- Badges / trạng thái ---------- */
+.kt-badge {
+  display: inline-block; font-size: .72rem; font-weight: 700;
+  padding: 2px 9px; border-radius: 999px; white-space: nowrap;
+}
+.kt-badge-todo { background: var(--kt-border); color: var(--kt-muted); }
+.kt-badge-done { background: var(--kt-ok-soft); color: var(--kt-ok); }
+.kt-badge-check { background: var(--kt-warn-soft); color: var(--kt-warn); }
+
+/* ---------- Lesson content ---------- */
+.kt-lesson-head { margin-bottom: 14px; }
+.kt-toc {
+  display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 18px; padding: 0; list-style: none;
+}
+.kt-toc a {
+  display: block; padding: 5px 12px; font-size: .82rem; border-radius: 999px;
+  background: var(--kt-card); border: 1px solid var(--kt-border);
+  color: var(--kt-text); text-decoration: none;
+}
+.kt-toc a:hover { border-color: var(--kt-primary); color: var(--kt-primary-dark); }
+
+.kt-section {
+  background: var(--kt-card); border: 1px solid var(--kt-border);
+  border-radius: var(--kt-radius); padding: 18px 20px; margin-bottom: 14px;
+  box-shadow: var(--kt-shadow); scroll-margin-top: 80px;
+}
+.kt-section > h3 {
+  margin: 0 0 10px; font-size: 1.05rem;
+  display: flex; align-items: center; gap: 8px;
+}
+.kt-section > h3 .kt-step {
+  flex: none; width: 26px; height: 26px; border-radius: 8px;
+  display: grid; place-items: center; font-size: .8rem;
+  background: var(--kt-primary); color: #fff;
+}
+.kt-section p { margin: 0 0 10px; }
+.kt-section ul, .kt-section ol { margin: 0 0 10px; padding-left: 22px; }
+
+/* Trọng tâm thi */
+.kt-key { border-left: 5px solid var(--kt-ok); background: var(--kt-ok-soft); }
+.kt-key > h3 { color: var(--kt-ok); }
+/* Lỗi thường gặp */
+.kt-trap { border-left: 5px solid var(--kt-bad); background: var(--kt-bad-soft); }
+.kt-trap > h3 { color: var(--kt-bad); }
+/* Cần kiểm tra */
+.kt-verify {
+  border: 1px dashed var(--kt-warn); background: var(--kt-warn-soft);
+  color: var(--kt-warn); border-radius: 10px; padding: 8px 12px; font-size: .88rem; margin: 8px 0;
+}
+.kt-mark {
+  background: #fff3a3; padding: 0 4px; border-radius: 4px; font-weight: 600;
+}
+
+/* Bảng so sánh */
+.kt-table-wrap { overflow-x: auto; margin-bottom: 10px; }
+.kt-table { width: 100%; border-collapse: collapse; font-size: .92rem; }
+.kt-table th, .kt-table td { border: 1px solid var(--kt-border); padding: 8px 10px; text-align: left; vertical-align: top; }
+.kt-table th { background: var(--kt-primary-soft); color: var(--kt-primary-dark); }
+
+/* Công thức */
+.kt-formula {
+  background: #0f172a; color: #e2e8f0; border-radius: 10px;
+  padding: 12px 16px; margin: 8px 0;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: .95rem;
+  overflow-x: auto;
+}
+.kt-legend { font-size: .88rem; color: var(--kt-muted); margin: 0 0 10px; }
+
+/* Câu hỏi liên quan */
+.kt-qlist { list-style: none; margin: 0 0 12px; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.kt-qlist a {
+  display: block; padding: 4px 12px; border-radius: 8px; font-size: .85rem; font-weight: 600;
+  background: var(--kt-primary-soft); color: var(--kt-primary-dark); text-decoration: none;
+}
+.kt-qlist a:hover { background: var(--kt-primary); color: #fff; }
+
+/* Đánh dấu đã học */
+.kt-done-bar {
+  display: flex; flex-wrap: wrap; gap: 12px; align-items: center; justify-content: space-between;
+  background: var(--kt-card); border: 1px solid var(--kt-border);
+  border-radius: var(--kt-radius); padding: 14px 18px; margin-top: 18px;
+}
+.kt-check { display: inline-flex; align-items: center; gap: 8px; font-weight: 600; cursor: pointer; }
+.kt-check input { width: 20px; height: 20px; accent-color: var(--kt-ok); }
+
+/* ---------- Panel khi làm sai câu hỏi ---------- */
+.kt-wrong {
+  background: var(--kt-card); border: 1px solid var(--kt-border);
+  border-radius: var(--kt-radius); overflow: hidden; box-shadow: var(--kt-shadow);
+}
+.kt-wrong-head { background: var(--kt-bad-soft); color: var(--kt-bad); padding: 10px 16px; font-weight: 700; }
+.kt-wrong-body { padding: 14px 16px; }
+.kt-answer-ok { background: var(--kt-ok-soft); border-left: 4px solid var(--kt-ok); padding: 8px 12px; border-radius: 8px; margin-bottom: 10px; }
+.kt-explain { margin-bottom: 12px; }
+
+/* ---------- Kết quả tìm kiếm (mẫu) ---------- */
+.kt-result { display: block; text-decoration: none; color: inherit; background: var(--kt-card); border: 1px solid var(--kt-border); border-radius: 12px; padding: 12px 14px; margin-bottom: 10px; }
+.kt-result:hover { border-color: var(--kt-primary); }
+.kt-result small { color: var(--kt-muted); }
+
+/* ---------- Footer note ---------- */
+.kt-note { font-size: .82rem; color: var(--kt-muted); margin-top: 30px; text-align: center; }
+
+/* ---------- Mobile ---------- */
+@media (max-width: 560px) {
+  .kt-title { font-size: 1.3rem; }
+  .kt-section { padding: 14px; }
+  .kt-header-inner { gap: 8px; }
+  .kt-brand { width: 100%; }
+}
