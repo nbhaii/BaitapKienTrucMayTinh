@@ -259,7 +259,7 @@
       "id": 19,
       "label": "5.19",
       "question": "Cho chip nhớ như hình vẽ, đây là ký hiệu của:",
-      "image": "images/chuong5/c5_q19.png",
+      "image": "c5_q19.png",
       "answers": {
         "A": "SRAM 8K x 16 bit",
         "B": "DRAM 8K x 16 bit",
@@ -695,7 +695,7 @@
       "id": 50,
       "label": "5.50",
       "question": "Hình vẽ dưới đây là sơ đồ kết nối của 2 IC SRAM:",
-      "image": "images/chuong5/c5_q50.png",
+      "image": "c5_q50.png",
       "answers": {
         "A": "4K x 4 bit để có modul nhớ 8K x 4 bit",
         "B": "8K x 4 bit để có modul nhớ 16K x 4 bit",
@@ -709,7 +709,7 @@
       "id": 51,
       "label": "5.51",
       "question": "Hình vẽ dưới đây là sơ đồ kết nối của 2 IC SRAM:",
-      "image": "images/chuong5/c5_q51.png",
+      "image": "c5_q51.png",
       "answers": {
         "A": "32K x 8 bit để có modul nhớ 32K x 16 bit",
         "B": "16K x 8 bit để có modul nhớ 32K x 8 bit",
@@ -723,7 +723,7 @@
       "id": 52,
       "label": "5.52",
       "question": "Hình vẽ dưới đây là sơ đồ kết nối của 4 IC SRAM:",
-      "image": "images/chuong5/c5_q52.png",
+      "image": "c5_q52.png",
       "answers": {
         "A": "32K x 8 bit để có modul nhớ 32K x 16 bit",
         "B": "16K x 4 bit để có modul nhớ 32K x 8 bit",
@@ -737,7 +737,7 @@
       "id": 53,
       "label": "5.53",
       "question": "Hình vẽ dưới đây là sơ đồ kết nối của 4 IC SRAM:",
-      "image": "images/chuong5/c5_q53.png",
+      "image": "c5_q53.png",
       "answers": {
         "A": "4K x 4 bit để có modul nhớ 4K x 8 bit",
         "B": "4K x 2 bit để có modul nhớ 4K x 8 bit",
@@ -752,7 +752,7 @@
       "id": 54,
       "label": "5.54",
       "question": "Hình vẽ dưới là sơ đồ kết nối của 2 IC SRAM:",
-      "image": "images/chuong5/c5_q54.png",
+      "image": "c5_q54.png",
       "answers": {
         "A": "2K x 4 bit để có modul nhớ 4K x 4 bit",
         "B": "2K x 4 bit để có modul nhớ 4K x 8 bit",
@@ -766,7 +766,7 @@
       "id": 55,
       "label": "5.55",
       "question": "Hình vẽ dưới là sơ đồ kết nối của 2 IC SRAM:",
-      "image": "images/chuong5/c5_q55.png",
+      "image": "c5_q55.png",
       "answers": {
         "A": "32K x 8 bit để có modul nhớ 32K x 16 bit",
         "B": "16K x 8 bit để có modul nhớ 32K x 8 bit",
@@ -781,7 +781,7 @@
       "id": 56,
       "label": "5.56",
       "question": "Hình vẽ dưới là sơ đồ kết nối của 4 IC SRAM:",
-      "image": "images/chuong5/c5_q56.png",
+      "image": "c5_q56.png",
       "answers": {
         "A": "2K x 8 bit để có modul nhớ 8K x 8 bit",
         "B": "2K x 4 bit để có modul nhớ 8K x 8 bit",
@@ -795,7 +795,7 @@
       "id": 57,
       "label": "5.57",
       "question": "Hình vẽ dưới là sơ đồ kết nối của 4 IC SRAM:",
-      "image": "images/chuong5/c5_q57.png",
+      "image": "c5_q57.png",
       "answers": {
         "A": "4K x 8 bit để có modul nhớ 16K x 8 bit",
         "B": "8K x 8 bit để có modul nhớ 32K x 8 bit",
@@ -809,7 +809,7 @@
       "id": 58,
       "label": "5.58",
       "question": "Hình vẽ dưới đây là sơ đồ kết nối 4 IC SRAM:",
-      "image": "images/chuong5/c5_q58.png",
+      "image": "c5_q58.png",
       "answers": {
         "A": "8K x 4 bit để có modul nhớ 16K x 8 bit",
         "B": "8K x 4 bit để có modul nhớ 16K x 4 bit",
@@ -823,7 +823,7 @@
       "id": 59,
       "label": "5.59",
       "question": "Hình vẽ dưới đây là sơ đồ kết nối 4 IC SRAM:",
-      "image": "images/chuong5/c5_q59.png",
+      "image": "c5_q59.png",
       "answers": {
         "A": "4K x 4 bit để có modul nhớ 16K x 8 bit",
         "B": "8K x 8 bit để có modul nhớ 8K x 16 bit",
