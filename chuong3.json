@@ -1,9 +1,13 @@
 {
   "chapter": 3,
+  "title": "Bộ xử lý",
+  "totalQuestions": 32,
   "questions": [
     {
       "id": 1,
+      "label": "3.1",
       "question": "Phát biểu nào dưới đây là sai:",
+      "image": null,
       "answers": {
         "A": "Bộ xử lý điều khiển hoạt động của máy tính",
         "B": "Bộ xử lý hoạt động theo chương trình nằm sẵn trong bộ nhớ",
@@ -11,11 +15,13 @@
         "D": "Bộ xử lý được cấu tạo bởi ba thành phần"
       },
       "correctAnswer": "C",
-      "explanation": "Bộ xử lý gồm ba thành phần: khối điều khiển, ALU và tập thanh ghi."
+      "needsReview": false
     },
     {
       "id": 2,
+      "label": "3.2",
       "question": "Để thực hiện 1 lệnh, bộ xử lý phải trải qua:",
+      "image": null,
       "answers": {
         "A": "8 công đoạn",
         "B": "7 công đoạn",
@@ -23,11 +29,13 @@
         "D": "5 công đoạn"
       },
       "correctAnswer": "D",
-      "explanation": "5 công đoạn: nhận lệnh, giải mã lệnh, nhận dữ liệu, xử lý dữ liệu, ghi dữ liệu."
+      "needsReview": false
     },
     {
       "id": 3,
+      "label": "3.3",
       "question": "Xét các công đoạn của bộ xử lý, thứ tự nào là đúng:",
+      "image": null,
       "answers": {
         "A": "Giải mã lệnh -> nhận dữ liệu -> xử lý dữ liệu -> ghi dữ liệu -> nhận lệnh",
         "B": "Nhận lệnh -> giải mã lệnh -> nhận dữ liệu -> xử lý dữ liệu -> ghi dữ liệu",
@@ -35,11 +43,13 @@
         "D": "Nhận dữ liệu -> xử lý dữ liệu -> nhận lệnh -> giải mã lệnh -> ghi dữ liệu"
       },
       "correctAnswer": "B",
-      "explanation": "Thứ tự các công đoạn: nhận lệnh, giải mã lệnh, nhận dữ liệu, xử lý dữ liệu, ghi dữ liệu."
+      "needsReview": false
     },
     {
       "id": 4,
+      "label": "3.4",
       "question": "Với công đoạn nhận lệnh của CPU, thứ tự thực hiện là:",
+      "image": null,
       "answers": {
         "A": "Bộ đếm chương trình -> Bộ nhớ -> thanh ghi lệnh",
         "B": "Bộ nhớ -> Bộ đếm chương trình -> thanh ghi lệnh",
@@ -47,11 +57,13 @@
         "D": "Bộ đếm chương trình -> thanh ghi lệnh -> bộ nhớ"
       },
       "correctAnswer": "A",
-      "explanation": "Địa chỉ lệnh trong bộ đếm chương trình được đưa ra bộ nhớ, lệnh đọc được nạp vào thanh ghi lệnh."
+      "needsReview": false
     },
     {
       "id": 5,
+      "label": "3.5",
       "question": "Với công đoạn giải mã lệnh của CPU, thứ tự thực hiện là:",
+      "image": null,
       "answers": {
         "A": "Thanh ghi lệnh -> giải mã -> khối điều khiển -> tín hiệu điều khiển",
         "B": "Thanh ghi lệnh -> khối điều khiển -> tín hiệu điều khiển -> giải mã",
@@ -59,11 +71,13 @@
         "D": "Thanh ghi lệnh -> khối điều khiển -> giải mã -> tín hiệu điều khiển"
       },
       "correctAnswer": "D",
-      "explanation": "Lệnh từ thanh ghi lệnh chuyển đến khối điều khiển, được giải mã rồi phát ra các tín hiệu điều khiển."
+      "needsReview": false
     },
     {
       "id": 6,
+      "label": "3.6",
       "question": "Với công đoạn nhận dữ liệu của CPU, thứ tự thực hiện là:",
+      "image": null,
       "answers": {
         "A": "Địa chỉ -> tập thanh ghi -> ngăn nhớ",
         "B": "Địa chỉ -> ngăn nhớ -> tập thanh ghi",
@@ -71,11 +85,13 @@
         "D": "Ngăn nhớ -> tập thanh ghi -> địa chỉ"
       },
       "correctAnswer": "B",
-      "explanation": "Đưa địa chỉ ra, đọc dữ liệu từ ngăn nhớ có địa chỉ đó rồi nạp vào tập thanh ghi."
+      "needsReview": false
     },
     {
       "id": 7,
+      "label": "3.7",
       "question": "Với công đoạn xử lý dữ liệu của CPU, thứ tự thực hiện là:",
+      "image": null,
       "answers": {
         "A": "Thực hiện phép toán -> ALU -> thanh ghi dữ liệu",
         "B": "Thực hiện phép toán -> thanh ghi dữ liệu -> ALU",
@@ -83,11 +99,13 @@
         "D": "ALU -> thanh ghi dữ liệu -> thực hiện phép toán"
       },
       "correctAnswer": "C",
-      "explanation": "Dữ liệu vào ALU, ALU thực hiện phép toán, kết quả lưu vào thanh ghi dữ liệu."
+      "needsReview": false
     },
     {
       "id": 8,
+      "label": "3.8",
       "question": "Với công đoạn ghi dữ liệu của CPU, thứ tự thực hiện là:",
+      "image": null,
       "answers": {
         "A": "Địa chỉ -> tập thanh ghi -> ngăn nhớ",
         "B": "Địa chỉ -> ngăn nhớ -> tập thanh ghi",
@@ -95,11 +113,13 @@
         "D": "Tập thanh ghi -> ngăn nhớ -> địa chỉ"
       },
       "correctAnswer": "A",
-      "explanation": "Theo đáp án của tài liệu gốc."
+      "needsReview": false
     },
     {
       "id": 9,
+      "label": "3.9",
       "question": "Bộ xử lý nhận lệnh tại:",
+      "image": null,
       "answers": {
         "A": "Bộ nhớ hoặc thiết bị ngoại vi",
         "B": "Bộ nhớ",
@@ -107,11 +127,13 @@
         "D": "CPU"
       },
       "correctAnswer": "B",
-      "explanation": "Lệnh của chương trình nằm trong bộ nhớ nên CPU nhận lệnh tại bộ nhớ."
+      "needsReview": false
     },
     {
       "id": 10,
+      "label": "3.10",
       "question": "Bộ xử lý nhận dữ liệu tại:",
+      "image": null,
       "answers": {
         "A": "Bộ nhớ hoặc thiết bị ngoại vi",
         "B": "Bộ nhớ",
@@ -119,11 +141,13 @@
         "D": "CPU"
       },
       "correctAnswer": "A",
-      "explanation": "Dữ liệu có thể được đọc từ bộ nhớ hoặc từ thiết bị ngoại vi qua cổng vào/ra."
+      "needsReview": false
     },
     {
       "id": 11,
+      "label": "3.11",
       "question": "Đối với nhiệm vụ của khối điều khiển (trong CPU), phát biểu nào sau đây là sai:",
+      "image": null,
       "answers": {
         "A": "Điều khiển nhận lệnh tiếp theo từ bộ nhớ, đưa vào thanh ghi lệnh",
         "B": "Tăng nội dung của PC để trỏ vào lệnh tiếp theo",
@@ -131,11 +155,13 @@
         "D": "Phát ra các tín hiệu điều khiển thực hiện lệnh"
       },
       "correctAnswer": "C",
-      "explanation": "Lệnh được vận chuyển từ bộ nhớ vào thanh ghi lệnh, không phải từ thanh ghi ra bộ nhớ."
+      "needsReview": false
     },
     {
       "id": 12,
+      "label": "3.12",
       "question": "Đối với khối điều khiển (trong CPU), phát biểu nào sau đây là sai:",
+      "image": null,
       "answers": {
         "A": "Điều khiển các tín hiệu bên trong và bên ngoài bộ xử lý",
         "B": "Điều khiển các thanh ghi và ALU",
@@ -143,11 +169,13 @@
         "D": "Chỉ điều khiển các thanh ghi và ALU"
       },
       "correctAnswer": "D",
-      "explanation": "Khối điều khiển còn điều khiển bộ nhớ, modul vào/ra và các tín hiệu bên ngoài, không chỉ thanh ghi và ALU."
+      "needsReview": false
     },
     {
       "id": 13,
+      "label": "3.13",
       "question": "Đối với khối ALU (trong CPU), phát biểu nào sau đây là đúng:",
+      "image": null,
       "answers": {
         "A": "Thực hiện các phép toán số học",
         "B": "Thực hiện các phép toán logic",
@@ -155,11 +183,13 @@
         "D": "Không thực hiện phép quay bit"
       },
       "correctAnswer": "C",
-      "explanation": "ALU thực hiện cả phép toán số học và logic."
+      "needsReview": false
     },
     {
       "id": 14,
+      "label": "3.14",
       "question": "Đối với các thanh ghi (trong CPU), phát biểu nào sau đây là sai:",
+      "image": null,
       "answers": {
         "A": "Chứa các thông tin tạm thời",
         "B": "Là mức đầu tiên của hệ thống nhớ",
@@ -167,11 +197,13 @@
         "D": "Người lập trình có thể thay đổi nội dung của mọi thanh ghi"
       },
       "correctAnswer": "D",
-      "explanation": "Có loại thanh ghi người lập trình không thay đổi được (thanh ghi không lập trình được)."
+      "needsReview": false
     },
     {
       "id": 15,
+      "label": "3.15",
       "question": "Đối với các thanh ghi địa chỉ (trong CPU), phát biểu nào sau đây là đúng:",
+      "image": null,
       "answers": {
         "A": "Có tất cả 2 loại",
         "B": "Có ít nhất 3 loại",
@@ -179,11 +211,13 @@
         "D": "Chỉ có 1 loại"
       },
       "correctAnswer": "B",
-      "explanation": "Có ít nhất 3 loại: bộ đếm chương trình, con trỏ dữ liệu, con trỏ ngăn xếp."
+      "needsReview": false
     },
     {
       "id": 16,
+      "label": "3.16",
       "question": "Đối với các thanh ghi địa chỉ (trong CPU), phát biểu nào sau đây là sai:",
+      "image": null,
       "answers": {
         "A": "Bộ đếm chương trình quản lý địa chỉ vùng lệnh",
         "B": "Vùng dữ liệu được quản lý bởi thanh ghi con trỏ dữ liệu",
@@ -191,11 +225,13 @@
         "D": "Con trỏ ngăn xếp chứa địa chỉ ngăn xếp"
       },
       "correctAnswer": "C",
-      "explanation": "Vùng lệnh được quản lý bởi bộ đếm chương trình."
+      "needsReview": false
     },
     {
       "id": 17,
+      "label": "3.17",
       "question": "Đối với ngăn xếp (stack), phát biểu nào sau đây là sai:",
+      "image": null,
       "answers": {
         "A": "Là vùng nhớ có cấu trúc FIFO",
         "B": "Là vùng nhớ có cấu trúc LIFO",
@@ -203,11 +239,13 @@
         "D": "Khi cất thêm thông tin vào ngăn xếp, con trỏ ngăn xếp giảm"
       },
       "correctAnswer": "A",
-      "explanation": "Ngăn xếp có cấu trúc LIFO (vào sau ra trước), không phải FIFO."
+      "needsReview": false
     },
     {
       "id": 18,
+      "label": "3.18",
       "question": "Phát biểu nào sau đây là sai:",
+      "image": null,
       "answers": {
         "A": "Thanh ghi trạng thái còn gọi là thanh ghi cờ",
         "B": "Thanh ghi trạng thái chứa các trạng thái xử lý",
@@ -215,11 +253,13 @@
         "D": "Chỉ có một loại cờ"
       },
       "correctAnswer": "D",
-      "explanation": "Có hai loại cờ: cờ phép toán và cờ điều khiển."
+      "needsReview": false
     },
     {
       "id": 19,
+      "label": "3.19",
       "question": "Đối với khối điều khiển trong CPU, phát biểu nào sau đây là đúng:",
+      "image": null,
       "answers": {
         "A": "Tiếp nhận tín hiệu từ CPU đến",
         "B": "Không tiếp nhận tín hiệu từ TBNV",
@@ -227,23 +267,27 @@
         "D": "Giải mã lệnh được chuyển từ thanh ghi lệnh đến"
       },
       "correctAnswer": "D",
-      "explanation": "Lệnh nằm trong thanh ghi lệnh được chuyển đến khối điều khiển để giải mã."
+      "needsReview": false
     },
     {
       "id": 20,
+      "label": "3.20",
       "question": "Xét các tín hiệu điều khiển bên trong CPU, phát biểu nào sau đây là đúng:",
+      "image": null,
       "answers": {
         "A": "Điều khiển chuyển dữ liệu từ bộ nhớ ra TBNV",
-        "B": "Điều khiển chuyển dữ liệu từ thanh ghi vào ALU",
+        "B": "Điểu khiển chuyển dữ liệu từ thanh ghi vào ALU",
         "C": "Điều khiển chuyển dữ liệu từ ALU ra bộ nhớ",
         "D": "Điều khiển chuyển dữ liệu từ CPU vào ALU"
       },
       "correctAnswer": "B",
-      "explanation": "Tín hiệu điều khiển bên trong CPU điều khiển việc chuyển dữ liệu giữa thanh ghi và ALU."
+      "needsReview": false
     },
     {
       "id": 21,
+      "label": "3.21",
       "question": "Xét các tín hiệu điều khiển bên trong CPU, phát biểu nào sau đây là sai:",
+      "image": null,
       "answers": {
         "A": "Điều khiển chuyển dữ liệu từ CPU ra thanh ghi",
         "B": "Điều khiển chuyển dữ liệu từ thanh ghi vào ALU",
@@ -251,11 +295,13 @@
         "D": "Điều khiển ALU thực hiện lệnh"
       },
       "correctAnswer": "A",
-      "explanation": "Thanh ghi nằm bên trong CPU nên không có việc chuyển dữ liệu từ CPU ra thanh ghi."
+      "needsReview": false
     },
     {
       "id": 22,
+      "label": "3.22",
       "question": "Xét các tín hiệu điều khiển từ CPU ra bus hệ thống, phát biểu nào sau đây là đúng:",
+      "image": null,
       "answers": {
         "A": "Điều khiển đọc dữ liệu từ ALU",
         "B": "Điều khiển đọc/ghi ngăn nhớ",
@@ -263,11 +309,13 @@
         "D": "Điều khiển ghi dữ liệu vào ALU"
       },
       "correctAnswer": "B",
-      "explanation": "Tín hiệu điều khiển đọc/ghi ngăn nhớ (MEMR, MEMW) do CPU phát ra bus hệ thống."
+      "needsReview": false
     },
     {
       "id": 23,
+      "label": "3.23",
       "question": "Xét các tín hiệu điều khiển từ CPU ra bus hệ thống, phát biểu nào sau đây là sai:",
+      "image": null,
       "answers": {
         "A": "Điều khiển đọc/ghi cổng vào/ra",
         "B": "Điều khiển đọc/ghi ngăn nhớ",
@@ -275,11 +323,13 @@
         "D": "Xử lý các tín hiệu từ bên ngoài gửi đến"
       },
       "correctAnswer": "C",
-      "explanation": "Ghi dữ liệu vào thanh ghi là tín hiệu điều khiển bên trong CPU, không phải tín hiệu ra bus hệ thống."
+      "needsReview": false
     },
     {
       "id": 24,
+      "label": "3.24",
       "question": "Xét các tín hiệu điều khiển từ bus hệ thống đến CPU, phát biểu nào sau đây là đúng:",
+      "image": null,
       "answers": {
         "A": "Tín hiệu điều khiển ghi ngăn nhớ",
         "B": "Tín hiệu điều khiển đọc ngăn nhớ",
@@ -287,11 +337,13 @@
         "D": "Tín hiệu chấp nhận ngắt"
       },
       "correctAnswer": "C",
-      "explanation": "Tín hiệu xin ngắt do bên ngoài gửi đến CPU; các tín hiệu đọc/ghi ngăn nhớ và chấp nhận ngắt do CPU phát ra."
+      "needsReview": false
     },
     {
       "id": 25,
+      "label": "3.25",
       "question": "Xét các tín hiệu điều khiển từ bus hệ thống đến CPU, phát biểu nào sau đây là sai:",
+      "image": null,
       "answers": {
         "A": "Tín hiệu xin nhường bus",
         "B": "Không phải là tín hiệu điều khiển đọc ngăn nhớ",
@@ -299,11 +351,13 @@
         "D": "Tín hiệu trả lời đồng ý nhường bus"
       },
       "correctAnswer": "D",
-      "explanation": "Tín hiệu trả lời đồng ý nhường bus (HLDA) do CPU phát ra, không phải gửi đến CPU."
+      "needsReview": false
     },
     {
       "id": 26,
+      "label": "3.26",
       "question": "Đối với khối ALU (trong CPU), phát biểu nào sau đây là sai:",
+      "image": null,
       "answers": {
         "A": "Thực hiện phép dịch bit",
         "B": "Thực hiện phép so sánh hai đại lượng",
@@ -311,11 +365,13 @@
         "D": "Thực hiện phép cộng và trừ"
       },
       "correctAnswer": "C",
-      "explanation": "ALU không thực hiện phép lấy căn bậc hai."
+      "needsReview": false
     },
     {
       "id": 27,
+      "label": "3.27",
       "question": "Đối với các thanh ghi (trong CPU), phát biểu nào sau đây là đúng:",
+      "image": null,
       "answers": {
         "A": "Có loại thanh ghi không lập trình được",
         "B": "Mọi thanh ghi đều có thể lập trình được",
@@ -323,11 +379,13 @@
         "D": "Chứa trạng thái của các TBNV"
       },
       "correctAnswer": "A",
-      "explanation": "Thanh ghi gồm loại lập trình được và loại không lập trình được."
+      "needsReview": false
     },
     {
       "id": 28,
+      "label": "3.28",
       "question": "Đối với thanh ghi trạng thái (trong CPU), phát biểu nào sau đây là đúng:",
+      "image": null,
       "answers": {
         "A": "Không chứa các cờ phép toán",
         "B": "Chỉ chứa các cờ phép toán",
@@ -335,11 +393,13 @@
         "D": "Không chứa các cờ điều khiển"
       },
       "correctAnswer": "C",
-      "explanation": "Thanh ghi trạng thái chứa cả cờ phép toán và cờ điều khiển."
+      "needsReview": false
     },
     {
       "id": 29,
+      "label": "3.29",
       "question": "Đối với cờ carry (CF), phát biểu nào sau đây là đúng:",
+      "image": null,
       "answers": {
         "A": "Được thiết lập khi phép toán có nhớ ra khỏi bit cao nhất",
         "B": "Được thiết lập khi phép toán không nhớ ra khỏi bit cao nhất",
@@ -347,11 +407,13 @@
         "D": "Đây là cờ báo tràn đối với số có dấu"
       },
       "correctAnswer": "A",
-      "explanation": "CF được thiết lập khi có nhớ ra khỏi bit cao nhất; đây là cờ báo tràn đối với số không dấu."
+      "needsReview": false
     },
     {
       "id": 30,
+      "label": "3.30",
       "question": "Đối với cờ carry (CF), phát biểu nào sau đây là sai:",
+      "image": null,
       "answers": {
         "A": "Được thiết lập khi phép toán có nhớ ra khỏi bit cao nhất",
         "B": "Không được thiết lập khi phép toán không nhớ ra khỏi bit cao nhất",
@@ -359,11 +421,13 @@
         "D": "Đây là cờ báo tràn đối với số có dấu"
       },
       "correctAnswer": "D",
-      "explanation": "Cờ báo tràn đối với số có dấu là OF, không phải CF."
+      "needsReview": false
     },
     {
       "id": 31,
+      "label": "3.31",
       "question": "Đối với cờ overflow (OF), phát biểu nào sau đây là đúng:",
+      "image": null,
       "answers": {
         "A": "Được thiết lập khi cộng hai số khác dấu cho kết quả âm",
         "B": "Được thiết lập khi cộng hai số cùng dấu cho kết quả khác dấu",
@@ -371,11 +435,13 @@
         "D": "Đây là cờ báo tràn đối với số không dấu"
       },
       "correctAnswer": "B",
-      "explanation": "OF được thiết lập khi cộng hai số cùng dấu mà kết quả khác dấu."
+      "needsReview": false
     },
     {
       "id": 32,
+      "label": "3.32",
       "question": "Đối với cờ overflow (OF), phát biểu nào sau đây là sai:",
+      "image": null,
       "answers": {
         "A": "Không được thiết lập khi cộng hai số khác dấu cho kết quả âm",
         "B": "Được thiết lập khi cộng hai số cùng dấu cho kết quả khác dấu",
@@ -383,7 +449,7 @@
         "D": "Đây là cờ báo tràn đối với số có dấu"
       },
       "correctAnswer": "C",
-      "explanation": "Cộng hai số cùng dấu cho kết quả cùng dấu thì không tràn, OF không được thiết lập."
+      "needsReview": false
     }
   ]
 }
