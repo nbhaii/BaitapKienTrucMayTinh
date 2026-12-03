@@ -281,61 +281,119 @@ button { font-family: inherit; }
 
 /* ===== Responsive layout additions (mobile/tablet only) ===== */
 @media (max-width: 768px) {
-  *, *::before, *::after { box-sizing: border-box; }
-  html, body { width: 100%; max-width: 100%; overflow-x: hidden; }
-  body { min-width: 0; }
-  img, svg, video, canvas, iframe { max-width: 100%; }
-  img, video, canvas { height: auto; }
-  main, .container, .wrapper, .content, .main-content, .page,
-  .page-container, .app-container, .quiz-container, .theory-container,
-  .exam-container, .layout, .panel, .card {
-    min-width: 0;
+  html, body {
+    width: 100%;
     max-width: 100%;
+    overflow-x: hidden;
   }
-  button, input, select, textarea { max-width: 100%; }
-  button { min-height: 44px; touch-action: manipulation; }
-  input, select, textarea { font-size: 16px; }
-  table { display: block; max-width: 100%; overflow-x: auto; }
-  pre, code { max-width: 100%; overflow-x: auto; overflow-wrap: anywhere; }
-  p, li, label, .question, .answer, .option { overflow-wrap: anywhere; }
-  .controls, .toolbar, .actions, .button-group, .nav-buttons,
-  .chapter-controls, .quiz-controls {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 8px;
-    min-width: 0;
-  }
-  .controls > *, .toolbar > *, .actions > *, .button-group > *,
-  .nav-buttons > *, .chapter-controls > *, .quiz-controls > * {
-    min-width: 0;
-    max-width: 100%;
-  }
-  .options, .answers, .choices, .answer-list, .option-list,
-  .question-options, .answer-options {
+
+  .quiz-layout {
     display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 8px;
+    grid-template-columns: minmax(0, 1fr);
+    width: 100%;
+    max-width: 100%;
     min-width: 0;
+    padding: 16px 12px;
   }
-}
-@media (max-width: 480px) {
-  body { font-size: 16px; }
-  h1 { font-size: clamp(1.35rem, 6vw, 1.8rem); }
-  h2 { font-size: clamp(1.15rem, 5vw, 1.45rem); }
-  main, .container, .wrapper, .content, .main-content, .page,
-  .page-container, .app-container, .quiz-container, .theory-container,
-  .exam-container, .layout {
-    padding-left: 12px;
-    padding-right: 12px;
+
+  .quiz-main,
+  .quiz-side,
+  .question-card,
+  #options {
+    width: 100%;
+    min-width: 0;
+    max-width: 100%;
   }
-  .controls > *, .toolbar > *, .actions > *, .button-group > *,
-  .nav-buttons > *, .chapter-controls > *, .quiz-controls > * {
+
+  /* Keep answer choices in a full-width vertical list.
+     A two-column grid makes long Vietnamese answers collapse into narrow columns. */
+  #options.options {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 10px;
+  }
+
+  #options .option {
+    display: flex;
+    width: 100%;
+    min-width: 0;
+    max-width: 100%;
+    align-items: flex-start;
+  }
+
+  #options .opt-text {
     flex: 1 1 auto;
+    min-width: 0;
+    white-space: normal;
+    overflow-wrap: anywhere;
+    word-break: normal;
+  }
+
+  .q-context {
+    max-width: 100%;
+    white-space: pre;
+    overflow-x: auto;
+  }
+
+  .q-image {
+    width: auto;
+    max-width: 100%;
+    height: auto;
+    object-fit: contain;
+  }
+
+  .topbar {
+    gap: 8px;
+    padding: 10px 12px;
+  }
+
+  .nav-buttons {
+    flex-wrap: wrap;
+  }
+
+  .nav-buttons > .btn {
+    flex: 1 1 130px;
+  }
+
+  .tool-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
 
-@media (max-width: 768px) {
-.container { width: 100%; max-width: 100%; min-width: 0; }
-/* ---------- Làm bài ---------- */
-.quiz-layout { width: 100%; max-width: 100%; min-width: 0; }
+@media (max-width: 480px) {
+  .hero-inner {
+    padding: 32px 16px;
+  }
+
+  .container {
+    padding: 20px 12px 40px;
+  }
+
+  .question-card {
+    padding: 16px;
+  }
+
+  .q-text {
+    font-size: 18px;
+    overflow-wrap: anywhere;
+  }
+
+  .option {
+    padding: 12px;
+    font-size: 15px;
+  }
+
+  .tool-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .overlay-bar {
+    flex-wrap: wrap;
+    padding: 10px 12px;
+  }
+
+  .review-list {
+    padding: 12px;
+  }
 }
