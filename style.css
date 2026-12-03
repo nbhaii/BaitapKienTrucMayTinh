@@ -513,3 +513,108 @@ button { font-family: inherit; }
   .quiz-main .q-text { font-size: 18px; }
   .quiz-main .option { padding: 12px; font-size: 15px; }
 }
+
+/* ===== Fix responsive layout for the six chapter quizzes ===== */
+@media (max-width: 768px) {
+  /* script.js renders .quiz-body, .question-card and .navigator.
+     Keep the question navigator above the question on small screens. */
+  .quiz-body {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: stretch;
+    gap: 14px;
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+  }
+
+  .quiz-body > .navigator {
+    order: -1;
+    position: static;
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    margin: 0;
+  }
+
+  .quiz-body > .question-card {
+    order: 1;
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    margin: 0;
+  }
+
+  .quiz-body .nav-grid {
+    display: grid;
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    gap: 6px;
+    width: 100%;
+    min-width: 0;
+  }
+
+  .quiz-body .nav-item {
+    width: 100%;
+    min-width: 0;
+    min-height: 40px;
+    padding: 8px 2px;
+  }
+
+  .quiz-body .question-text,
+  .quiz-body .question-number,
+  .quiz-body .review-note {
+    max-width: 100%;
+    min-width: 0;
+    overflow-wrap: anywhere;
+    word-break: normal;
+  }
+
+  .quiz-body .answers {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    gap: 8px;
+  }
+
+  .quiz-body .answer {
+    display: flex;
+    align-items: flex-start;
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    gap: 10px;
+  }
+
+  .quiz-body .answer-text {
+    flex: 1 1 auto;
+    min-width: 0;
+    white-space: normal;
+    overflow-wrap: anywhere;
+    word-break: normal;
+  }
+
+  .quiz-body .question-image img {
+    display: block;
+    width: auto;
+    max-width: 100%;
+    height: auto;
+    object-fit: contain;
+  }
+
+  .quiz-body .table-wrap {
+    max-width: 100%;
+    overflow-x: auto;
+  }
+}
+
+@media (max-width: 480px) {
+  .quiz-body { gap: 12px; }
+  .quiz-body > .question-card { padding: 16px; }
+  .quiz-body .question-text { font-size: 18px; }
+  .quiz-body .answer { padding: 12px; font-size: 15px; }
+  .quiz-body .nav-grid { gap: 5px; }
+  .quiz-body .nav-item { font-size: 12px; }
+}
