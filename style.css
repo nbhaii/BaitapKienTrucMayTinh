@@ -397,3 +397,119 @@ button { font-family: inherit; }
     padding: 12px;
   }
 }
+
+ 
+/* ===== Mobile exam layout: question navigator above question ===== */
+@media (max-width: 768px) {
+  /* The mock-exam navigator must appear before the question card. */
+  .quiz-layout {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    padding: 14px 12px 28px;
+    gap: 14px;
+  }
+
+  .quiz-side {
+    order: -1;
+    position: static;
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    max-width: 100%;
+    max-height: none;
+    min-width: 0;
+    overflow: visible;
+  }
+
+  .quiz-side .card,
+  .quiz-main,
+  .question-card {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+  }
+
+  .quiz-main { order: 2; }
+
+  /* Six evenly sized columns keep the question numbers compact and readable. */
+  .quiz-side .palette {
+    display: grid;
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    gap: 6px;
+  }
+
+  .quiz-side .pal-btn {
+    width: 100%;
+    min-width: 0;
+    min-height: 40px;
+    height: auto;
+    padding: 8px 2px;
+  }
+
+  /* Keep each answer full-width; long text must wrap naturally, not squeeze. */
+  .quiz-main .options {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    width: 100%;
+    min-width: 0;
+    gap: 10px;
+  }
+
+  .quiz-main .option {
+    display: flex;
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    align-items: flex-start;
+  }
+
+  .quiz-main .opt-text {
+    flex: 1 1 auto;
+    min-width: 0;
+    white-space: normal;
+    overflow-wrap: anywhere;
+    word-break: normal;
+  }
+
+  .quiz-main .q-text,
+  .quiz-main .q-context,
+  .quiz-main .q-image {
+    max-width: 100%;
+    min-width: 0;
+  }
+
+  .quiz-main .q-context {
+    overflow-x: auto;
+  }
+
+  .quiz-main .q-image {
+    width: auto;
+    height: auto;
+    object-fit: contain;
+  }
+
+  .quiz-main .nav-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .quiz-main .nav-buttons > .btn {
+    flex: 1 1 130px;
+  }
+}
+
+@media (max-width: 480px) {
+  .quiz-layout { padding-left: 10px; padding-right: 10px; }
+  .quiz-side .card { padding: 12px; }
+  .quiz-side .palette { gap: 5px; }
+  .quiz-side .pal-btn { font-size: 12px; }
+  .question-card { padding: 16px; }
+  .quiz-main .q-text { font-size: 18px; }
+  .quiz-main .option { padding: 12px; font-size: 15px; }
+}
