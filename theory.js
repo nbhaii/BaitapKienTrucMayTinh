@@ -48,7 +48,7 @@ function getQuickItems(){
   var stem=raw.match(/^Phát biểu nào (?:dưới đây|sau đây) là (đúng|sai)\s*[:：]?\s*/i);
   if(stem)short="Chọn phát biểu "+stem[1].toLowerCase()+(topic?" về "+topic[0]:"")+":";
   else{var contextual=raw.match(/^(Đối với|Với) (.+?),?\s*phát biểu nào (?:dưới đây|sau đây) là (đúng|sai)\s*[:：]?\s*/i);if(contextual)short=contextual[1]+" "+contextual[2]+": chọn phát biểu "+contextual[3].toLowerCase()+"."}
-  var keyword=topic?topic[0]+" · "+topic[1]:raw.replace(/[?：:]+$/,"").slice(0,90);
+  var fallbackKeywords={"1.1":"Xử lý thông tin · trình tự","2.7":"Sơ đồ · nhân số nguyên không dấu","2.8":"Sơ đồ · nhân số nguyên có dấu","2.15":"Bảng tính · (-7) × 3","2.17":"Bảng tính · (-11) : 3","2.18":"Sơ đồ · chia số nguyên có dấu","2.19":"Bảng tính · 11 × 12"};var keyword=topic?topic[0]+" · "+topic[1]:(fallbackKeywords[c[0]+"."+q.id]||raw.replace(/[?：:]+$/,"").slice(0,90));
   items.push({chapter:c[0],id:q.id,q:q,topic:topic,keyword:keyword,short:short,original:raw});
  });});return items;
 }
