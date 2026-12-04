@@ -60,3 +60,18 @@
 @media (max-width: 768px) {
 main { width: 100%; max-width: 100%; min-width: 0; }
 }
+
+/* Ôn nhanh câu hỏi gốc */
+.quick-review{margin:26px 0;padding:clamp(16px,3vw,26px);background:var(--panel,#fff);border:1px solid var(--line,#e5e7eb);border-radius:20px}
+.quick-head{display:flex;align-items:center;justify-content:space-between;gap:16px}.quick-head h2{margin:5px 0}.quick-head p{margin:5px 0;color:var(--muted,#64748b)}
+.quick-count{white-space:nowrap;font-weight:700;color:var(--muted,#64748b)}
+.quick-modes{display:flex;gap:8px;flex-wrap:wrap;margin:16px 0}.quick-modes button{border:1px solid var(--line,#dbe1e8);background:transparent;border-radius:10px;padding:9px 13px;cursor:pointer;font:inherit}
+.quick-modes button.active{background:var(--primary,#2457d6);border-color:var(--primary,#2457d6);color:#fff}
+.quick-questions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.quick-card{min-width:0;border:1px solid var(--line,#e5e7eb);border-radius:14px;padding:15px;background:var(--card,#fff)}
+.quick-meta{display:flex;justify-content:space-between;gap:10px;color:var(--muted,#64748b);font-size:.78rem}.quick-meta b{color:var(--primary,#2457d6)}
+.quick-keyword{margin:10px 0;color:var(--primary,#2457d6);font-size:.9rem;font-weight:600}.quick-card h3{font-size:1rem;line-height:1.5;margin:8px 0 12px}
+.quick-options{display:grid;gap:7px}.quick-option{padding:8px 10px;border-radius:9px;background:var(--soft,#f6f8fb);font-size:.92rem;line-height:1.45}.quick-option.is-correct{border:1px solid #16a34a;background:#f0fdf4}
+.quick-answer{padding:10px 12px;margin:12px 0 0;border-radius:9px;background:#ecfdf5;color:#166534;line-height:1.5}.quick-tip{font-size:.88rem;line-height:1.5;color:var(--muted,#475569);margin:9px 0 0}
+.quick-warning{padding:9px 11px;border-radius:9px;background:#fff7ed;color:#9a3412;font-size:.86rem;line-height:1.45}.quick-original{margin:8px 0;color:var(--muted,#64748b);font-size:.85rem}.quick-original summary{cursor:pointer}.quick-original p{margin:6px 0}
+.quick-reveal{margin-top:12px}.quick-empty{padding:20px;text-align:center;color:var(--muted,#64748b)}
+@media(max-width:760px){.quick-questions{grid-template-columns:1fr}.quick-head{align-items:flex-start;flex-direction:column}.quick-count{white-space:normal}.quick-modes button{flex:1 1 100%;text-align:left}}
